@@ -34,11 +34,18 @@ if not exist "%PG_DATA%\PG_VERSION" (
   exit /b 1
 )
 
+rem Nur PostgreSQL und System in den PATH: Fremde DLLs (Git, MSYS, andere
+rem PostgreSQL-Installationen) liessen die Backend-Prozesse mit 0xC0000142
+rem sterben. Der bereinigte PATH gilt nur fuer den Datenbankstart; das Portal
+rem bekommt danach wieder den urspruenglichen PATH.
+set "SENIFY_BASE_PATH=%PATH%"
+set "PATH=%PG_BIN%;%SystemRoot%\System32;%SystemRoot%;%SystemRoot%\System32\Wbem"
 "%PG_BIN%\pg_ctl.exe" status -D "%PG_DATA%" >nul 2>&1
 if errorlevel 1 (
   echo Starte die Datenbank ...
   "%PG_BIN%\pg_ctl.exe" -D "%PG_DATA%" -l "%USERPROFILE%\.senify\pg.log" -o "-p %PG_PORT%" start
   if errorlevel 1 (
+    set "PATH=%SENIFY_BASE_PATH%"
     echo Die Datenbank konnte nicht starten. Details: "%USERPROFILE%\.senify\pg.log"
     pause
     exit /b 1
@@ -46,6 +53,7 @@ if errorlevel 1 (
 ) else (
   echo Datenbank laeuft bereits.
 )
+set "PATH=%SENIFY_BASE_PATH%"
 
 rem Das Portal im eigenen Fenster: dort laeuft das Protokoll, Strg+C beendet es.
 if /I not "%~1"=="noportal" (

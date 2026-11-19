@@ -20,6 +20,13 @@ Single-context: `CONTEXT.md` and `docs/adr/` at the repo root. See `docs/agents/
 - Antworten und Artefakte auf Deutsch (Fachbegriffe Englisch).
 - Testläufe nach Änderung und Risiko wählen; für die Entwicklung gilt die Teststrategie in `docs/fahrplan.md`.
 
+## Haupt-Store und sichtbare Projekte
+
+- Die sichtbare Projektliste liegt in der echten Datenbank `~/.senify` (PostgreSQL 18, Port 5433). `start-senify.cmd` startet Datenbank und Portal auf http://127.0.0.1:4322.
+- Importe für diese Liste laufen über `scripts/import-into-store.mts` gegen das laufende Portal. Die Instanzen unter `.scratch/` nutzen pg-mem und sind Wegwerf-Tests: Ihr Seitenstand verschwindet mit dem Prozess.
+- Die Datenbank nie aus einer Agent-Shell starten. Deren Job-Objekt verhindert die Reservierung des Shared Memory für die Backends (Fehler 487, teils 0xC0000142). Start über `start-senify.cmd`, ein eigenes Terminal oder WMI.
+- Nach einem Absturz der Datenbank erst `pg_ctl status` prüfen; die automatische Wiederherstellung schreibt ihren Verlauf nach `~/.senify/pg.log`.
+
 ## Dokumentationsvertrag
 
 - `CONTEXT.md` ist für Fachbegriffe und Domäneninvarianten maßgeblich.

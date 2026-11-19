@@ -1,5 +1,7 @@
 node_modules/
 dist/
+# Isolierte Git-Worktrees (lokale Arbeitsbereiche, nicht ins Repo)
+.worktrees/
 coverage/
 .env
 .env.*
