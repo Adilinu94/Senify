@@ -5,6 +5,27 @@ import { fileURLToPath } from "node:url";
 
 const FIXTURES = join(fileURLToPath(new URL("./fixtures", import.meta.url)));
 
+describe("themePatchOf Modes (C3, ADR-0041)", () => {
+  it("write Modes.light + Source-Primitive aus der importierten Palette", () => {
+    const document = captureHtml({
+      html: `<main><style>:root { --token-f00d: #E02020; --token-bad1: #1A4B8A; --token-beef: #F8F8F8; }</style></main>`,
+    });
+    const normalized = normalize(document);
+    const mapped = mapDocument(document, normalized.rules);
+    const modes = mapped.themePatch.modes?.light;
+    expect(modes).toBeDefined();
+    expect(Object.keys(modes ?? {})).toEqual(["accent", "fg.base", "bg.base"]);
+    expect(modes?.accent?.$ref).toBe("color.f00d");
+    expect(modes?.["fg.base"]?.$ref).toBe("color.bad1");
+    expect(modes?.["bg.base"]?.$ref).toBe("color.beef");
+    expect(mapped.themePatch.tokens?.primitive?.color).toMatchObject({
+      f00d: "#E02020",
+      bad1: "#1A4B8A",
+      beef: "#F8F8F8",
+    });
+  });
+});
+
 // The mapper (plan S1.3/S1.5): IR → EditorDocument with the device merge.
 // The merge anchor is the measured S0 finding: Framer duplicates elements per
 // breakpoint with a shared base-class signature and one framer-v-<hash> each.

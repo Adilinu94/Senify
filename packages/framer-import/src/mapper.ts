@@ -21,7 +21,8 @@ import { stepWidgetProps } from "@senify/widget-engine/dom-widgets";
 import { widgetTypeForCapturedComponent, widgetTypeForCodeComponent, widgetTypeForComponent } from "./widget-mapping.ts";
 export { widgetTypeForCapturedComponent, widgetTypeForCodeComponent, widgetTypeForComponent } from "./widget-mapping.ts";
 import { decodeEntities } from "./capture-html.ts";
-import { brandColorOf } from "./brand-color.ts";
+import { literalColor, brandColorOf, MIN_CHROMA } from "./brand-color.ts";
+import { parseColor, relativeLuminance, rgbToOklch, type SemanticRef } from "@senify/tokens";
 import { neutralBaseOf, typeBaseOf } from "./theme-scales.ts";
 import { devicesContaining } from "./devices.ts";
 import { parseDeclaration, splitDeclarations } from "./css-util.ts";
@@ -69,6 +70,22 @@ export type ThemePatch = {
     // theme has three slots). Key = the CSS-safe family name; the theme emits
     // one `@font-face` set per entry, so no text falls back to a system font.
     extra?: Record<string, { family: string; fallback: string[]; weights: number[]; files?: Record<string, string> }>;
+  };
+  // Dual-Farbschema (C3): die Licht-Ramp-Referenzen des Seitenpalettes.
+  // `mergeThemePatch` zweigt die auf `theme.tokens.modes.light`; `emitCss`
+  // schreibt sie als `:root--<role>` (da `emitCss` aus
+  // `tokens.modes.light` schreibt, siehe `emit.ts` L155).
+  modes?: {
+    light?: Record<string, SemanticRef>;
+    dark?: Record<string, SemanticRef>;
+  };
+  // Source-Palette: die erkannten Seitenfarben unter ihren Source-Schlüsseln.
+  // Writer-Kanal (`themePatchOf`); `resolveTheme` leitet unter `color.<key>`
+  // auf diese Primitiv-Werte ab (s. ADR-0041).
+  tokens?: {
+    primitive?: {
+      color?: Record<string, string>;
+    };
   };
 };
 
@@ -1918,6 +1935,75 @@ function mergedFamilies(
   return out;
 }
 
+// --- Dual-Farbschema (C3): Writer für modes.light -------------------------
+//
+// Die Farben einer Seite haben keine Rollen; wir weisen Rollen heuristisch
+// zu (spezielles Commitment, siehe ADR-0041):
+//   accent  = chromatischste Farbe  (Vorläufer: `brandColorOf`, MIN_CHROMA)
+//   fg.base = dunkelste Farbe       (das „Ink“ der Seite)
+//   bg.base = hellste Farbe         (nur bei Luminance >= 0.30)
+// Jeder Anchor zeigt auf einen SOURCE-Primitiv, den der Writer selbst zum
+// selben Patch hinzufügt (`tokens.primitive.color`); `resolveTheme` löst
+// die `color.<key>`-Referenzen dort ab.
+type CapturedColor = {
+  id: string;
+  value: string;
+  luminance: number;
+  chroma: number;
+};
+
+function capturedColorsOf(document: FramerIrDocument): CapturedColor[] {
+  const out: CapturedColor[] = [];
+  for (const token of document.styles.colors) {
+    const value = token.value.trim();
+    if (value === "" || value.includes("var(")) continue;
+    const hex = literalColor(value);
+    if (hex === null) continue;
+    const id = token.id.toLowerCase();
+    if (out.some((entry) => entry.id === id)) continue;
+    let rgb: ReturnType<typeof parseColor> | null = null;
+    try {
+      rgb = parseColor(hex);
+    } catch {
+      rgb = null;
+    }
+    if (rgb === null) continue;
+    out.push({
+      id,
+      value: hex,
+      luminance: relativeLuminance(rgb),
+      chroma: rgbToOklch(rgb).c,
+    });
+  }
+  return out;
+}
+
+function lightModesOf(
+  document: FramerIrDocument,
+): { modes: Record<string, SemanticRef>; primitives: Record<string, string> } | null {
+  const captured = capturedColorsOf(document);
+  if (captured.length === 0) return null;
+
+  const accent = captured
+    .filter((entry) => entry.chroma >= MIN_CHROMA)
+    .sort((a, b) => b.chroma - a.chroma)[0] ?? null;
+  const sortedByLuminance = [...captured].sort((a, b) => a.luminance - b.luminance);
+  const ink = sortedByLuminance[0] ?? null;
+  const paper = captured
+    .filter((entry) => entry.luminance >= 0.30)
+    .sort((a, b) => b.luminance - a.luminance)[0] ?? null;
+
+  const modes: Record<string, SemanticRef> = {};
+  if (accent) modes["accent"] = { $ref: `color.${accent.id}` };
+  if (ink && ink.luminance < 0.40) modes["fg.base"] = { $ref: `color.${ink.id}` };
+  if (paper) modes["bg.base"] = { $ref: `color.${paper.id}` };
+  if (Object.keys(modes).length === 0) return null;
+
+  const primitives: Record<string, string> = {};
+  for (const entry of captured) primitives[entry.id] = entry.value;
+  return { modes, primitives };
+}
+
 export function themePatchOf(
   document: FramerIrDocument,
   ruleFamilies?: ReadonlyMap<string, number[]>,
@@ -1963,6 +2049,16 @@ export function themePatchOf(
   const extra = extraFontsOf(document, bodyFamily, displayFamily, mergedFamilies(usedFamiliesOf(document), ruleFamilies));
   if (extra !== null) {
     patch.fonts = { ...(patch.fonts ?? {}), extra };
+  }
+  // Dual-Farbschema (C3): die Palette des Seitenpromplets belegt die Licht-
+  // Ramp (ADR-0041); schreibt `modes` (auf `tokens.modes` gemergt) +
+  // `tokens.primitive.color` (Source-Palette als Senify-Primitive).
+  const dual = lightModesOf(document);
+  if (dual) {
+    patch.modes = { light: dual.modes };
+    if (Object.keys(dual.primitives).length > 0) {
+      patch.tokens = { primitive: { color: dual.primitives } };
+    }
   }
   return patch;
 }

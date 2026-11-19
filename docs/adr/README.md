@@ -43,6 +43,7 @@
 | [ADR-0038](0038-dom-widgets-fuer-framer-komponenten.md) | DOM-Widgets für Framer-Komponenten ohne XML-Innenleben | angenommen |
 | [ADR-0039](0039-offene-import-punkte.md) | Offene Import-Punkte nach den DOM-Widgets | angenommen |
 | [ADR-0040](0040-projekt-xml-abdeckung.md) | Projekt-XML-Abdeckung, Textfarben und Modul-Limit | angenommen |
+| [ADR-0041](0041-framer-light-writer-modes-light.md) | Dual-Farbschema: Writer für modes.light (importierte Sites) | angenommen |
 
 ## Nächste Nummer
 

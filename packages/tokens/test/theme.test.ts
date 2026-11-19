@@ -152,6 +152,16 @@ describe("merge", () => {
   });
 });
 
+describe("merge (C3 modes.light, ADR-0041)", () => {
+  it("moves patch.modes onto theme.tokens.modes", () => {
+    const theme = mergeThemePatch(defaultTheme(), {
+      modes: { light: { "bg.base": { $ref: "color.neutral-50" } } },
+    });
+    expect(theme.tokens.modes.light["bg.base"]).toEqual({ $ref: "color.neutral-50" });
+    expect((theme as Record<string, unknown>).modes).toBeUndefined();
+  });
+});
+
 describe("emitters", () => {
   it("emits variables, dark selector and tailwind mapping", () => {
     const css = emitCss(resolveTheme(defaultTheme()));
