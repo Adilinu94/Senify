@@ -586,6 +586,30 @@ export const PRIMITIVES: readonly PrimitiveDefinition[] = [
     styleGroups: ["spacing", "typography", "color", "border"],
   },
   {
+    // Ticket 04 (R22): the disclosure menu — no JavaScript, aria-expanded,
+    // Escape-Schließung. `details`/`summary` sind eigene native Elemente, wird
+    // das Primitiv werden.
+    type: "menu-disclosure",
+    name: "Menü (Disclosure)",
+    category: "basic",
+    description:
+      "Ausklappbares Menü als Disclosure: Knopf-Trigger (`summary`) und eine aufklappbare Liste (`ul`). Native `details`/`summary`: klickbar ohne JavaScript, `aria-expanded` rotiert, Escape schließt.",
+    container: false,
+    allowedChildren: "none",
+    slots: {},
+    controls: [
+      text("trigger", "Menüknopf", "Menü"),
+      repeater(
+        "items",
+        "Punkte",
+        [text("label", "Punkt")],
+        [{ label: "Home" }, { label: "Über uns" }],
+        { minItems: 1, maxItems: 12 },
+      ),
+    ],
+    styleGroups: ALL_STYLE_GROUPS,
+  },
+  {
     type: "divider",
     name: "Trennlinie",
     category: "advanced",

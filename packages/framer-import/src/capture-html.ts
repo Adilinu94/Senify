@@ -880,6 +880,7 @@ function kindFor(raw: RawNode): IrNodeKind {
   if (tag === "iframe") return "embed";
   if (tag === "a") return "link";
   if (tag === "select") return "select";
+  if (tag === "details") return "menu-disclosure";
   if (tag === "ul" || tag === "ol") return "list";
   if (tag === "h1" || tag === "h2" || tag === "h3" || tag === "h4" || tag === "h5" || tag === "h6") {
     return "text";

@@ -184,6 +184,10 @@ function primitiveFor(node: IrNode, siblings: IrNode[]): string {
       // A native select (Ticket 03): the widget primitive carries its measured
       // options and the selected value.
       return "select";
+    case "menu-disclosure":
+      // A static disclosure menu (Ticket 04): the native trigger/summary/item
+      // structure the disclosure primitive renders.
+      return "menu-disclosure";
     default:
       return "frame";
   }

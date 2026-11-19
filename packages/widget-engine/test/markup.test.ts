@@ -41,9 +41,9 @@ describe("widget markup", () => {
         primitiveClass(definition.type),
       );
     }
-    // 24 foundation stones, and a legacy section type stays with the section
+    // 25 foundation stones, and a legacy section type stays with the section
     // render path instead of growing a second description.
-    expect(primitiveDefinitions().length).toBe(24);
+    expect(primitiveDefinitions().length).toBe(25);
     expect(describePrimitive("hero")).toBeUndefined();
     expect(isCatalogPrimitive("hero")).toBe(false);
     expect(isCatalogPrimitive("frame")).toBe(true);
@@ -137,6 +137,15 @@ describe("widget markup", () => {
       selected: "b",
     });
     expect(selectMarked.children?.[1]?.children?.map((option) => option.attrs?.selected)).toEqual([undefined, ""]);
+    // Ticket 04: the disclosure menu renders as details/summary with the
+    // trigger and the item links.
+    const menu = spec("menu-disclosure", {
+      trigger: "Menü",
+      items: [{ label: "Home" }, { label: "Über uns" }],
+    });
+    expect(menu.tag).toBe("details");
+    expect(menu.children?.map((child) => child.tag)).toEqual(["summary", "ul"]);
+    expect(menu.children?.[1]?.children?.map((item) => item.children?.[0]?.text)).toEqual(["Home", "Über uns"]);
     expect(icon.attrs?.["data-name"]).toBe("circle");
     expect(icon.attrs?.["aria-hidden"]).toBe("true");
   });

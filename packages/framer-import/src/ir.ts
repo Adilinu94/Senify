@@ -166,6 +166,7 @@ export type IrNodeKind =
   | "embed"
   | "placeholder"
   | "select"
+  | "menu-disclosure"
   | "unknown";
 
 export type IrLayout = {

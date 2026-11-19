@@ -499,6 +499,25 @@ function describeOne(primitive: string, props: Record<string, PropValue>): Eleme
       };
     }
 
+    case "menu-disclosure": {
+      const trigger = text(props, "trigger");
+      const items = list(props, "items");
+      const itemSpecs: ElementSpec[] = items.map((item) => ({
+        tag: "li",
+        classes: ["w-menu-disclosure__item"],
+        children: [{ tag: "a", classes: ["w-menu-disclosure__item-link"], text: typeof item.label === "string" ? item.label : "" }],
+      }));
+      return {
+        tag: "details",
+        classes: [primitiveClass("menu-disclosure")],
+        children: [
+          { tag: "summary", classes: ["w-menu-disclosure__trigger"], text: trigger },
+          { tag: "ul", classes: ["w-menu-disclosure__items"], children: itemSpecs },
+        ],
+        root: true,
+      };
+    }
+
     case "checkbox":
       return {
         tag: "label",
@@ -910,6 +929,7 @@ export const PRIMITIVE_RESET: Readonly<Record<string, readonly string[]>> = {
   ],
   table: ["width: 100%;", "border-collapse: collapse;"],
   accordion: ["display: block;"],
+  "menu-disclosure": ["display: block;"],
   divider: ["border-width: 0;"],
   embed: ["display: block;", "max-width: 100%;", "border: 0;"],
   collection: ["display: grid;", "gap: 1rem;"],
