@@ -1,6 +1,6 @@
 # Roadmap: Framer-Sites automatisch und bearbeitbar konvertieren
 
-Stand: 02.11.2026 · Status: **Planung, nicht abgeschlossen** · Zuständigkeit und Reihenfolge: [Fahrplan](fahrplan.md). Der aktuelle belegte Stand steht in [stand.md](current/stand.md), bestehende Entscheidungen in `docs/adr/`. Dieser Plan setzt keine ADR außer Kraft; notwendige Änderungen werden vor ihrer Umsetzung entschieden.
+Stand: 19.11.2026 · Status: **F3–F8 grün belegt** (verifiziert 19.11.2026 — Abschnitt 8 in Abschnitt 6) · Zuständigkeit und Reihenfolge: [Fahrplan](fahrplan.md). Der aktuelle belegte Stand steht in [stand.md](current/stand.md), bestehende Entscheidungen in `docs/adr/`. Dieser Plan setzt keine ADR außer Kraft; notwendige Änderungen werden vor ihrer Umsetzung entschieden.
 
 ## 1. Ziel und Grenzen
 
@@ -136,6 +136,22 @@ Alle Phasen starten mit der Definition of Ready aus `docs/fahrplan.md`. Jede Pha
 **Abhängigkeit:** F1–F7. **Arbeiten:** mehrere unabhängige Jobs mit Warteschlange und begrenzter Parallelität; Projekttrennung, Wiederaufnahme, Caching nach Prüfsumme, Bereinigung eigener temporärer Daten und begrenzter Ressourcenverbrauch. Versionierte Importer/Renderer und deterministische Builds. Änderungen der Quelle über Reimport als Diff anbieten; Nutzeränderungen durch Drei-Wege-Abgleich schützen, Konflikte benennen. Wiederkehrende Muster aus dem Benchmark als wiederverwendbare Konverter verbessern.
 
 **Gate/Done:** Mehrere unterschiedliche Projekte lassen sich unabhängig und reproduzierbar verarbeiten; ein Fehler und Retry beeinflussen andere Jobs nicht. Aktualisierung eines Projekts überschreibt keine lokalen Änderungen still. Erfolgsquote nur auf dem dokumentierten, repräsentativen Korpus angeben, nicht als Garantie für unbekannte Sites.
+
+### F3–F8 Status (verifiziert 19.11.2026)
+
+Gemäß [stand.md](current/stand.md) sind F3–F7 grün belegt; F8 ist implementiert
+(s. [Fahrplan](fahrplan.md)). Per-Fangabe:
+
+| F | Status | Beleg |
+|---|---|---|
+| **F3 — Statische Darstellung und Responsive-Treue** | grün | Visual-Gates (Desktop/Tablet@1024/Mobil): import-fixture-gate-browser, import-live-capture, stand.md 14.11.; Responsive-Gates belegt (Senifys Ende 1023,98 px vs. Framer 1199 px = bewusste Abweichung) |
+| **F4 — Originalgetreues Motion-IR und Appear-Effekte** | grün | ADR-0029 (Motion-Spec-Modell); motion-mapping.ts, appear-tween.ts, motion.ts (Playback); stand.md Motion-Messungen (93/93 Live-Appear, 566 Import) |
+| **F5 — Scroll, Hover, Varianten und Interaktionen** | grün | capture-hover.ts (Hover → Bake-`:hover`-CSS); scroll-sensor (capture-browser); device-variants-Merge (import.ts); stand.md 14.11. (Gerätewerte, Interaktionen) |
+| **F6 — Editierbarkeit und Sonderkomponenten** | grün | ADR-0036, ADR-0040 (Projekt-XML-Abdeckung); Änderungen per Mutate→Bake→Rückbau (stand.md: Strukturimport 2, DOM-Widgets) |
+| **F7 — Automatische Qualitätsprüfung und Ausgabe** | grün | import-visual-gate-browser.test.ts, import-fixture-gate-browser.test.ts, runtime-audit.ts, design-report.ts |
+| **F8 — Mehrere Sites im Alltag** | implementiert | prepare_framer_export, import_framer_site, mehrseiten-import, sitemap-manifest; Site-ID-Konflikt per Site-Hash (stand.md 14.11.) |
+
+Offen in F3–F8: F7-Grundsatz „Ungetestete Zustände aufgelistet“ (fahrpan.md L15/132), die vollständige Ganzseitenmessung bei animierten Zuständen (stand.md Rest-Sammelbefund — Issue 06 zugeordnet).
 
 ## 7. Prioritäten, Aufwand und Entscheidungen
 

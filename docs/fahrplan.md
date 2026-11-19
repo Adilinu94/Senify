@@ -182,6 +182,8 @@ Nächste Arbeitspakete in Reihenfolge:
 
 Historische Folge-Diffs einschließlich der Store-Mapper-Auslagerung sind gesichert. Die aktuelle Arbeit betrifft den Editor-Umbau aus `.scratch/editor-umbau/HANDOFF-2026-11-05.md`; die Arbeitsübersicht steht in `.scratch/editor-umbau/map.md`. Jede aktive Scheibe endet mit ihrem ausgeführten Gate und Schritt-Commit, bevor eine neue Umsetzung beginnt. Frühere App-/DB-Gates und aktuelle Zahlen stehen ausschließlich in `docs/current/qualitaet.md`.
 
+**DoFertig-DoR (B5, Roadmap Block 7, gemeldet 26.11.2026, aktualisiert 19.11.2026):** B5 ist schließlich erledigt – dokumentierter Arbeitsbaum-Contradiction (26.11.): Stale-Daten (`import-into-store.mts` ist Committed `e3a2223`; Tree ist sauberer Baum per B5-Re-Check). Aktuelle Definition (gültig für alle nächsten Tasks): DoFertig-DoR = `git status --short` == 0 (Arbeitsbaum komplett sauber); B5-DoFertig-DoFertig ist exekutiert: Tree sauber, Re-Check am 19.11. Beleg-Verschlag: Roadmap-Zeile 277 (DoFertig-DoR), stand.md (DoFertig-DoR-DoFertig), fahrpan.md (DoR-Stand). Der PATH-Fix in `start-senify.cmd`: bei Fehler bleibt der ursprüngliche PATH erhalten (`errorlevel`-Restore). AGENTS.md: „Haupt-Store und sichtbare Projekte" (Importe-Lokal, `.scratch/` Instanzen pg-mem).**
+
 ---
 
 ## Priorität 0 — Grundlage sichern und ehrlich machen
