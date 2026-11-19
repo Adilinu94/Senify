@@ -32,3 +32,15 @@ body {
 /* Klassen aus Werten (`columnsClass`), die der Scanner im Quelltext nicht als
    fertige Kandidaten sieht: Rasterspalten je Umbruchpunkt. */
 @source inline("{,sm:,md:}grid-cols-{2,3,4}");
+
+/* Locale-Umschalter der Site (26.11.2026, B8): zeigt die Sprachfassungen des
+   Programms als kleines Dropdown am Rand, navigiert per Href
+   (`alternates` in `Page.astro`). */
+.lang-switch {
+  position: fixed;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 10000;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.5rem;
+}

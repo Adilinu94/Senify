@@ -69,6 +69,11 @@ const {
   vendor,
 } = Astro.props;
 const lang = page.lang ?? site.lang ?? "de";
+// Every language version of this path: the page itself plus the alternates
+// the release carries — the shell switcher lists them all (26.11.2026, B8).
+const localeOptions = page.alternates.some((alternate) => alternate.path === page.path)
+  ? page.alternates
+  : [{ lang, path: page.path }, ...page.alternates];
 // Crawlers and link previews fetch og:image without the page as context, so a
 // site-relative path is made absolute against the public address. The meta
 // value is free text, so one that cannot be resolved stays as written instead
@@ -182,6 +187,20 @@ const loaderKey = `senify.preloader:${page.path}`;
     {page.flags.hasForm && <script src="/assets/forms.js" defer />}
   </head>
   <body style={bodyStyle === "" ? undefined : bodyStyle}>
+    {localeOptions.length > 1 && (
+      <select
+        class="lang-switch"
+        aria-label="Sprache auf dieser Seite wechseln"
+        onchange={(event) => {
+          const target = event.target as HTMLSelectElement;
+          if (target.value !== "") location.assign(`${site.baseUrl}${target.value}`);
+        }}
+      >
+        {localeOptions.map((locale) => (
+          <option value={locale.path} selected={locale.path === page.path}>{locale.lang}</option>
+        ))}
+      </select>
+    )}
     {page.hasPreloader && (
       <>
         {page.loader ? (
