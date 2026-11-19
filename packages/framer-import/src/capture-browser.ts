@@ -85,6 +85,7 @@ import type {
   IrAppearTransition,
   IrAppearVariant,
   IrMotionSample,
+  IrNode,
 } from "./ir.ts";
 
 /* ------------------------------------------------------------------ types */
@@ -1098,6 +1099,14 @@ export async function captureBrowser(input: CaptureBrowserInput): Promise<Browse
       });
     }
 
+    // The live select states (Ticket 03): the static SSR markup does not
+    // carry them, Framer's runtime sets the selected value without a
+    // `selected` attribute. Read the live value of every select BEFORE the
+    // context closes; the IR nodes get the values after captureHtml.
+    const selectValues = (await page.evaluate(
+      "document.querySelectorAll('select').length > 0 ? [...document.querySelectorAll('select')].map((el) => el.value) : []",
+    )) as string[];
+
     await context.close();
 
     const capture: CaptureHtmlInput = {
@@ -1109,6 +1118,17 @@ export async function captureBrowser(input: CaptureBrowserInput): Promise<Browse
     };
     const document = captureHtml(capture);
     document.source.kind = "browser";
+    if (selectValues.length > 0) {
+      const selects: IrNode[] = [];
+      const collectSelects = (node: IrNode): void => {
+        if (node.tag === "select") selects.push(node);
+        node.children.forEach(collectSelects);
+      };
+      for (const pageEntry of document.pages) collectSelects(pageEntry.root);
+      for (const [index, node] of selects.entries()) {
+        node.selected = selectValues[index] ?? node.selected ?? null;
+      }
+    }
     if (loader.detected) {
       document.findings.push({
         kind: loader.forced ? "loader-dismissed" : "loader-skipped",

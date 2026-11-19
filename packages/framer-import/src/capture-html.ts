@@ -35,6 +35,7 @@ import {
   type IrMotionSample,
   type IrNode,
   type IrNodeKind,
+  type IrSelectOption,
   type IrState,
   type IrTextContent,
   type IrVisual,
@@ -100,6 +101,9 @@ type RawNode = {
   text: string | null;
   svg: string | null;
   fitText?: RawFitText;
+  // `<select>` only (Ticket 03): the measured options and the selected value.
+  options?: IrSelectOption[];
+  selected?: string | null;
   // The inner markup of an element that mixes text and inline elements (the
   // RichText shape `Hallo <strong>x</strong> Welt`): the scan keeps elements
   // only, so without this the plain text nodes between them are lost.
@@ -367,8 +371,24 @@ function scanTag(
   const inner = html.slice(gt + 1, innerEnd);
   const next = close === -1 ? limit : html.indexOf(">", innerEnd) + 1;
   // A select shows one option, not the list: the options would stack as text.
+  // The native select now carries them: options (Ticket 03) and the selected
+  // value.
   if (tag === "select") {
-    return { node: { tag, attrs, classes, children: [], text: selectedOptionLabel(children), svg: null, innerHtml: null }, next };
+    const { options, selected } = selectOptionsOf(children);
+    return {
+      node: {
+        tag,
+        attrs,
+        classes,
+        children: [],
+        text: selectedOptionLabel(children),
+        options,
+        selected: selected ?? options[0]?.value ?? "",
+        svg: null,
+        innerHtml: null,
+      },
+      next,
+    };
   }
   // A `<span> </span>` between words holds the space the words wrap at; the
   // trimmed text would be empty and the words would run together.
@@ -415,6 +435,20 @@ function inputText(attrs: RawAttr): string | null {
   // The `placeholder` of a date field is not what Chromium shows there.
   if (FORMAT_HINTS[type] !== undefined) return FORMAT_HINTS[type] ?? null;
   return TEXT_INPUT_TYPES.has(type) ? (attrs["placeholder"] ?? "") : null;
+}
+
+// The options of a native `<select>` (Ticket 03): value + label, plus the
+// value the source marks as selected. Without a marker the browser shows the
+// first option.
+function selectOptionsOf(nodes: RawNode[]): { options: IrSelectOption[]; selected: string | null } {
+  const options: IrSelectOption[] = [];
+  let marked: string | null = null;
+  for (const node of nodes) {
+    if (node.tag !== "option") continue;
+    options.push({ value: node.attrs["value"] ?? "", label: node.text ?? "" });
+    if (marked === null && node.attrs["selected"] !== undefined) marked = node.attrs["value"] ?? "";
+  }
+  return { options, selected: marked };
 }
 
 function selectedOptionLabel(nodes: RawNode[]): string {
@@ -845,6 +879,7 @@ function kindFor(raw: RawNode): IrNodeKind {
   // where the Calendly widget disappeared without a finding.
   if (tag === "iframe") return "embed";
   if (tag === "a") return "link";
+  if (tag === "select") return "select";
   if (tag === "ul" || tag === "ol") return "list";
   if (tag === "h1" || tag === "h2" || tag === "h3" || tag === "h4" || tag === "h5" || tag === "h6") {
     return "text";
@@ -1153,6 +1188,10 @@ function toIrNode(raw: RawNode, counter: Counter, inheritedHidden: string[] = []
     key: `n${counter.ordinal}`,
     kind,
     name: attrs["data-framer-name"] ?? null,
+    // `<select>` (Ticket 03): the measured options and the selected value
+    // travel from the raw node into the IR.
+    ...(raw.options !== undefined ? { options: raw.options } : {}),
+    ...(raw.selected !== undefined ? { selected: raw.selected } : {}),
     componentType: attrs["data-framer-component-type"] ?? null,
     ...(attrs["data-framer-module"] !== undefined
       ? {

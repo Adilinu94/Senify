@@ -56,6 +56,7 @@ describe("golden pipeline over the three fixtures", () => {
         "icon",
         "embed",
         "payload",
+        "select",
       ]);
       for (const node of Object.values(mapped.document.nodes)) {
         expect(known.has(node.primitive)).toBe(true);

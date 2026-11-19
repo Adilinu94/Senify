@@ -165,6 +165,7 @@ export type IrNodeKind =
   | "component-definition"
   | "embed"
   | "placeholder"
+  | "select"
   | "unknown";
 
 export type IrLayout = {
@@ -239,10 +240,18 @@ export type IrCodeModule = {
   adapter: "mount-export" | "wave-background";
 };
 
+// The options a native `<select>` element offered (value + label), and the
+// selected value the source named — 26.11.2026 (Ticket 03).
+export type IrSelectOption = { value: string; label: string };
+
 export type IrNode = {
   key: string;
   kind: IrNodeKind;
   name: string | null;
+  // `<select>` only: the measured options (value + label) and the selected
+  // value; without a marker in the source the browser shows the first option.
+  options?: IrSelectOption[];
+  selected?: string | null;
   componentType: string | null;
   codeModule?: IrCodeModule | null;
   // The intersection of the base class tokens across variants — the merge

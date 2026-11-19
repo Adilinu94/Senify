@@ -945,14 +945,23 @@ describe("form controls", () => {
     expect(texts('<div><input type="email" placeholder="you@x.de" value="a@b.de"></div>')).toEqual(["a@b.de"]);
   });
 
-  it("shows the selected option of a select, not the whole option list", () => {
-    const html =
-      '<div><select name="Services"><option value disabled selected>Select…</option><option value="a">General Dentistry</option><option value="b">Orthodontics</option></select></div>';
-    expect(texts(html)).toEqual(["Select…"]);
-  });
-
-  it("shows the first option of a select that selects none", () => {
-    expect(texts("<div><select><option>Erste</option><option>Zweite</option></select></div>")).toEqual(["Erste"]);
+  it("maps a select's options and selected value into the native select (Ticket 03)", () => {
+    const html = page(
+      '<div><select name="Services"><option value="" disabled selected>Select…</option><option value="a">General Dentistry</option><option value="b">Orthodontics</option></select><select name="Country"><option value="us" selected>United States</option><option value="de">Germany</option></select></div>',
+    );
+    const selects = Object.values(run(html).nodes).filter((node) => node.primitive === "select");
+    expect(selects.map((node) => node.props["options"])).toEqual([
+      [
+        { value: "", label: "Select…" },
+        { value: "a", label: "General Dentistry" },
+        { value: "b", label: "Orthodontics" },
+      ],
+      [
+        { value: "us", label: "United States" },
+        { value: "de", label: "Germany" },
+      ],
+    ]);
+    expect(selects.map((node) => node.props["selected"])).toEqual(["", "us"]);
   });
 
   it("shows the format hint of a date and a time field, not their placeholder attribute", () => {

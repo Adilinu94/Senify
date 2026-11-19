@@ -23,6 +23,31 @@ describe("captureHtml", () => {
     expect(document.pages[0]?.root.children.length).toBeGreaterThan(0);
   });
 
+  it("maps selects to the select kind with measured options and selected", () => {
+    const document = captureHtml({
+      html: '<div id="main"><select name="Country"><option value="us">United States</option><option value="de" selected>Germany</option></select><select name="Team"><option value="1-10">1–10</option><option value="11-50">11–50</option></select></div>',
+    });
+    const selects: IrNode[] = [];
+    const walk = (node: IrNode): void => {
+      if (node.tag === "select") selects.push(node);
+      node.children.forEach(walk);
+    };
+    for (const page of document.pages) walk(page.root);
+    expect(selects).toHaveLength(2);
+    expect(selects[0]).toMatchObject({
+      kind: "select",
+      tag: "select",
+      options: [{ value: "us", label: "United States" }, { value: "de", label: "Germany" }],
+      selected: "de",
+    });
+    expect(selects[1]).toMatchObject({
+      kind: "select",
+      tag: "select",
+      options: [{ value: "1-10", label: "1–10" }, { value: "11-50", label: "11–50" }],
+      selected: "1-10",
+    });
+  });
+
   it("extracts tokens from the style block", () => {
     const document = captureFixture(join(FIXTURES, "framer-fluffy-rectangle-418998"));
     // Measured in S0: 12 token definitions on this page.

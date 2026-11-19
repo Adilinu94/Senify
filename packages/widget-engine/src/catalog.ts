@@ -486,6 +486,7 @@ export const PRIMITIVES: readonly PrimitiveDefinition[] = [
         [{ value: "option-1", label: "Option 1" }],
         { minItems: 1, maxItems: 50 },
       ),
+      text("selected", "Auswahl", "option-1"),
       toggle("required", "Pflichtfeld", false),
     ],
     styleGroups: ALL_STYLE_GROUPS,

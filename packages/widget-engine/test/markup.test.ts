@@ -128,6 +128,15 @@ describe("widget markup", () => {
     expect(spec("icon", { name: "plus", strokeWidth: 2 }).children).toEqual([
       { tag: "path", attrs: { d: "M 3.75 12 H 20.25 M 12 3.75 V 20.25" } },
     ]);
+    expect(spec("select", { options: [{ value: "a", label: "A" }] }).children?.[1]?.children?.[0]?.attrs?.selected).toBe("");
+    const selectMarked = spec("select", {
+      options: [
+        { value: "a", label: "A" },
+        { value: "b", label: "B" },
+      ],
+      selected: "b",
+    });
+    expect(selectMarked.children?.[1]?.children?.map((option) => option.attrs?.selected)).toEqual([undefined, ""]);
     expect(icon.attrs?.["data-name"]).toBe("circle");
     expect(icon.attrs?.["aria-hidden"]).toBe("true");
   });

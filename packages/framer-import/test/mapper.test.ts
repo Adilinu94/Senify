@@ -10,6 +10,21 @@ const FIXTURES = join(fileURLToPath(new URL("./fixtures", import.meta.url)));
 // breakpoint with a shared base-class signature and one framer-v-<hash> each.
 
 describe("mapDocument", () => {
+  it("maps a select to the native select widget with its measured options and selected", () => {
+    const document = captureHtml({
+      html: '<div id="main"><select name="Country"><option value="us" selected>United States</option><option value="de">Germany</option></select></div>',
+    });
+    const normalized = normalize(document);
+    const mapped = mapDocument(document, normalized.rules);
+    const selects = Object.values(mapped.document.nodes).filter((node) => node.primitive === "select");
+    expect(selects).toHaveLength(1);
+    expect(selects[0]?.props["options"]).toEqual([
+      { value: "us", label: "United States" },
+      { value: "de", label: "Germany" },
+    ]);
+    expect(selects[0]?.props["selected"]).toBe("us");
+  });
+
   it("produces a valid EditorDocument shape (version 2, root, styleRules)", () => {
     const document = captureFixture(join(FIXTURES, "framer-stupendous-football-158496"));
     const normalized = normalize(document);

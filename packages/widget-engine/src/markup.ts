@@ -471,11 +471,18 @@ function describeOne(primitive: string, props: Record<string, PropValue>): Eleme
 
     case "select": {
       const options = list(props, "options");
-      const optionSpecs: ElementSpec[] = options.map((option) => ({
-        tag: "option",
-        attrs: { value: typeof option.value === "string" ? option.value : "" },
-        text: typeof option.label === "string" ? option.label : "",
-      }));
+      const selected = typeof props["selected"] === "string" ? props["selected"] : "";
+      const optionSpecs: ElementSpec[] = options.map((option, index) => {
+        const value = typeof option.value === "string" ? option.value : "";
+        // The native select marks one option: the measured `selected` value,
+        // else the first option (Ticket 03).
+        const markSelected = selected === "" ? index === 0 : value === selected;
+        return {
+          tag: "option",
+          attrs: { value, ...(markSelected ? { selected: "" } : {}) },
+          text: typeof option.label === "string" ? option.label : "",
+        };
+      });
       return {
         tag: "label",
         classes: [primitiveClass("select"), "w-field"],

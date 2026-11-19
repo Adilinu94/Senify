@@ -180,6 +180,10 @@ function primitiveFor(node: IrNode, siblings: IrNode[]): string {
       return "payload";
     case "embed":
       return "embed";
+    case "select":
+      // A native select (Ticket 03): the widget primitive carries its measured
+      // options and the selected value.
+      return "select";
     default:
       return "frame";
   }
@@ -716,6 +720,14 @@ function mapNode(node: IrNode, context: MapContext, parent: IrNode | null = null
   const widgetProps =
     widgetType === undefined ? {} : instanceWidgetProps(widgetType, node.attrs ?? {}, node.componentType);
   const props: Record<string, unknown> = { ...widgetProps };
+  if (node.kind === "select") {
+    props["options"] = node.options ?? [];
+    props["selected"] = node.selected ?? "";
+  }
+  if (node.kind === "select") {
+    props["options"] = node.options ?? [];
+    props["selected"] = node.selected ?? "";
+  }
   if (widgetType !== undefined) Object.assign(props, widgetMediaProps(widgetType, context.assets));
   if (node.kind === "placeholder" && widgetType === undefined) {
     props["label"] = "Platte · Framer-Fremdcode";
