@@ -52,20 +52,23 @@ describe("section mapping", () => {
   // (`ribbon-gallery`, `wave-background`, the four DOM widgets) belong to no v1
   // section, so the block mapping cannot name them either.
   it("only leaves the document root, the payload carrier and the widgets unused by the blocks", () => {
-    expect(unusedPrimitiveTypes()).toEqual([
-      "payload",
-      "root",
-      "ribbon-gallery",
-      "wave-background",
-      "framer-navbar",
-      "framer-footer",
-      "framer-step",
-      "framer-reviews",
-      "framer-avatar-info",
-      "framer-button",
-      "framer-stats",
-      "framer-view-all",
-    ]);
+    expect([...unusedPrimitiveTypes()].sort()).toEqual(
+      [
+        "payload",
+        "root",
+        "menu-disclosure",
+        "ribbon-gallery",
+        "wave-background",
+        "framer-navbar",
+        "framer-footer",
+        "framer-step",
+        "framer-reviews",
+        "framer-avatar-info",
+        "framer-button",
+        "framer-stats",
+        "framer-view-all",
+      ].sort(),
+    );
   });
 });
 
