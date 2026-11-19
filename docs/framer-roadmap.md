@@ -129,7 +129,7 @@ Alle Phasen starten mit der Definition of Ready aus `docs/fahrplan.md`. Jede Pha
 
 **Abhängigkeit:** F3–F6. **Arbeiten:** Referenz- und Zielserver isolieren, Quell- und Zielbrowser angleichen, Vollseiten-/Zustands- und Motion-Vergleich orchestrieren. Requests zu Framer-Domains beim Ziel sperren; zusätzlich statisches Bundle- und Laufzeitinventar prüfen. Bericht je Route und Funktion mit Status, Beleg, Konfidenz, Ursache und Dateiverweis erzeugen. Bild-/Videoeffekte nicht pauschal ausblenden. Regelsystem für sichere automatische Korrekturen und kontrollierte Wiederholung.
 
-**Gate/Done:** Erfolg, Teil-Erfolg und Fehler lassen sich durch Negativfälle nachweisen; Offline-Build und -Navigation funktionieren, eingebundene Schriften/Assets sind lokal. Ein Fehler in einer kritischen Route oder ein erkannter Framer-Runtime-Import verhindert `automatisch bestanden`. Der Bericht macht ungetestete Zustände sichtbar.
+**Gate/Done:** Erfolg, Teil-Erfolg und Fehler lassen sich durch Negativfälle nachweisen; Offline-Build und -Navigation funktionieren, eingebundene Schriften/Assets sind lokal — 19.11.: belegt durch `offline-nav-check.mts` (Routs `/` und `/contact/` 200, 0 kritische Routen, 75/75 Referenz-Assets existieren; Beleg `.scratch/framer/offline-nav-result.json`); Sammelbefinde: `.scratch/framer/sammelbefinde-2026-11-19.md`. Ein Fehler in einer kritischen Route oder ein erkannter Framer-Runtime-Import verhindert `automatisch bestanden`. Der Bericht macht ungetestete Zustände sichtbar.
 
 ### F8 — Mehrere Sites im Alltag
 

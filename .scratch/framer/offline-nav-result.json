@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "build": "C:\\Users\\adini\\projects\\Senify\\.scratch\\framer-live-2026-11-09\\structure-relay6-2026-11-10\\relay\\before",
+    "ausgabe": "C:\\Users\\adini\\projects\\Senify\\.scratch\\framer\\offline-nav-result.json",
+    "gemessen": "2026-11-19T20:49:05.990Z"
+  },
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "bodyLength": 196518,
+      "links": 32
+    },
+    {
+      "route": "/contact/",
+      "status": 200,
+      "bodyLength": 41304,
+      "links": 20
+    }
+  ],
+  "assets": {
+    "fehlgeschlagen": [],
+    "ok": 75,
+    "gesamt": 75
+  },
+  "pass": true,
+  "criticalRoutes": [],
+  "clientRoutes": [
+    "/blogs",
+    "/blogs/a-checklist-for-shipping-a-branded-client-portal-in-a-week",
+    "/blogs/custom-domains-done-right-ssl-dns-and-a-seamless-client-handoff",
+    "/blogs/your-customers-should-never-meet-your-vendors"
+  ]
+}
