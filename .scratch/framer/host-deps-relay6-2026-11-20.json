@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "build": "C:\\Users\\adini\\projects\\Senify\\.scratch\\framer-live-2026-11-09\\structure-relay6-2026-11-10\\relay\\before",
+    "routes": [
+      "/",
+      "/contact/"
+    ],
+    "gemessen": "2026-11-20T18:18:12.547Z"
+  },
+  "routes": [
+    {
+      "route": "/",
+      "domExternal": [
+        {
+          "kind": "LINK",
+          "rel": "canonical",
+          "url": "https://struktur-beleg.senify.xyz/"
+        },
+        {
+          "kind": "LINK",
+          "rel": "alternate",
+          "url": "https://struktur-beleg.senify.xyz/"
+        },
+        {
+          "kind": "LINK",
+          "rel": "alternate",
+          "url": "https://struktur-beleg.senify.xyz/"
+        },
+        {
+          "kind": "META:og:url",
+          "rel": null,
+          "url": "https://struktur-beleg.senify.xyz/"
+        },
+        {
+          "kind": "META:og:image",
+          "rel": null,
+          "url": "https://framerusercontent.com/images/G2gt4IuZyBpiFlPv6aBBzgZ5g0.png"
+        }
+      ],
+      "domLocal": [
+        "http://127.0.0.1:30287/assets/theme.css",
+        "http://127.0.0.1:30287/assets/sections.css",
+        "http://127.0.0.1:30287/_astro/_..CTfqQbde.css",
+        "http://127.0.0.1:30287/assets/_vusPzgGRqFNwz/oT9sPgIr8tjVDnF07hFawJLSpao.png?v=1794344738572",
+        "http://127.0.0.1:30287/assets/_vusPzgGRqFNwz/oT9sPgIr8tjVDnF07hFawJLSpao.png?v=1794344738572",
+        "http://127.0.0.1:30287/assets/dVDPiyPxbKp4Hj/CQs8Qt1BJi9U4vT4E3uIoQGGAg.png?v=1794344739931",
+        "http://127.0.0.1:30287/assets/PhakkR9q1FX627/w6TlvjTUaqUKAiL318JJ8h7GF4.png?v=1794344744620",
+        "http://127.0.0.1:30287/assets/I6RCUJKh7DCOvp/Vxtiis6L7KjqMoJLUVT5AZk66h0.png?v=1794344744738",
+        "http://127.0.0.1:30287/assets/eZ1L3SIcHTLhMc/Mi51S0vVKz7jDzRTbToetqcPLA.png?v=1794344744867",
+        "http://127.0.0.1:30287/assets/rtYMKzocXEGR4A/vwzz4Q4YLNpS7fEDtvz2YAzrnMc.png?v=1794344744980",
+        "http://127.0.0.1:30287/assets/iRpPq1NtFNp7Uz/472I1WpFWoGDqa4kDNBUC2Dzw8.png?v=1794344745089",
+        "http://127.0.0.1:30287/assets/PhakkR9q1FX627/w6TlvjTUaqUKAiL318JJ8h7GF4.png?v=1794344744620",
+        "http://127.0.0.1:30287/assets/I6RCUJKh7DCOvp/Vxtiis6L7KjqMoJLUVT5AZk66h0.png?v=1794344744738",
+        "http://127.0.0.1:30287/assets/eZ1L3SIcHTLhMc/Mi51S0vVKz7jDzRTbToetqcPLA.png?v=1794344744867",
+        "http://127.0.0.1:30287/assets/rtYMKzocXEGR4A/vwzz4Q4YLNpS7fEDtvz2YAzrnMc.png?v=1794344744980",
+        "http://127.0.0.1:30287/assets/iRpPq1NtFNp7Uz/472I1WpFWoGDqa4kDNBUC2Dzw8.png?v=1794344745089",
+        "http://127.0.0.1:30287/assets/Uvx0S0gOpRO7FH/prursgqbRDUYsUmCUzAeT2Un4os.png?v=1794344745192",
+        "http://127.0.0.1:30287/assets/16sRWOQC52QW9m/B1KrkfRgU9OslEcxLgupoZDG1U.png?v=1794344746889",
+        "http://127.0.0.1:30287/assets/r_--uyaT4SQ6C-/xeTf6nStFqon3g109yJvVWStb8.png?v=1794344748551",
+        "http://127.0.0.1:30287/assets/IjdsU0OEE93sFB/carlpPM1kN3CInhX3cyoiSaBeY.png?v=1794344750360",
+        "http://127.0.0.1:30287/assets/RXuTjueMotggo8/23zbhLqXWJaYKXDXfcwz403QY.png?v=1794344751370",
+        "http://127.0.0.1:30287/assets/RXuTjueMotggo8/23zbhLqXWJaYKXDXfcwz403QY.png?v=1794344751370",
+        "http://127.0.0.1:30287/assets/5B9g42sUdbnpI2/6N0wpnT9qrUmj3CBAQvNL274kw.png?v=1794344758305",
+        "http://127.0.0.1:30287/assets/XpsNfJaXYHBZz_/HPFImG3ErBvBQx9zdfdjF681s.png?v=1794344761624",
+        "http://127.0.0.1:30287/assets/J4GAXaS6IROsvU/oDx3EpbDNCleTDOp1yzOoju8fQ.png?v=1794344764285",
+        "http://127.0.0.1:30287/assets/je6GksVaX3f8v0/kKgWSPAXQwKw028gXV4A7jSvFQ.png?v=1794344766393",
+        "http://127.0.0.1:30287/assets/AJf2lUrZJNP4gt/5FvotwDcVmvrjXV6j1mf3byPk.png?v=1794344768733",
+        "http://127.0.0.1:30287/assets/la1QfWKkP_W6KG/kmzIY3DscBLklZ9EEdpqnP4YU.png?v=1794344772043",
+        "http://127.0.0.1:30287/assets/fvyTM8qj1upTWf/7Osd9PtuR2Z93lzdHhTbtb5wEI.png?v=1794344772486",
+        "http://127.0.0.1:30287/assets/LI9bKWD5XSc3Zd/NiRTSPhfqpzagfyKo7RmVTHOzs0.png?v=1794344772972",
+        "http://127.0.0.1:30287/assets/la1QfWKkP_W6KG/kmzIY3DscBLklZ9EEdpqnP4YU.png?v=1794344772043",
+        "http://127.0.0.1:30287/assets/fvyTM8qj1upTWf/7Osd9PtuR2Z93lzdHhTbtb5wEI.png?v=1794344772486",
+        "http://127.0.0.1:30287/assets/LI9bKWD5XSc3Zd/NiRTSPhfqpzagfyKo7RmVTHOzs0.png?v=1794344772972",
+        "http://127.0.0.1:30287/assets/-bTL5kAy-mBQGN/ArKOflI2SryseHrXALQrYsyeuQ.png?v=1794344773362",
+        "http://127.0.0.1:30287/assets/uPJd8sErzl_w5R/2AozQmovBqAKfVOk7UFRLBbDT9k.png?v=1794344775668",
+        "http://127.0.0.1:30287/assets/zuoUEUJlHQKSu0/t6mM8kig3sZOvT3yhUjR56Gzn24.png?v=1794344777138",
+        "http://127.0.0.1:30287/assets/_vusPzgGRqFNwz/oT9sPgIr8tjVDnF07hFawJLSpao.png?v=1794344738572",
+        "http://127.0.0.1:30287/assets/_vusPzgGRqFNwz/oT9sPgIr8tjVDnF07hFawJLSpao.png?v=1794344738572",
+        "http://127.0.0.1:30287/assets/RMwi6l1udhE7FW/EYqY35IRmtOcKcoBqziLewYOA.png?v=1794344779050",
+        "http://127.0.0.1:30287/assets/style-rules.css",
+        "http://127.0.0.1:30287/assets/vendor/lenis.min.js",
+        "http://127.0.0.1:30287/assets/page.js",
+        "http://127.0.0.1:30287/width=device-width, initial-scale=1",
+        "http://127.0.0.1:30287/Build a high end, white label client portal in minutes. Relay is a minimal, high performance Framer template designed for high ticket agencies.",
+        "http://127.0.0.1:30287/Relay | Premium Agency Client Portal",
+        "http://127.0.0.1:30287/Build a high end, white label client portal in minutes. Relay is a minimal, high performance Framer template designed for high ticket agencies.",
+        "http://127.0.0.1:30287/website",
+        "http://127.0.0.1:30287/Struktur-Beleg",
+        "http://127.0.0.1:30287/summary_large_image"
+      ],
+      "externalRequests": [],
+      "failedRequests": [],
+      "nonOkResponses": [],
+      "imgsNotDecoded": []
+    },
+    {
+      "route": "/contact/",
+      "domExternal": [
+        {
+          "kind": "LINK",
+          "rel": "canonical",
+          "url": "https://struktur-beleg.senify.xyz/contact"
+        },
+        {
+          "kind": "LINK",
+          "rel": "alternate",
+          "url": "https://struktur-beleg.senify.xyz/contact"
+        },
+        {
+          "kind": "LINK",
+          "rel": "alternate",
+          "url": "https://struktur-beleg.senify.xyz/contact"
+        },
+        {
+          "kind": "META:og:url",
+          "rel": null,
+          "url": "https://struktur-beleg.senify.xyz/contact"
+        },
+        {
+          "kind": "META:og:image",
+          "rel": null,
+          "url": "https://framerusercontent.com/images/G2gt4IuZyBpiFlPv6aBBzgZ5g0.png"
+        }
+      ],
+      "domLocal": [
+        "http://127.0.0.1:30287/assets/theme.css",
+        "http://127.0.0.1:30287/assets/sections.css",
+        "http://127.0.0.1:30287/_astro/_..CTfqQbde.css",
+        "http://127.0.0.1:30287/assets/_vusPzgGRqFNwz/oT9sPgIr8tjVDnF07hFawJLSpao.png?v=1794344738572",
+        "http://127.0.0.1:30287/assets/_vusPzgGRqFNwz/oT9sPgIr8tjVDnF07hFawJLSpao.png?v=1794344738572",
+        "http://127.0.0.1:30287/assets/_vusPzgGRqFNwz/oT9sPgIr8tjVDnF07hFawJLSpao.png?v=1794344738572",
+        "http://127.0.0.1:30287/assets/_vusPzgGRqFNwz/oT9sPgIr8tjVDnF07hFawJLSpao.png?v=1794344738572",
+        "http://127.0.0.1:30287/assets/RMwi6l1udhE7FW/EYqY35IRmtOcKcoBqziLewYOA.png?v=1794344779050",
+        "http://127.0.0.1:30287/assets/style-rules.css",
+        "http://127.0.0.1:30287/assets/vendor/lenis.min.js",
+        "http://127.0.0.1:30287/assets/page.js",
+        "http://127.0.0.1:30287/width=device-width, initial-scale=1",
+        "http://127.0.0.1:30287/Book a free 20 minute product walkthrough, no slides, just the product.",
+        "http://127.0.0.1:30287/Book a demo | Relay",
+        "http://127.0.0.1:30287/Book a free 20 minute product walkthrough, no slides, just the product.",
+        "http://127.0.0.1:30287/website",
+        "http://127.0.0.1:30287/Struktur-Beleg",
+        "http://127.0.0.1:30287/summary_large_image"
+      ],
+      "externalRequests": [],
+      "failedRequests": [],
+      "nonOkResponses": [],
+      "imgsNotDecoded": []
+    }
+  ],
+  "consoleErrors": []
+}
