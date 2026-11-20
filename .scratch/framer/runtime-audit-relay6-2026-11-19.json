@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "build": "C:\\Users\\adini\\projects\\Senify\\.scratch\\framer-live-2026-11-09\\structure-relay6-2026-11-10\\relay\\before",
+    "gemessen": "2026-11-19T21:02:38.598Z"
+  },
+  "routes": [
+    {
+      "route": "/",
+      "verdict": "refuted",
+      "signals": [
+        {
+          "kind": "own-motion-loader",
+          "strength": "neutral",
+          "detail": "Senifys eigener Motion-Lader, laedt nur lokale Dateien: Inline-Skript"
+        },
+        {
+          "kind": "script-inspected",
+          "strength": "neutral",
+          "detail": "Skript geprueft, ohne Framer-Marker und ohne dynamische Ladung: /assets/vendor/lenis.min.js"
+        },
+        {
+          "kind": "script-inspected",
+          "strength": "neutral",
+          "detail": "Skript geprueft, ohne Framer-Marker und ohne dynamische Ladung: /assets/page.js"
+        }
+      ],
+      "openQuestions": [],
+      "scriptCount": 3,
+      "networkEntries": [
+        {
+          "url": "http://127.0.0.1:10719/",
+          "resourceType": "document"
+        },
+        {
+          "url": "http://127.0.0.1:10719/assets/vendor/lenis.min.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "http://127.0.0.1:10719/assets/page.js",
+          "resourceType": "script"
+        }
+      ]
+    },
+    {
+      "route": "/contact/",
+      "verdict": "refuted",
+      "signals": [
+        {
+          "kind": "own-motion-loader",
+          "strength": "neutral",
+          "detail": "Senifys eigener Motion-Lader, laedt nur lokale Dateien: Inline-Skript"
+        },
+        {
+          "kind": "script-inspected",
+          "strength": "neutral",
+          "detail": "Skript geprueft, ohne Framer-Marker und ohne dynamische Ladung: /assets/vendor/lenis.min.js"
+        },
+        {
+          "kind": "script-inspected",
+          "strength": "neutral",
+          "detail": "Skript geprueft, ohne Framer-Marker und ohne dynamische Ladung: /assets/page.js"
+        }
+      ],
+      "openQuestions": [],
+      "scriptCount": 3,
+      "networkEntries": [
+        {
+          "url": "http://127.0.0.1:10719/contact/",
+          "resourceType": "document"
+        },
+        {
+          "url": "http://127.0.0.1:10719/assets/vendor/lenis.min.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "http://127.0.0.1:10719/assets/page.js",
+          "resourceType": "script"
+        }
+      ]
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}
