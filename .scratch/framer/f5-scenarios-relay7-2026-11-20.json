@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "build": "C:\\Users\\adini\\projects\\Senify\\.scratch\\framer-live-2026-11-09\\structure-relay7-2026-11-11\\relay\\before",
+    "route": "/",
+    "gemessen": "2026-11-20T17:53:11.399Z"
+  },
+  "scenarios": {
+    "scroll": {
+      "start": {
+        "scrollY": 0,
+        "linkCount": 32,
+        "textlinkColor": "rgb(0, 0, 238)",
+        "textlinkDecoration": "underline"
+      },
+      "mid": {
+        "scrollY": 275,
+        "linkCount": 32,
+        "textlinkColor": "rgb(0, 0, 238)",
+        "textlinkDecoration": "underline"
+      },
+      "bottom": {
+        "scrollY": 4927,
+        "linkCount": 32,
+        "textlinkColor": "rgb(0, 0, 238)",
+        "textlinkDecoration": "underline"
+      },
+      "back": {
+        "scrollY": 341,
+        "linkCount": 32,
+        "textlinkColor": "rgb(0, 0, 238)",
+        "textlinkDecoration": "underline"
+      },
+      "errors": []
+    },
+    "textlinkHover": {
+      "hover": {
+        "links": 32,
+        "hoverCssRules": 0,
+        "checked": [
+          {
+            "index": 0,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 1,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 2,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 3,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 4,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 5,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 6,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 7,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 8,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 9,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 10,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 11,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 12,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 13,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 14,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 15,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 16,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 17,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 18,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 19,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 20,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 21,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 22,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 23,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 24,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 25,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 26,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 27,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 28,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 29,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 30,
+            "href": "",
+            "changed": {}
+          },
+          {
+            "index": 31,
+            "href": "",
+            "changed": {}
+          }
+        ]
+      },
+      "errors": [
+        "textlink-hover: kein Link (40) zeigt visuelle Änderung (Farbe/Decoration/Gewicht/Transform) — Build hat keine :hover-Regeln"
+      ]
+    },
+    "navigation": {
+      "links": 28,
+      "errors": []
+    }
+  },
+  "errors": [
+    "textlink-hover: kein Link (40) zeigt visuelle Änderung (Farbe/Decoration/Gewicht/Transform) — Build hat keine :hover-Regeln"
+  ]
+}
