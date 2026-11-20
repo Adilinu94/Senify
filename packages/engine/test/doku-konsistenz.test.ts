@@ -279,7 +279,9 @@ describe("Doku-Waechter: die Moduluebersicht gehoert dem Generator", () => {
     // Grund, warum ein iframe nicht uebernommen wird (`srcdoc`, Schema, fehlend).
     // 79 seit dem 11.11.2026: `splitAppearTransform` haelt die prozentuale
     // Zentrierung im Ruhezustand und verschiebt nur den Bewegungsanteil.
-    expect(funktionen(capture), "capture-html.ts hat eine andere Zahl Funktionen").toBe(79);
+    // 80 seit 20.11.2026: natives Select (Commit 19a596d) — `selectOptionsOf`
+    // scannt den HTML-Baum nach Selects mit Optionen und dem `selected`-Wert.
+    expect(funktionen(capture), "capture-html.ts hat eine andere Zahl Funktionen").toBe(80);
     // 57 seit dem 26.10.2026: der fremde Commit 7a5b838 (Browser-Abgriff der
     // Animationen) hat drei Funktionen ergaenzt. Der Waechter hat es sofort
     // gemeldet - genau dafuer steht er hier. Der Bericht nennt dieselbe Zahl.
@@ -303,7 +305,9 @@ describe("Doku-Waechter: die Moduluebersicht gehoert dem Generator", () => {
     // Design-Canvas auch in einem Seiten-Wrapper und bevorzugt Pixelbreiten.
     // 70 seit dem 16.11.2026: `instanceWidgetProps` liest Avatar-, Button-,
     // Ticker- und View-all-Instanzwerte aus den XML-Attributen.
-    expect(funktionen(mapper), "mapper.ts hat eine andere Zahl Funktionen").toBe(70);
+    // 72 seit 20.11.2026: natives Select (Commit 19a596d) und Disclosure-Primitiv
+    // (Commit c9aedbb) ergänzen den Mapper-Scan; die Basis steht seit dem 16.11.
+    expect(funktionen(mapper), "mapper.ts hat eine andere Zahl Funktionen").toBe(72);
 
     // Der CSS-Block wird ueber ANKER geprueft, nicht ueber Zeilennummern.
     //
@@ -333,7 +337,7 @@ describe("Doku-Waechter: die Moduluebersicht gehoert dem Generator", () => {
   it("begruendet den Inspektor mit der gemessenen Zahl", () => {    // Der Befund vom 26.10.2026: `inspector.ts` war mit 1 884 Zeilen die
     // drittgroesste Datei, und die Begruendung sagte nur "eine Closure". Das
     // ist wahr, aber es sagt nicht, ob die Closure teilbar waere. Die
-    // Messung sagt: nein - 22 Renderer, keiner haengt nur an `doc`,
+    // Messung sagt: nein - 24 Renderer, keiner haengt nur an `doc`,
     // `renderFieldRow` allein nennt elf Fremdnamen.
     //
     // Diese Aussage ist pruefbar, also wird sie geprueft. Sonst ist sie in
