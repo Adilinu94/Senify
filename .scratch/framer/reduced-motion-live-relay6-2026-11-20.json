@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "build": "C:\\Users\\adini\\projects\\Senify\\.scratch\\framer-live-2026-11-09\\structure-relay6-2026-11-10\\relay\\before",
+    "route": "/",
+    "prefersReducedMotion": "reduce",
+    "gemessen": "2026-11-20T17:20:04.732Z"
+  },
+  "ergebnis": {
+    "total": 39,
+    "bad": [],
+    "nachMs": [],
+    "warnings": [],
+    "rows": [
+      {
+        "cls": "w-frame w-frame--block framer-8a5eda-89 fi-8a5eda-appear-943 __senify_scope_fi-8a5eda-60",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-heading framer-8a5eda-101 fi-8a5eda-appear-1 __senify_scope_fi-8a5eda-64",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-106 fi-8a5eda-appear-940 __senify_scope_fi-8a5eda-65",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--block framer-8a5eda-112 fi-8a5eda-appear-941 __senify_scope_fi-8a5eda-67",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-123 fi-8a5eda-appear-942 __senify_scope_fi-8a5eda-74",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-144 fi-8a5eda-appear-5 __senify_scope_fi-8a5eda-83",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-heading framer-8a5eda-201 fi-8a5eda-appear-6 __senify_scope_fi-8a5eda-153",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-206 fi-8a5eda-appear-944 __senify_scope_fi-8a5eda-154",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-heading framer-8a5eda-201 fi-8a5eda-appear-99 __senify_scope_fi-8a5eda-157",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-206 fi-8a5eda-appear-1036 __senify_scope_fi-8a5eda-158",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-heading framer-8a5eda-201 fi-8a5eda-appear-190 __senify_scope_fi-8a5eda-161",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-206 fi-8a5eda-appear-1126 __senify_scope_fi-8a5eda-162",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-heading framer-8a5eda-201 fi-8a5eda-appear-282 __senify_scope_fi-8a5eda-165",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-206 fi-8a5eda-appear-1217 __senify_scope_fi-8a5eda-166",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-heading framer-8a5eda-235 fi-8a5eda-appear-369 __senify_scope_fi-8a5eda-176",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-240 fi-8a5eda-appear-1303 __senify_scope_fi-8a5eda-177",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-heading framer-8a5eda-235 fi-8a5eda-appear-450 __senify_scope_fi-8a5eda-189",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-240 fi-8a5eda-appear-1383 __senify_scope_fi-8a5eda-190",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-heading framer-8a5eda-266 fi-8a5eda-appear-557 __senify_scope_fi-8a5eda-194",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-240 fi-8a5eda-appear-1489 __senify_scope_fi-8a5eda-195",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-137 fi-8a5eda-appear-1609 __senify_scope_fi-8a5eda-207",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-137 fi-8a5eda-appear-1606 __senify_scope_fi-8a5eda-210",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-137 fi-8a5eda-appear-1602 __senify_scope_fi-8a5eda-213",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-315 fi-8a5eda-appear-682 __senify_scope_fi-8a5eda-221",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-315 fi-8a5eda-appear-683 __senify_scope_fi-8a5eda-227",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-329 fi-8a5eda-appear-684 __senify_scope_fi-8a5eda-233",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-462 fi-8a5eda-appear-845 __senify_scope_fi-8a5eda-354",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-487 fi-8a5eda-appear-846 __senify_scope_fi-8a5eda-385",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-462 fi-8a5eda-appear-847 __senify_scope_fi-8a5eda-425",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--block framer-8a5eda-212 fi-8a5eda-appear-1784 __senify_scope_fi-8a5eda-436",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-478 fi-8a5eda-appear-1785 __senify_scope_fi-8a5eda-437",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--block framer-8a5eda-212 fi-8a5eda-appear-1786 __senify_scope_fi-8a5eda-438",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-212 fi-8a5eda-appear-1787 __senify_scope_fi-8a5eda-439",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-539 fi-8a5eda-appear-1773 __senify_scope_fi-8a5eda-486",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-body framer-8a5eda-541 fi-8a5eda-appear-1809 __senify_scope_fi-8a5eda-487",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-651 fi-8a5eda-appear-935 __senify_scope_fi-8a5eda-756",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-651 fi-8a5eda-appear-936 __senify_scope_fi-8a5eda-768",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-651 fi-8a5eda-appear-937 __senify_scope_fi-8a5eda-780",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      },
+      {
+        "cls": "w-frame w-frame--flex framer-8a5eda-772 fi-8a5eda-appear-938 __senify_scope_fi-8a5eda-905",
+        "animationName": "none",
+        "opacity": "1",
+        "animationDelay": "0s",
+        "transitionDelay": "0s",
+        "hasNachMs": false
+      }
+    ]
+  }
+}
