@@ -40,6 +40,11 @@ describe("senify skill pack", () => {
     expect(skill).toBeDefined();
     expect(skill?.content).toBe(source);
     expect(skill?.content).toContain("Repos/<projektname>-html/");
+    expect(skill?.content).toContain("scripts/framer-to-html/cli.mjs");
+    expect(skill?.content).toContain("cli.mjs convert --url");
+    expect(skill?.content).toContain("UNFRAMER_MCP_URL");
+    expect(skill?.content).toContain("Reanimate");
+    expect(skill?.content).toContain("Phone Open");
     const router = skillFiles().find((file) => file.name === "router.md");
     expect(router?.content).toContain("framer-to-html.md");
   });

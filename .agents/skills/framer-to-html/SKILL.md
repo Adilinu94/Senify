@@ -1,7 +1,7 @@
 ---
 name: framer-to-html
 description: "Framer-Sites als natives HTML/CSS/JS reproduzieren, wenn im Senify-Projekt Unframer, Playwright, lokale Assets und ein visueller Live-Diff benötigt werden."
-version: 1.0.0
+version: 1.2.0
 ---
 
 # Framer to HTML
@@ -11,6 +11,7 @@ Dieser projektnahe Skill nutzt das Senify-Skill-Pack als verbindliche Quelle.
 ## Anleitung
 
 - [Framer to HTML — vollständige Anleitung](../../packages/skills/skills/framer-to-html.md)
+- [Toolkit-CLI](../../../scripts/framer-to-html/cli.mjs) für Build, Motion-Capture und Verifikation
 - [Dokumentierte Quelle](../../docs/skills/framer-to-html/SKILL.md)
 
 ## Anwenden, wenn
