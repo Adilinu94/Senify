@@ -1,7 +1,7 @@
 # Klick-Menü (Mobil) öffnet im Build nicht
 
-Status: offen — Ursache belegt (12.11.2026), Korrektur nicht umgesetzt
-Label: ready-for-human (Produktfrage: JS im Bake / Klick-Zustände)
+Status: teilweise implementiert — Disclosure-Roundtrip und Chocolate-Menü-Messung offen (24.11.2026)
+Label: ready-for-agent (04a/04b)
 Type: task
 
 ## Befund

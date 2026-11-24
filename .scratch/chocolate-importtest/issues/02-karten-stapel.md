@@ -1,7 +1,7 @@
 # Karten-Stapel auf Home überlappt auf Tablet/Mobil
 
-Status: offen — Symptom belegt (12.11.2026), Ursache vermutet, noch nicht knotengenau gemessen
-Label: ready-for-agent (erste Scheibe: Messung)
+Status: gelöst durch Ticket 05 (12.11.2026)
+Label: ready-for-human (Abschluss dokumentiert)
 Type: task
 
 ## Befund

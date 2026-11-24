@@ -18,6 +18,7 @@ import { skillFiles } from "@senify/skills";
 const KEPT_NAMES = new Map<string, string>([
   ["dry_run", "a flag of a mutation batch, not a tool"],
   ["invalid_input", "an error category, not a tool"],
+  ["node_modules", "a dependency directory, not a tool"],
 ]);
 
 // A tool name looks like `apply_mutations`: lower case, words joined by an

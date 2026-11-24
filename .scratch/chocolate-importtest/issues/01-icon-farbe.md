@@ -1,7 +1,7 @@
 # Icon-Farbe und Icon-Maske gehen beim Import verloren
 
-Status: offen — Ursache belegt (12.11.2026), Korrektur nicht umgesetzt
-Label: ready-for-agent (Scheibe 01a), needs-info (Scheibe 01b)
+Status: geschlossen — 01a umgesetzt, 01b wontfix (gemessen, 24.11.2026)
+Label: wontfix (01b); 01a abgeschlossen
 Type: task
 
 ## Befund

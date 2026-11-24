@@ -24,6 +24,7 @@ Read this file first: it routes a job to the right tool or reference.
 | Deliver the release publicly | `senify-review.md`: `deploy_site` → `list_deployments` (static target or hosted provider) |
 | Bring back an old page state | `restore_revision` (append-only: becomes a new draft) |
 | Build in the style of a reference | `senify-referenz-redesign.md`: `search_references` → `get_reference` → `plan_redesign` → `create_redesign_proposal` → human chooses one Direction Card → `get_redesign_proposal` → `get_page`/`get_section`/`apply_mutations` → `diff_reference`/`get_design_report`/`create_preview` → `submit_for_review` |
+| Clone a Framer site as native HTML | `framer-to-html.md` (workspace skill: Unframer, Playwright, local assets, interaction replay and visual diff) |
 | Manage the reference library | `create_manual_reference` / `update_reference` / `update_reference_doc` / `delete_reference`; profile edits via `edit_reference_profile` (append-only revisions); DNA via `get_reference_settings` / `set_reference_settings` |
 | Just looking around (read-only) | `senify-review.md` “Read-only inspections”: token with scope `read`, no writes — the documented standard for inspection agents |
 
@@ -37,6 +38,7 @@ Read this file first: it routes a job to the right tool or reference.
 - `senify-cms.md` — collections, entries, submissions, media (load for editorial jobs).
 - `senify-review.md` — preview, review, release, deploy, read-only inspections (load for handover jobs).
 - `senify-referenz-redesign.md` — reference vault, chosen redesign direction, editable draft, visual checks and review.
+- `framer-to-html.md` — clone a Framer site into native HTML/CSS/JS, including assets, interactions and visual verification.
 - `assets.md` — asset sourcing, licences and alt-text rules.
 - `images.md` — generating images with the engine (provider chain, prompt recipe, error cases).
 - `motion.md` — motion presets, the spec, site profiles and the hard guardrails.

@@ -10,11 +10,11 @@ Visuellen Vergleich (Screenshot Live vs Replica), Textinhalt, DOM-Struktur, Inte
 
 ## Werkzeuge im Senify-Workspace
 
-- **Playwright** (`Senify/node_modules/playwright`) — Browser-Automatisierung, DOM-Inspektion, Screenshots, Skripte in eigener Datei laufen.
-- **cheerio** (`Senify/node_modules/cheerio`) — DOM-Parsing/Manipulation (SSR-Text, Style-Extraktion).
-- **pngjs + pixelmatch** (`Senify/node_modules/`) — Screenshot-Analyse (siehe Pitfall: pixelmatch-Import liefert Broken; manuelle Diff verwenden, siehe `compare4.mjs`).
+- **Playwright** (`node_modules/playwright` im Workspace-Root) — Browser-Automatisierung, DOM-Inspektion, Screenshots, Skripte in eigener Datei laufen.
+- **cheerio** (`node_modules/cheerio` im Workspace-Root) — DOM-Parsing/Manipulation (SSR-Text, Style-Extraktion).
+- **pngjs + pixelmatch** (`node_modules/` im Workspace-Root) — Screenshot-Analyse (siehe Pitfall: pixelmatch-Import liefert Broken; manuelle Diff verwenden, siehe `compare4.mjs`).
 - **Unframer-MCP** — per HTTP (falls nicht als MCP registriert: direkt `curl`/`node` POST an die MCP-URL, siehe `mcp.mjs`), oder als registriertes MCP.
-- **Node-Skripte**: eigene Datei pro Schritt im Command Code-Scratchpad (Pattern: `import { pathToFileURL } from 'node:url'; const { chromium } = await import(pathToFileURL('C:/Users/adini/projects/Senify/node_modules/playwright/index.mjs').href);`).
+- **Node-Skripte**: eigene Datei pro Schritt im Command Code-Scratchpad (Pattern: `const { chromium } = await import('playwright');`).
 
 ## Pipeline
 
@@ -76,13 +76,15 @@ curl https://numerous-course-813590.framer.app/ -o live.html
 
 Beleg: Chocolate-Project `chocolate-attributes-385353.framer.app`, "Astra — People Operations Platform", Root-Sitemap, 9 Seiten, Seite "Security Certification Grid" in About, "Trusted Companies Logo Ticker", Kontaktseite.
 
+**Reproduzierbarkeit (24.11.2026):** Die unten genannten Chocolate-Skripte (`verify-chocolate.mjs`, `probe-rep-fail-chocolate.mjs`, `textdiff-chocolate.mjs`, `build-chocolate.mjs`, `patch-chocolate.mjs`, `compare4-chocolate.mjs`) fehlen in beiden Repositories. Die Werte bleiben historische lokale Messergebnisse, kein aktuell reproduzierbares Gate.
+
 - **Dark-Theme-Match (Pitfall):** Chocolate rendert Im Live dunkel (Body-Bg `rgb(15,14,13)`, Navs dunkel). Replica baut Standardhell (`body #fafaf9`). Fit:
   1. `patch-chocolate.mjs` hängt an `Repos/chocolate-html/assets/css/styles.css` den Theme-Match-Block (`html body { background-color: rgb(15, 14, 13); }` + Nav-Regeln `nav[data-framer-name="hero page header"]`, `nav[data-framer-name="Phone"]`).
   2. Rep-Screenshots mit `emulateMedia({ colorScheme: 'dark' })` erstellen (Live-Screenshots sind dunkel — der headless-Browser rendert Standardhell).
   Ergebnis: rep-top vs live-top **1.55 % Diff** (vorher 69 %), rep-full 6.09 % (vorher 90 %).
 - **Badge (Made with Framer):** Im Live sichtbar: `div#__framer-badge-container` → `a.Light` @ [1280,842,140×38] (Live-Browser Dark; Bar @ [0,822,1440,78]). Build-Treiber (`build-chocolate.mjs`) behält den Container. Patch (`patch-chocolate.mjs`): `a.Light` → `position: fixed; right: 20px; top: 842px; width: 140px; height: 38px;` (Viewport-relativ; Chocolate @1440 messbar), `Backdrop` → `absolute; left:1px; top:1px; 138×36`, inner `p` → `position: static` (Live-Settled).
 - **Security Certification Grid Dup (Pitfall):** Live: 3× `Security Section` (vis) + 1 unsichtbares unnamtes D-`EU dataresidency`; Replica hat 2 D-Duplikate. Patch-Regel (`patch-chocolate.mjs`): alle unsichtbaren unnamten D-Kinder mit Text `EU dataresidency` bis auf 1 remove (Live-Parity).
-- **Verifikationsbelege Chocolate:** `verify-chocolate.mjs`: `PHONE MENU: {"navName":"Phone Open","navHasOpen":true,"toggleName":"Open","toggleHasOpen":true,"menuKids":3}`, `ERRORS: []`. `probe-rep-fail-chocolate.mjs`: 0 `[failed]`, 0 `[console-error]`. `textdiff-chocolate.mjs`: `MISSING: 0, EXTRA: 0`.
+- **Historische Verifikationsbelege Chocolate:** `verify-chocolate.mjs`: `PHONE MENU: {"navName":"Phone Open","navHasOpen":true,"toggleName":"Open","toggleHasOpen":true,"menuKids":3}`, `ERRORS: []`. `probe-rep-fail-chocolate.mjs`: 0 `[failed]`, 0 `[console-error]`. `textdiff-chocolate.mjs`: `MISSING: 0, EXTRA: 0`.
 - **Screenshot-Zustand:** rep-phone vs live-phone 4.20 %, rep-phone-menu vs live-phone-menu 4.30 % (mit Dark-Emulation). rep-phone vs rep-phone-menu 41 % — erwartet: Menu öffnet.
 
 ## Artifacts (Projektordner)

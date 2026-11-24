@@ -17,7 +17,7 @@
 
 **R5 geschlossen:** `NodeTree` bleibt die Persistenzwahrheit; der Legacy-Editor `packages/editor/src/mount.ts` ist gelöscht. Der Canvas (`editor/src/canvas/`) ist aktiv. `FrameRenderer` liegt als gemeinsamer Typ in `packages/editor/src/frame-renderer.ts`; `?view=editor` wird sichtbar auf Canvas umgeleitet. Belege: `packages/app/test/server.test.ts`, `packages/app/test/canvas-view-browser.test.ts`.
 
-**MCP-Manifest und Paging:** `@senify/manifest` hält generierte Tool-Fakten (106 Werkzeuge, inkl. aller gerufenen Routen) und ist die eine Quelle: Docs-Portal und Routenmatrix lesen daraus, der Server spiegelt seine Fakten per Test. `packages/engine/src/paging.ts` definiert das HTTP-Paging; die paginierten MCP-Listenwerkzeuge bieten `limit`/`offset` mit `total`/`hasMore` an, und 12 Werkzeuge (6 lesend, 6 schreibend) deklarieren `outputSchema` (R8 geschlossen).
+**MCP-Manifest und Paging:** `@senify/manifest` hält generierte Tool-Fakten (114 Werkzeuge, Stand 24.11.2026, inkl. aller gerufenen Routen) und ist die eine Quelle: Docs-Portal und Routenmatrix lesen daraus, der Server spiegelt seine Fakten per Test. `packages/engine/src/paging.ts` definiert das HTTP-Paging; die paginierten MCP-Listenwerkzeuge bieten `limit`/`offset` mit `total`/`hasMore` an, und 12 Werkzeuge (6 lesend, 6 schreibend) deklarieren `outputSchema` (R8 geschlossen).
 
 ## Referenz-Redesign
 
@@ -147,7 +147,7 @@ R1 ist durch Build und angeschlossenes Artefakt-Gate implementierungsseitig gesc
 | R5 | Legacy-Editor → Canvas | geschlossen: Legacy-Datei entfernt, Redirect sichtbar | `mount.ts` gelöscht, `frame-renderer.ts`, Canvas-/Server-Tests |
 | R6 | Write → Idempotency-Abschluss | geschlossen | `http.ts`, `idempotency.test.ts`, `error-paths.test.ts` |
 | R7 | Release → Snapshots | geschlossen: Assets, Components, Payloads und Entries; begrenzter Asset-Restore-Fehlerfall | `types.ts`, `lifecycle.ts`, `release-manifest.test.ts` |
-| R8 | MCP → Schema/Pagination/Manifest | Integrationsprüfung offen: Paging, Output-Schemas und Manifest sind zusammengeführt; der Gesamt-Gate steht aus | `mcp/src/tools.ts`, `mcp/src/server.ts`, `manifest/`, `engine/src/paging.ts`, `engine/src/route-matrix.ts` |
+| R8 | MCP → Schema/Pagination/Manifest | **geschlossen:** Integrations-Merge `db43fe3` am 09.11.2026 vollständig gegatet; aktueller Arbeitszweig am 24.11.2026 gezielt nachgeprüft | `mcp/src/tools*.ts`, `mcp/src/server.ts`, `manifest/`, `engine/src/paging.ts`, `engine/src/route-matrix.ts` |
 | R9 | Style-Registry → Klassen-Rename | geschlossen | `style-rules.test.ts` |
 | R10 | Import → Dateien | Kompensation neuer Uploads nach Commit-Fehler belegt; keine gemeinsame Datei-/DB-Transaktion | `imports.ts`, `imports.test.ts` |
 | R11 | Nachweis → CI | Gates vorhanden und auf dem Folge-Diff lokal bestanden | `verify.yml`, `vitest.config.ts`, `test:postgres`, `error-paths.test.ts` |
@@ -161,4 +161,4 @@ R1 ist durch Build und angeschlossenes Artefakt-Gate implementierungsseitig gesc
 | R19 | Route-Matrix -> Drift-Tor | geschlossen: `pnpm route-matrix:check`, Generator sortiert die Module | `docs/fahrplan.md` (—) |
 | R20 | Bake-Lease -> Build-Timeout | geschlossen: Lease = Build-Frist plus fuenf Minuten, `job-leases.test.ts` | `docs/fahrplan.md` (—) |
 | R21 | Keine Lizenz | **geschlossen (24.10.2026)**: alle Rechte vorbehalten, Rechteinhaber Adrian Nick; `LICENSE` im Wurzelverzeichnis, `license: UNLICENSED` in `package.json`. Nutzung durch Dritte nur per gesonderter Vereinbarung. | `docs/fahrplan.md` (R21), `LICENSE` |
-| R22 | Import-Fidelity (Icons, Karten-Stapel, Selects, Klick-Menü) | offen (26.11.2026): Ticket 03 (natives Select) und Ticket 04 (Disclosure-Primitiv) als Produktfragen beschlossen + umgesetzt: natives Select — Browser-Capture Live-Messung (globale `select.value`), IR-Folie + Widget-Primitiv mit Measurement (Commit 19a596d); Disclosure-Primitiv `menu-disclosure` (details/summary, kein JS) — Katalog/Markup/Mapper (Commit c9aedbb); belegt: Icon-Farbe/Maske, Karten-Stapel (12.11.2026); Selects/Klick-Menü demnächst bei den folgenden Relay-Abnahmen | `docs/fahrplan.md` (R22), `.scratch/chocolate-importtest/issues/01…04` |
+| R22 | Import-Fidelity (Icons, Karten-Stapel, Selects, Klick-Menü) | **teilweise geschlossen (24.11.2026):** Icon-Farbe/Maske und Karten-Stapel belegt; natives Select (Browser-Capture `select.value`, IR und Widget, Commit `19a596d`) sowie Disclosure `menu-disclosure` (Commit `c9aedbb`) implementiert. Offen: Select-Laufzeit/Bake-Abnahme, Disclosure-Roundtrip mit Links und knotengenaue Chocolate-Menü-Messung | `docs/fahrplan.md` (R22), `.scratch/chocolate-importtest/issues/01…04` |

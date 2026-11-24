@@ -1,7 +1,7 @@
 # Formular-Selects werden zu statischem Text flattet
 
-Status: offen — Ursache belegt (12.11.2026), Korrektur nicht umgesetzt
-Label: ready-for-human (Produktfrage: neues Select-Primitive)
+Status: implementiert — End-to-End-Abnahme offen (24.11.2026)
+Label: ready-for-agent (Laufzeit-Auswahl und Bake-Abnahme)
 Type: task
 
 ## Befund

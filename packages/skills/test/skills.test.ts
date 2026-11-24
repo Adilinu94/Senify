@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { skillFiles, skillsDir } from "@senify/skills";
 
@@ -27,6 +29,19 @@ describe("senify skill pack", () => {
     expect(router?.content).toContain("get_section");
     expect(router?.content).toContain("Tokens before literals");
     expect(router?.content).toContain("Drafts first");
+  });
+
+  it("ships the Framer-to-HTML skill from its documented source", () => {
+    const skill = skillFiles().find((file) => file.name === "framer-to-html.md");
+    const source = readFileSync(
+      fileURLToPath(new URL("../../../docs/skills/framer-to-html/SKILL.md", import.meta.url)),
+      "utf8",
+    );
+    expect(skill).toBeDefined();
+    expect(skill?.content).toBe(source);
+    expect(skill?.content).toContain("Repos/<projektname>-html/");
+    const router = skillFiles().find((file) => file.name === "router.md");
+    expect(router?.content).toContain("framer-to-html.md");
   });
 
   it("documents the asset workflow with licence and alt-text rules", () => {

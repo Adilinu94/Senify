@@ -31,6 +31,7 @@ export const ELEMENT_ICONS: Readonly<Record<string, EditorIconName>> = {
   submit: "send",
   table: "table",
   accordion: "accordion",
+  "menu-disclosure": "accordion",
   divider: "divider",
   embed: "code",
   collection: "collection",
