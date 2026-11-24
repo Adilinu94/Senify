@@ -128,7 +128,7 @@ describe("widget markup", () => {
     expect(spec("icon", { name: "plus", strokeWidth: 2 }).children).toEqual([
       { tag: "path", attrs: { d: "M 3.75 12 H 20.25 M 12 3.75 V 20.25" } },
     ]);
-    expect(spec("select", { options: [{ value: "a", label: "A" }] }).children?.[1]?.children?.[0]?.attrs?.selected).toBe("");
+    expect(spec("select", { options: [{ value: "a", label: "A" }] }).children?.[1]?.children?.[0]?.attrs?.selected).toBe(true);
     const selectMarked = spec("select", {
       options: [
         { value: "a", label: "A" },
@@ -136,16 +136,22 @@ describe("widget markup", () => {
       ],
       selected: "b",
     });
-    expect(selectMarked.children?.[1]?.children?.map((option) => option.attrs?.selected)).toEqual([undefined, ""]);
+    expect(selectMarked.children?.[1]?.children?.map((option) => option.attrs?.selected)).toEqual([undefined, true]);
     // Ticket 04: the disclosure menu renders as details/summary with the
     // trigger and the item links.
     const menu = spec("menu-disclosure", {
       trigger: "Menü",
-      items: [{ label: "Home" }, { label: "Über uns" }],
+      items: [{ label: "Home", href: "/", target: "_blank" }, { label: "Über uns", href: "/ueber" }],
     });
     expect(menu.tag).toBe("details");
     expect(menu.children?.map((child) => child.tag)).toEqual(["summary", "ul"]);
     expect(menu.children?.[1]?.children?.map((item) => item.children?.[0]?.text)).toEqual(["Home", "Über uns"]);
+    expect(menu.children?.[1]?.children?.[0]?.children?.[0]?.attrs).toMatchObject({
+      href: "/",
+      target: "_blank",
+      rel: "noopener noreferrer",
+    });
+    expect(menu.children?.[1]?.children?.[1]?.children?.[0]?.attrs).toMatchObject({ href: "/ueber" });
     expect(icon.attrs?.["data-name"]).toBe("circle");
     expect(icon.attrs?.["aria-hidden"]).toBe("true");
   });

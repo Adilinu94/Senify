@@ -593,7 +593,7 @@ export const PRIMITIVES: readonly PrimitiveDefinition[] = [
     name: "Menü (Disclosure)",
     category: "basic",
     description:
-      "Ausklappbares Menü als Disclosure: Knopf-Trigger (`summary`) und eine aufklappbare Liste (`ul`). Native `details`/`summary`: klickbar ohne JavaScript, `aria-expanded` rotiert, Escape schließt.",
+      "Ausklappbares Menü als Disclosure: Knopf-Trigger (`summary`) und eine aufklappbare Liste (`ul`). Native `details`/`summary`: klickbar ohne JavaScript.",
     container: false,
     allowedChildren: "none",
     slots: {},
@@ -602,8 +602,12 @@ export const PRIMITIVES: readonly PrimitiveDefinition[] = [
       repeater(
         "items",
         "Punkte",
-        [text("label", "Punkt")],
-        [{ label: "Home" }, { label: "Über uns" }],
+        [
+          text("label", "Punkt"),
+          url("href", "Ziel", ""),
+          choose("target", "Ziel-Fenster", O(["", "Gleiches Fenster"], ["_blank", "Neuer Tab"]), ""),
+        ],
+        [{ label: "Home", href: "/" }, { label: "Über uns", href: "/ueber" }],
         { minItems: 1, maxItems: 12 },
       ),
     ],

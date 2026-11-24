@@ -25,8 +25,9 @@ async function readDeviceMarkup(
   context: import("playwright").BrowserContext,
   url: string,
   loaderTimeoutMs: number,
-): Promise<Partial<Record<"tablet" | "mobile", string>>> {
+): Promise<{ markup: Partial<Record<"tablet" | "mobile", string>>; disclosures: DisclosureMeasurement[] }> {
   const out: Partial<Record<"tablet" | "mobile", string>> = {};
+  const disclosures: DisclosureMeasurement[] = [];
   for (const entry of DEVICE_WIDTHS) {
     const page = await context.newPage();
     try {
@@ -45,13 +46,16 @@ async function readDeviceMarkup(
       // passes belong to the main page.
       await settlePage(page, 0, true);
       out[entry.device] = await page.content();
+      if (entry.device === "mobile") {
+        disclosures.push(...await measureDisclosures(page, url));
+      }
     } catch {
       // Nothing to merge for this width.
     } finally {
       await page.close().catch(() => undefined);
     }
   }
-  return out;
+  return { markup: out, disclosures };
 }
 
 // The browser capture (plan.md S2.1/S2.2): load the live page in Chromium,
@@ -78,6 +82,7 @@ import { SenifyError } from "@senify/core";
 import { blockedAddressError, isAllowedBrowserUrl } from "@senify/core/net";
 import { captureHtml, type CaptureHtmlInput } from "./capture-html.ts";
 import { measureHover, mergeHoverMeasurements, type HoverMeasurement } from "./capture-hover.ts";
+import { measureDisclosures, type DisclosureMeasurement } from "./capture-disclosure.ts";
 import type {
   FramerIrDocument,
   IrAppearSpec,
@@ -136,6 +141,8 @@ export type BrowserCaptureResult = {
   // does the variant class the narrow width resolves. The device variants are
   // read from it; nothing else.
   deviceMarkup?: Partial<Record<"tablet" | "mobile", string>>;
+  // Runtime click menus measured on the phone build before its markup was read.
+  disclosures?: DisclosureMeasurement[];
   // Raw probe evidence for the report: IO registrations, listeners, WAAPI
   // shapes with `iterations: null` (the measured loop form).
   probe: {
@@ -917,7 +924,8 @@ export async function captureBrowser(input: CaptureBrowserInput): Promise<Browse
     // A load per width is the only way to see the other variant. It is a page of
     // its own in the same context (the runtime has to build that tree), and only
     // its device variants are read.
-    const deviceMarkup = await readDeviceMarkup(context, input.url, input.loaderTimeoutMs ?? 8_000);
+    const deviceRead = await readDeviceMarkup(context, input.url, input.loaderTimeoutMs ?? 8_000);
+    const deviceMarkup = deviceRead.markup;
     // The scroll settle: sections first, then a coarse sweep, images and fonts,
     // and a second/third pass when lazy content grew the page. The loader is
     // already gone; the freeze keeps the baseline deterministic.
@@ -1104,8 +1112,8 @@ export async function captureBrowser(input: CaptureBrowserInput): Promise<Browse
     // `selected` attribute. Read the live value of every select BEFORE the
     // context closes; the IR nodes get the values after captureHtml.
     const selectValues = (await page.evaluate(
-      "document.querySelectorAll('select').length > 0 ? [...document.querySelectorAll('select')].map((el) => el.value) : []",
-    )) as string[];
+      "document.querySelectorAll('select').length > 0 ? [...document.querySelectorAll('select')].map((el) => ({ name: el.getAttribute('name') ?? '', value: el.value })) : []",
+    )) as { name: string; value: string }[];
 
     await context.close();
 
@@ -1126,7 +1134,9 @@ export async function captureBrowser(input: CaptureBrowserInput): Promise<Browse
       };
       for (const pageEntry of document.pages) collectSelects(pageEntry.root);
       for (const [index, node] of selects.entries()) {
-        node.selected = selectValues[index] ?? node.selected ?? null;
+        const name = node.attrs?.["name"] ?? "";
+        const live = selectValues.find((entry) => entry.name !== "" && entry.name === name) ?? selectValues[index];
+        node.selected = live?.value ?? node.selected ?? null;
       }
     }
     if (loader.detected) {
@@ -1194,6 +1204,7 @@ export async function captureBrowser(input: CaptureBrowserInput): Promise<Browse
       completeness,
       earlyMarkup,
       ...(Object.keys(deviceMarkup).length === 0 ? {} : { deviceMarkup }),
+      ...(deviceRead.disclosures.length === 0 ? {} : { disclosures: deviceRead.disclosures }),
       probe: {
         url: input.url,
         instrumented: probe.instrumented === true,

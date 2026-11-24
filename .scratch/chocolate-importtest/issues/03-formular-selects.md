@@ -1,7 +1,7 @@
 # Formular-Selects werden zu statischem Text flattet
 
-Status: implementiert — End-to-End-Abnahme offen (24.11.2026)
-Label: ready-for-agent (Laufzeit-Auswahl und Bake-Abnahme)
+Status: geschlossen — Laufzeit-Auswahl und Bake end-to-end abgenommen (24.11.2026)
+Label: ready-for-human (Abschluss dokumentiert)
 Type: task
 
 ## Befund

@@ -1,7 +1,7 @@
 # Klick-Menü (Mobil) öffnet im Build nicht
 
-Status: teilweise implementiert — Disclosure-Roundtrip und Chocolate-Menü-Messung offen (24.11.2026)
-Label: ready-for-agent (04a/04b)
+Status: geschlossen — natives Disclosure inklusive Chocolate-Menü-Messung (24.11.2026)
+Label: ready-for-human (Abschluss dokumentiert)
 Type: task
 
 ## Befund

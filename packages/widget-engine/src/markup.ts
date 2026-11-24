@@ -479,7 +479,7 @@ function describeOne(primitive: string, props: Record<string, PropValue>): Eleme
         const markSelected = selected === "" ? index === 0 : value === selected;
         return {
           tag: "option",
-          attrs: { value, ...(markSelected ? { selected: "" } : {}) },
+          attrs: { value, ...(markSelected ? { selected: true } : {}) },
           text: typeof option.label === "string" ? option.label : "",
         };
       });
@@ -502,11 +502,23 @@ function describeOne(primitive: string, props: Record<string, PropValue>): Eleme
     case "menu-disclosure": {
       const trigger = text(props, "trigger");
       const items = list(props, "items");
-      const itemSpecs: ElementSpec[] = items.map((item) => ({
-        tag: "li",
-        classes: ["w-menu-disclosure__item"],
-        children: [{ tag: "a", classes: ["w-menu-disclosure__item-link"], text: typeof item.label === "string" ? item.label : "" }],
-      }));
+      const itemSpecs: ElementSpec[] = items.map((item) => {
+        const href = typeof item.href === "string" ? item.href.trim() : "";
+        const newTab = item.target === "_blank";
+        return {
+          tag: "li",
+          classes: ["w-menu-disclosure__item"],
+          children: [{
+            tag: "a",
+            classes: ["w-menu-disclosure__item-link"],
+            attrs: {
+              ...(href !== "" && isSafeHref(href) ? { href } : {}),
+              ...(newTab ? { target: "_blank", rel: "noopener noreferrer" } : {}),
+            },
+            text: typeof item.label === "string" ? item.label : "",
+          }],
+        };
+      });
       return {
         tag: "details",
         classes: [primitiveClass("menu-disclosure")],

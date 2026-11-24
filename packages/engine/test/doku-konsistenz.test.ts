@@ -281,7 +281,9 @@ describe("Doku-Waechter: die Moduluebersicht gehoert dem Generator", () => {
     // Zentrierung im Ruhezustand und verschiebt nur den Bewegungsanteil.
     // 80 seit 20.11.2026: natives Select (Commit 19a596d) — `selectOptionsOf`
     // scannt den HTML-Baum nach Selects mit Optionen und dem `selected`-Wert.
-    expect(funktionen(capture), "capture-html.ts hat eine andere Zahl Funktionen").toBe(80);
+    // 83 seit 24.11.2026: `rawTextOf`, `findDescendant` und `disclosureOf`
+    // lesen Trigger und verlinkte Punkte eines nativen Disclosures.
+    expect(funktionen(capture), "capture-html.ts hat eine andere Zahl Funktionen").toBe(83);
     // 57 seit dem 26.10.2026: der fremde Commit 7a5b838 (Browser-Abgriff der
     // Animationen) hat drei Funktionen ergaenzt. Der Waechter hat es sofort
     // gemeldet - genau dafuer steht er hier. Der Bericht nennt dieselbe Zahl.

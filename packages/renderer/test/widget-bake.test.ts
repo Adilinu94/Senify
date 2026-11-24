@@ -24,7 +24,7 @@ function catalogTree(): NodeTree {
     rootNodeId: "root",
     nodes: {
       root: { id: "root", type: "page", props: {}, children: ["sec"] },
-      sec: { id: "sec", type: "section", props: {}, children: ["h", "g"] },
+      sec: { id: "sec", type: "section", props: {}, children: ["h", "g", "country", "team"] },
       h: {
         id: "h",
         type: "heading",
@@ -33,6 +33,26 @@ function catalogTree(): NodeTree {
       g: { id: "g", type: "grid", props: {}, children: ["t1", "t2"] },
       t1: { id: "t1", type: "text", props: { text: "Zelle eins" } },
       t2: { id: "t2", type: "text", props: { text: "Zelle zwei" } },
+      country: {
+        id: "country",
+        type: "select",
+        props: {
+          name: "Country",
+          label: "Country",
+          options: [{ value: "us", label: "United States" }, { value: "de", label: "Germany" }],
+          selected: "us",
+        },
+      },
+      team: {
+        id: "team",
+        type: "select",
+        props: {
+          name: "Team",
+          label: "Team",
+          options: [{ value: "1-10", label: "1–10" }, { value: "11-50", label: "11–50" }],
+          selected: "1-10",
+        },
+      },
     },
   };
 }
@@ -90,6 +110,8 @@ describe("widget base stylesheet in the release (Phase 1)", () => {
         '<p class="w-text __senify_scope_t1" data-node-id="t1" data-widget="text">Zelle eins</p>' +
         '<p class="w-text __senify_scope_t2" data-node-id="t2" data-widget="text">Zelle zwei</p></div>',
     );
+    expect(html).toMatch(/<label[^>]*data-node-id="country"[^>]*>[\s\S]*?<select name="Country"[^>]*>[\s\S]*?<option value="us" selected="">United States<\/option>/);
+    expect(html).toMatch(/<label[^>]*data-node-id="team"[^>]*>[\s\S]*?<select name="Team"[^>]*>[\s\S]*?<option value="1-10" selected="">1–10<\/option>/);
 
     // One source: the stylesheet in the page is the constant itself, byte for
     // byte — no second list, no re-written values.

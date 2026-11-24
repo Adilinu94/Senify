@@ -15,6 +15,7 @@ import type { Breakpoints } from "@senify/widget-engine/breakpoints";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { captureFixture, captureHtml, pageFileOf, type CaptureHtmlInput } from "./capture-html.ts";
+import { mergeDisclosureMeasurements } from "./capture-disclosure.ts";
 import { mapUnframerProject } from "./unframer-ir.ts";
 import { enrichProjectDocument } from "./project-style-enrichment.ts";
 import {
@@ -805,6 +806,9 @@ export async function runImport(input: RunImportInput): Promise<ImportRun> {
       // The restored copies bring their own values (and pictures) from the
       // server HTML; their asset addresses have to reach the merged document.
       mergeAssets(document, staticDocument);
+      if (fromBrowser.disclosures !== undefined && fromBrowser.disclosures.length > 0) {
+        mergeDisclosureMeasurements(document, fromBrowser.disclosures);
+      }
       if (restoredVariants > 0) {
         document.findings.push({
           kind: "breakpoint-collapse",

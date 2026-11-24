@@ -28,6 +28,7 @@ import {
   type IrBox,
   type IrBreakpoint,
   type IrDevice,
+  type IrDisclosureItem,
   type IrFinding,
   type IrFontFace,
   type IrInteraction,
@@ -456,6 +457,39 @@ function selectedOptionLabel(nodes: RawNode[]): string {
     list.flatMap((node) => (node.tag === "option" ? [node] : options(node.children)));
   const all = options(nodes);
   return (all.find((option) => option.attrs["selected"] !== undefined) ?? all[0])?.text ?? "";
+}
+
+function rawTextOf(node: RawNode): string {
+  return [node.text ?? "", ...node.children.map(rawTextOf)]
+    .filter((part) => part !== "")
+    .join(" ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function findDescendant(node: RawNode, tag: string): RawNode | undefined {
+  if (node.tag === tag) return node;
+  for (const child of node.children) {
+    const found = findDescendant(child, tag);
+    if (found !== undefined) return found;
+  }
+  return undefined;
+}
+
+function disclosureOf(root: RawNode): { trigger: string; items: IrDisclosureItem[] } {
+  const summary = findDescendant(root, "summary");
+  const list = findDescendant(root, "ul") ?? findDescendant(root, "ol");
+  const items: IrDisclosureItem[] = [];
+  for (const item of list?.children ?? []) {
+    if (item.tag !== "li") continue;
+    const link = findDescendant(item, "a");
+    items.push({
+      label: rawTextOf(link ?? item),
+      href: link?.attrs["href"] ?? null,
+      target: link?.attrs["target"] ?? null,
+    });
+  }
+  return { trigger: summary === undefined ? "" : rawTextOf(summary), items };
 }
 
 function findClosing(html: string, from: number, tag: string, limit: number): number {
@@ -1088,6 +1122,9 @@ function toIrNode(raw: RawNode, counter: Counter, inheritedHidden: string[] = []
   const kind = raw.fitText === undefined ? kindFor(raw) : "fit-text";
   const named = Object.entries(attrs).filter(([name]) => counter.attrNames?.has(name) === true);
   const selectorAttrs = named.length > 0 ? Object.fromEntries(named) : undefined;
+  const irAttrs = raw.tag === "select" && attrs["name"] !== undefined
+    ? { ...(selectorAttrs ?? {}), name: attrs["name"] }
+    : selectorAttrs;
 
   const states: IrState[] = [];
   const { visual, layout, box } = elementStyleToParts(attrs["style"]);
@@ -1193,6 +1230,7 @@ function toIrNode(raw: RawNode, counter: Counter, inheritedHidden: string[] = []
     // travel from the raw node into the IR.
     ...(raw.options !== undefined ? { options: raw.options } : {}),
     ...(raw.selected !== undefined ? { selected: raw.selected } : {}),
+    ...(raw.tag === "details" ? disclosureOf(raw) : {}),
     componentType: attrs["data-framer-component-type"] ?? null,
     ...(attrs["data-framer-module"] !== undefined
       ? {
@@ -1210,7 +1248,7 @@ function toIrNode(raw: RawNode, counter: Counter, inheritedHidden: string[] = []
       : {}),
     baseClasses: classes,
     ...(variantHashes.length > 0 ? { variantClasses: variantHashes.map((hash) => `framer-v-${hash}`) } : {}),
-    ...(selectorAttrs === undefined ? {} : { attrs: selectorAttrs }),
+    ...(irAttrs === undefined ? {} : { attrs: irAttrs }),
     tag: raw.tag,
     href: attrs["href"] ?? null,
     ...(attrs["style"] !== undefined && attrs["style"] !== "" ? { inlineStyle: attrs["style"] } : {}),

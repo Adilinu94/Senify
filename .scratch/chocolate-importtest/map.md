@@ -13,8 +13,8 @@ Site `4nWfjA3Kq1IUfD`. Handoff vom 12.11.2026, elf Befunde.
 |---|---|---|
 | 01 | [Icon-Farbe und Icon-Maske](issues/01-icon-farbe.md) | 01a umgesetzt, 01b wontfix (gemessen) |
 | 02 | [Karten-Stapel Home Tablet/Mobil](issues/02-karten-stapel.md) | gelöst durch 05 |
-| 03 | [Formular-Selects /contact](issues/03-formular-selects.md) | implementiert; End-to-End-Abnahme offen |
-| 04 | [Klick-Menü Mobil](issues/04-klick-menue.md) | Disclosure implementiert; Roundtrip und Chocolate-Messung offen |
+| 03 | [Formular-Selects /contact](issues/03-formular-selects.md) | geschlossen: Laufzeit-Auswahl und Bake abgenommen |
+| 04 | [Klick-Menü Mobil](issues/04-klick-menue.md) | geschlossen: natives Disclosure inklusive Chocolate-Messung |
 | 05 | [Gerätepaarung: generische Klassen, überlappende SSR-Kopien](issues/05-geraetepaarung.md) | umgesetzt 12.11.2026 |
 
 ## Kontextpointer

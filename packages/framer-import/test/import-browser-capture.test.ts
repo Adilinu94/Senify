@@ -48,9 +48,22 @@ const PAGE = `<!doctype html><html><head><meta charset="utf-8"><title>JS-Inhalt<
   }
 </script></body></html>`;
 
-function startServer(): Promise<{ server: import("node:http").Server; origin: string }> {
+const SELECT_PAGE = `<!doctype html><html><head><meta charset="utf-8"><title>Select-Zustand</title></head>
+<body><div id="main" data-framer-hydrate-v2>
+  <select name="Country"><option value="us">United States</option><option value="de">Germany</option></select>
+  <select name="Team"><option value="1-10">1–10</option><option value="11-50">11–50</option></select>
+</div>
+<script>
+  const country = document.querySelector('select[name="Country"]');
+  const team = document.querySelector('select[name="Team"]');
+  country.value = 'us';
+  team.value = '1-10';
+  document.querySelector('#main').insertBefore(team, country);
+</script></body></html>`;
+
+function startServer(page = PAGE): Promise<{ server: import("node:http").Server; origin: string }> {
   const server = createServer((_request, response) => {
-    response.writeHead(200, { "content-type": "text/html; charset=utf-8" }).end(PAGE);
+    response.writeHead(200, { "content-type": "text/html; charset=utf-8" }).end(page);
   });
   return new Promise((done) => {
     listenReachable(server, 0, "127.0.0.1").then(() => {
@@ -62,6 +75,13 @@ function startServer(): Promise<{ server: import("node:http").Server; origin: st
 
 const iconCount = (document: { nodes: Record<string, { primitive: string }> }): number =>
   Object.values(document.nodes).filter((node) => node.primitive === "icon").length;
+
+const selectedByName = (document: { nodes: Record<string, { primitive: string; props: Record<string, unknown> }> }): Record<string, string> =>
+  Object.fromEntries(
+    Object.values(document.nodes)
+      .filter((node) => node.primitive === "select")
+      .map((node) => [String(node.props["name"] ?? ""), String(node.props["selected"] ?? "")]),
+  );
 
 describe.skipIf(!browserAvailable)("runImport mit Browser-Capture", () => {
   it("nimmt Inhalt mit, den erst ein Skript baut", async () => {
@@ -76,6 +96,17 @@ describe.skipIf(!browserAvailable)("runImport mit Browser-Capture", () => {
       expect(iconCount(browser.mapped.document)).toBe(3);
       // Und sagt, woher er kommt.
       expect(browser.document.source.kind).toBe("browser");
+    } finally {
+      await new Promise<void>((done) => server.close(() => done()));
+    }
+  }, 180_000);
+
+  it("ordnet Laufzeit-Auswahl trotz geänderter DOM-Reihenfolge dem richtigen Select zu", async () => {
+    const { server, origin } = await startServer(SELECT_PAGE);
+    try {
+      const browser = await runImport({ source: { kind: "url", url: `${origin}/` }, mode: "fidelity", capture: "browser" });
+      expect(browser.document.source.kind).toBe("browser");
+      expect(selectedByName(browser.mapped.document)).toEqual({ Country: "us", Team: "1-10" });
     } finally {
       await new Promise<void>((done) => server.close(() => done()));
     }

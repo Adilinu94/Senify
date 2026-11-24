@@ -742,12 +742,13 @@ function mapNode(node: IrNode, context: MapContext, parent: IrNode | null = null
     widgetType === undefined ? {} : instanceWidgetProps(widgetType, node.attrs ?? {}, node.componentType);
   const props: Record<string, unknown> = { ...widgetProps };
   if (node.kind === "select") {
+    props["name"] = node.attrs?.["name"] ?? "";
     props["options"] = node.options ?? [];
     props["selected"] = node.selected ?? "";
   }
-  if (node.kind === "select") {
-    props["options"] = node.options ?? [];
-    props["selected"] = node.selected ?? "";
+  if (node.kind === "menu-disclosure") {
+    props["trigger"] = node.trigger ?? "Menü";
+    props["items"] = node.items ?? [];
   }
   if (widgetType !== undefined) Object.assign(props, widgetMediaProps(widgetType, context.assets));
   if (node.kind === "placeholder" && widgetType === undefined) {
@@ -1095,6 +1096,7 @@ function mapNode(node: IrNode, context: MapContext, parent: IrNode | null = null
   if (
     primitive !== "body" &&
     primitive !== "link" &&
+    primitive !== "menu-disclosure" &&
     !(primitive === "heading" && hasElementChildren)
   ) {
     for (const child of siblings) {

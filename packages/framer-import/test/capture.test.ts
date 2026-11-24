@@ -23,6 +23,27 @@ describe("captureHtml", () => {
     expect(document.pages[0]?.root.children.length).toBeGreaterThan(0);
   });
 
+  it("extracts a disclosure trigger and linked menu items", () => {
+    const document = captureHtml({
+      html: '<div id="main"><details><summary>Menü</summary><ul><li><a href="/" target="_blank">Home</a></li><li><a href="/ueber">Über uns</a></li></ul></details></div>',
+    });
+    const disclosures: IrNode[] = [];
+    const walk = (node: IrNode): void => {
+      if (node.kind === "menu-disclosure") disclosures.push(node);
+      node.children.forEach(walk);
+    };
+    for (const page of document.pages) walk(page.root);
+    expect(disclosures).toHaveLength(1);
+    expect(disclosures[0]).toMatchObject({
+      tag: "details",
+      trigger: "Menü",
+      items: [
+        { label: "Home", href: "/", target: "_blank" },
+        { label: "Über uns", href: "/ueber", target: null },
+      ],
+    });
+  });
+
   it("maps selects to the select kind with measured options and selected", () => {
     const document = captureHtml({
       html: '<div id="main"><select name="Country"><option value="us">United States</option><option value="de" selected>Germany</option></select><select name="Team"><option value="1-10">1–10</option><option value="11-50">11–50</option></select></div>',

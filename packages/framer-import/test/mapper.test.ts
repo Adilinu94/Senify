@@ -31,6 +31,22 @@ describe("themePatchOf Modes (C3, ADR-0041)", () => {
 // breakpoint with a shared base-class signature and one framer-v-<hash> each.
 
 describe("mapDocument", () => {
+  it("maps a disclosure trigger and linked items into the native menu primitive", () => {
+    const document = captureHtml({
+      html: '<div id="main"><details><summary>Menü</summary><ul><li><a href="/" target="_blank">Home</a></li><li><a href="/ueber">Über uns</a></li></ul></details></div>',
+    });
+    const normalized = normalize(document);
+    const mapped = mapDocument(document, normalized.rules);
+    const menus = Object.values(mapped.document.nodes).filter((node) => node.primitive === "menu-disclosure");
+    expect(menus).toHaveLength(1);
+    expect(menus[0]?.props["trigger"]).toBe("Menü");
+    expect(menus[0]?.props["items"]).toEqual([
+      { label: "Home", href: "/", target: "_blank" },
+      { label: "Über uns", href: "/ueber", target: null },
+    ]);
+    expect(menus[0]?.children).toBeUndefined();
+  });
+
   it("maps a select to the native select widget with its measured options and selected", () => {
     const document = captureHtml({
       html: '<div id="main"><select name="Country"><option value="us" selected>United States</option><option value="de">Germany</option></select></div>',

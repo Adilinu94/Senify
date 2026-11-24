@@ -137,6 +137,10 @@ export const IR_FINDING_KINDS = [
   // heading h1, no level jumps) so the release gate passes; an info, not a
   // block: the optical layout is unchanged (12.11.2026).
   "heading-levels",
+  // disclosure-mapped/untested — a runtime click menu was measured at phone
+  // width and mapped to native details, or its state stayed ambiguous.
+  "disclosure-mapped",
+  "disclosure-untested",
 ] as const;
 
 export type IrFindingKind = (typeof IR_FINDING_KINDS)[number];
@@ -245,6 +249,8 @@ export type IrCodeModule = {
 // selected value the source named — 26.11.2026 (Ticket 03).
 export type IrSelectOption = { value: string; label: string };
 
+export type IrDisclosureItem = { label: string; href: string | null; target: string | null };
+
 export type IrNode = {
   key: string;
   kind: IrNodeKind;
@@ -253,6 +259,9 @@ export type IrNode = {
   // value; without a marker in the source the browser shows the first option.
   options?: IrSelectOption[];
   selected?: string | null;
+  // `<details>` only: the native summary and linked menu items.
+  trigger?: string;
+  items?: IrDisclosureItem[];
   componentType: string | null;
   codeModule?: IrCodeModule | null;
   // The intersection of the base class tokens across variants — the merge
