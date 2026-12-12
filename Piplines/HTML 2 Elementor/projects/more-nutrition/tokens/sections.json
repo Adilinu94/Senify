@@ -1,0 +1,114 @@
+[
+  {
+    "index": 32,
+    "tag": "section",
+    "id": null,
+    "class": "stage",
+    "children": 3
+  },
+  {
+    "index": 92,
+    "tag": "div",
+    "id": null,
+    "class": "insider-section",
+    "children": 1
+  },
+  {
+    "index": 140,
+    "tag": "div",
+    "id": "nutrition",
+    "class": "sequence-section",
+    "children": 2
+  },
+  {
+    "index": 297,
+    "tag": "div",
+    "id": "benefits",
+    "class": "benefit-section",
+    "children": 2
+  },
+  {
+    "index": 378,
+    "tag": "div",
+    "id": "reviews",
+    "class": "testimonial-section",
+    "children": 2
+  },
+  {
+    "index": 503,
+    "tag": "section",
+    "id": null,
+    "class": "flavour",
+    "children": 1
+  },
+  {
+    "index": 505,
+    "tag": "div",
+    "id": null,
+    "class": "flavour-header",
+    "children": 2
+  },
+  {
+    "index": 648,
+    "tag": "div",
+    "id": null,
+    "class": "payment-section",
+    "children": 2
+  },
+  {
+    "index": 691,
+    "tag": "div",
+    "id": null,
+    "class": "footer-bridge",
+    "children": 0
+  },
+  {
+    "index": 692,
+    "tag": "div",
+    "id": null,
+    "class": "footer",
+    "children": 2
+  },
+  {
+    "index": 693,
+    "tag": "div",
+    "id": "w-node-_01191fa0-2abf-23ff-44da-acbdf6476df4-0ac01850",
+    "class": "footer-full-height-container",
+    "children": 4
+  },
+  {
+    "index": 694,
+    "tag": "div",
+    "id": "w-node-f35c7284-aa91-03b1-62fc-d15dd1353c80-0ac01850",
+    "class": "footer-product",
+    "children": 3
+  },
+  {
+    "index": 710,
+    "tag": "div",
+    "id": "w-node-_52f3956c-463e-cf84-00da-ec073fe306cc-0ac01850",
+    "class": "footer-content",
+    "children": 2
+  },
+  {
+    "index": 743,
+    "tag": "img",
+    "id": "w-node-_9cf1d991-93c8-9876-0a84-cf07ed027319-0ac01850",
+    "class": "footer-logo mobile",
+    "children": 0
+  },
+  {
+    "index": 744,
+    "tag": "div",
+    "id": "w-node-_440e9322-e28d-ad9e-9ab8-9d51f2096f5d-0ac01850",
+    "class": "footer-bottom",
+    "children": 3
+  },
+  {
+    "index": 776,
+    "tag": "img",
+    "id": null,
+    "class": "footer-logo desktop",
+    "children": 0
+  }
+]

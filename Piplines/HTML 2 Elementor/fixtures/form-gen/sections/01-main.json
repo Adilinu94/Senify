@@ -1,0 +1,139 @@
+[
+ {
+  "id": "a6685f3",
+  "elType": "container",
+  "settings": {
+   "html_tag": "main",
+   "content_width": "full",
+   "container_type": "flex",
+   "flex_direction": "row",
+   "flex_wrap": "nowrap",
+   "padding": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   },
+   "margin": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   }
+  },
+  "elements": [
+   {
+    "id": "d6b5915",
+    "elType": "container",
+    "settings": {
+     "html_tag": "section",
+     "content_width": "full",
+     "container_type": "flex",
+     "flex_direction": "row",
+     "flex_wrap": "nowrap",
+     "padding": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "margin": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "_element_id": "kontakt"
+    },
+    "elements": [
+     {
+      "id": "673aeeb",
+      "elType": "widget",
+      "settings": {
+       "title": "Kontakt",
+       "header_size": "h1",
+       "_css_classes": "",
+       "typography_font_family": "Manrope",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 32
+       },
+       "typography_font_weight": "700",
+       "title_color": "#000000",
+       "typography_typography": "custom",
+       "_padding": {
+        "unit": "px",
+        "top": "0px",
+        "right": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "isLinked": true
+       },
+       "_margin": {
+        "unit": "px",
+        "top": "21.44px",
+        "right": "0px",
+        "bottom": "21.44px",
+        "left": "0px",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "85f2ef9",
+      "elType": "widget",
+      "settings": {
+       "form_name": "form",
+       "form_fields": [
+        {
+         "custom_id": "name",
+         "field_type": "text",
+         "field_label": "Ihr Name",
+         "placeholder": "Max Mustermann",
+         "width": "100",
+         "required": "true"
+        },
+        {
+         "custom_id": "email",
+         "field_type": "email",
+         "field_label": "E-Mail",
+         "placeholder": "max@beispiel.de",
+         "width": "100",
+         "required": "true"
+        },
+        {
+         "custom_id": "topic",
+         "field_type": "select",
+         "field_label": "Anliegen",
+         "placeholder": "",
+         "width": "100"
+        },
+        {
+         "custom_id": "message",
+         "field_type": "textarea",
+         "field_label": "Nachricht",
+         "placeholder": "Ihre Nachricht",
+         "width": "100"
+        }
+       ],
+       "button_text": "Anfrage senden",
+       "_css_classes": ""
+      },
+      "elements": [],
+      "widgetType": "form"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "index": 1,
+    "tag": "header",
+    "id": null,
+    "class": "site-header",
+    "children": 4
+  },
+  {
+    "index": 6,
+    "tag": "nav",
+    "id": null,
+    "class": "desktop-nav",
+    "children": 7
+  },
+  {
+    "index": 7,
+    "tag": "details",
+    "id": null,
+    "class": "nav-section",
+    "children": 2
+  },
+  {
+    "index": 12,
+    "tag": "details",
+    "id": null,
+    "class": "nav-section",
+    "children": 2
+  },
+  {
+    "index": 17,
+    "tag": "details",
+    "id": null,
+    "class": "nav-section",
+    "children": 2
+  },
+  {
+    "index": 25,
+    "tag": "details",
+    "id": null,
+    "class": "nav-section",
+    "children": 2
+  },
+  {
+    "index": 30,
+    "tag": "details",
+    "id": null,
+    "class": "nav-section",
+    "children": 2
+  },
+  {
+    "index": 36,
+    "tag": "details",
+    "id": null,
+    "class": "nav-section mobile-nav",
+    "children": 2
+  },
+  {
+    "index": 38,
+    "tag": "nav",
+    "id": null,
+    "class": "flyout",
+    "children": 7
+  },
+  {
+    "index": 68,
+    "tag": "details",
+    "id": null,
+    "class": "nav-section booking",
+    "children": 2
+  },
+  {
+    "index": 74,
+    "tag": "main",
+    "id": "inhalt",
+    "class": "",
+    "children": 9
+  },
+  {
+    "index": 75,
+    "tag": "section",
+    "id": "hero",
+    "class": "hero",
+    "children": 2
+  },
+  {
+    "index": 85,
+    "tag": "div",
+    "id": null,
+    "class": "hero-content",
+    "children": 2
+  },
+  {
+    "index": 86,
+    "tag": "div",
+    "id": null,
+    "class": "hero-controls",
+    "children": 3
+  },
+  {
+    "index": 144,
+    "tag": "section",
+    "id": "einstieg",
+    "class": "page-section ",
+    "children": 1
+  },
+  {
+    "index": 146,
+    "tag": "header",
+    "id": null,
+    "class": "section-lead",
+    "children": 2
+  },
+  {
+    "index": 174,
+    "tag": "section",
+    "id": "golfplatz",
+    "class": "page-section ",
+    "children": 1
+  },
+  {
+    "index": 176,
+    "tag": "header",
+    "id": null,
+    "class": "section-lead",
+    "children": 2
+  },
+  {
+    "index": 289,
+    "tag": "section",
+    "id": "gaeste",
+    "class": "page-section section-wash",
+    "children": 1
+  },
+  {
+    "index": 291,
+    "tag": "header",
+    "id": null,
+    "class": "section-lead",
+    "children": 2
+  },
+  {
+    "index": 332,
+    "tag": "section",
+    "id": "club",
+    "class": "page-section ",
+    "children": 1
+  },
+  {
+    "index": 334,
+    "tag": "header",
+    "id": null,
+    "class": "section-lead",
+    "children": 2
+  },
+  {
+    "index": 371,
+    "tag": "section",
+    "id": "sport",
+    "class": "page-section section-wash",
+    "children": 1
+  },
+  {
+    "index": 373,
+    "tag": "header",
+    "id": null,
+    "class": "section-lead",
+    "children": 2
+  },
+  {
+    "index": 414,
+    "tag": "section",
+    "id": "gastronomie",
+    "class": "page-section ",
+    "children": 1
+  },
+  {
+    "index": 416,
+    "tag": "header",
+    "id": null,
+    "class": "section-lead",
+    "children": 2
+  },
+  {
+    "index": 443,
+    "tag": "section",
+    "id": "partner",
+    "class": "partners wrap",
+    "children": 2
+  },
+  {
+    "index": 444,
+    "tag": "header",
+    "id": null,
+    "class": "partners-header",
+    "children": 2
+  },
+  {
+    "index": 511,
+    "tag": "section",
+    "id": null,
+    "class": "last-call wrap",
+    "children": 2
+  },
+  {
+    "index": 518,
+    "tag": "div",
+    "id": null,
+    "class": "section-links",
+    "children": 2
+  },
+  {
+    "index": 523,
+    "tag": "footer",
+    "id": "kontakt",
+    "class": "site-footer",
+    "children": 2
+  },
+  {
+    "index": 525,
+    "tag": "div",
+    "id": null,
+    "class": "footer-grid",
+    "children": 4
+  },
+  {
+    "index": 526,
+    "tag": "div",
+    "id": null,
+    "class": "footer-club",
+    "children": 4
+  },
+  {
+    "index": 561,
+    "tag": "div",
+    "id": null,
+    "class": "footer-contact",
+    "children": 4
+  },
+  {
+    "index": 568,
+    "tag": "div",
+    "id": null,
+    "class": "footer-legal",
+    "children": 4
+  },
+  {
+    "index": 573,
+    "tag": "p",
+    "id": null,
+    "class": "footer-wordmark",
+    "children": 0
+  },
+  {
+    "index": 576,
+    "tag": "section",
+    "id": "status-popup",
+    "class": "status-popup",
+    "children": 3
+  },
+  {
+    "index": 577,
+    "tag": "header",
+    "id": null,
+    "class": "status-popup-header",
+    "children": 2
+  },
+  {
+    "index": 606,
+    "tag": "header",
+    "id": null,
+    "class": "",
+    "children": 2
+  },
+  {
+    "index": 608,
+    "tag": "form",
+    "id": null,
+    "class": "",
+    "children": 1
+  }
+]

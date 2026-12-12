@@ -1,0 +1,172 @@
+{
+  "project": "golfclub-issum",
+  "breakpoints": {
+    "mobile_max": 767,
+    "tablet_max": 1024
+  },
+  "fluid_plugin_active": true,
+  "palette": {
+    "allowed_widgets": [
+      "heading",
+      "text-editor",
+      "image",
+      "button",
+      "icon-list",
+      "icon",
+      "video",
+      "divider",
+      "spacer",
+      "nav-menu"
+    ],
+    "plugin_widgets": {
+      "form": "form"
+    }
+  },
+  "kit_token_ids": {
+    "colors": {},
+    "typography": {}
+  },
+  "fonts": {
+    "registered": [],
+    "register_missing": []
+  },
+  "images": {
+    "assets/fahne.webp": {
+      "attachment_id": 1533,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/fahne.webp"
+    },
+    "assets/clubhaus.webp": {
+      "attachment_id": 1536,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/clubhaus.webp"
+    },
+    "assets/sonnenuntergang.webp": {
+      "attachment_id": 1553,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/sonnenuntergang.webp"
+    },
+    "assets/club-logo.png": {
+      "attachment_id": 1517,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/club-logo.png"
+    },
+    "assets/abschlag.webp": {
+      "attachment_id": 1523,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/abschlag.webp"
+    },
+    "assets/bahn-01.webp": {
+      "attachment_id": 1525,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/bahn-01.webp"
+    },
+    "assets/bahn-05.webp": {
+      "attachment_id": 1527,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/bahn-05.webp"
+    },
+    "assets/bahn-13.webp": {
+      "attachment_id": 1529,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/bahn-13.webp"
+    },
+    "assets/bahn-18.webp": {
+      "attachment_id": 1531,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/bahn-18.webp"
+    },
+    "assets/wasser.webp": {
+      "attachment_id": 1532,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/wasser.webp"
+    },
+    "assets/wintereklektik.webp": {
+      "attachment_id": 1534,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/wintereklektik.webp"
+    },
+    "assets/partner/ahrens.webp": {
+      "attachment_id": 1538,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-ahrens.webp"
+    },
+    "assets/partner/berndtsen-redweik.webp": {
+      "attachment_id": 1539,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-berndtsen-redweik.webp"
+    },
+    "assets/partner/adams.webp": {
+      "attachment_id": 1540,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-adams.webp"
+    },
+    "assets/partner/kieselstein.webp": {
+      "attachment_id": 1541,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-kieselstein.webp"
+    },
+    "assets/partner/giegel.webp": {
+      "attachment_id": 1542,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-giegel.webp"
+    },
+    "assets/partner/dratsdrummer.webp": {
+      "attachment_id": 1543,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-dratsdrummer.webp"
+    },
+    "assets/partner/czaykowski.webp": {
+      "attachment_id": 1544,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-czaykowski.webp"
+    },
+    "assets/partner/nrt2.webp": {
+      "attachment_id": 1545,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-nrt2.webp"
+    },
+    "assets/partner/overhageimmobilien.webp": {
+      "attachment_id": 1546,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-overhageimmobilien.webp"
+    },
+    "assets/partner/pilgram.webp": {
+      "attachment_id": 1547,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-pilgram.webp"
+    },
+    "assets/partner/resgroup.webp": {
+      "attachment_id": 1548,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-resgroup.webp"
+    },
+    "assets/partner/tober.webp": {
+      "attachment_id": 1549,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-tober.webp"
+    },
+    "assets/partner/ruediger-holtlkamp.webp": {
+      "attachment_id": 1550,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-ruediger-holtlkamp.webp"
+    },
+    "assets/partner/riekoetter.webp": {
+      "attachment_id": 1551,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-riekoetter.webp"
+    },
+    "assets/partner/1200x600-nils-manke.webp": {
+      "attachment_id": 1552,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/golfclub-issum/partner-1200x600-nils-manke.webp"
+    },
+    "assets/hero-schluss.webp": {
+      "attachment_id": 3148,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/hero-schluss.webp"
+    }
+  },
+  "overrides": {},
+  "_note": "Rekonstruiert 11.12.2026 fuer Batterie-Abdeckung (Projekt war ohne project.json archiviert, Dec-6-Stand). Medien-Mappings via import-media.mjs --merge ergaenzen vor Apply."
+}

@@ -1,0 +1,14 @@
+{
+  "colors": {
+    "#000000": "e-gv-1ba4843",
+    "#111111": "e-gv-03b438c",
+    "#ffffff": "e-gv-5f1cf82",
+    "#6b6b66": "e-gv-8ea2c6d",
+    "#f3f3f0": "e-gv-2b798de"
+  },
+  "fonts": {
+    "Inter": "e-gv-d508f48",
+    "Inter Display": "e-gv-d508f48"
+  },
+  "_note": "Runde 35: HCM-Variablen curevanta-* (11.12.2026). 'Inter Display' (Framer-Familienname in Computed-Samples) aliasiert auf dieselbe Variable wie 'Inter' (Wert 'Inter') - 'Inter Display' ist kein ladbarer Google-Font-Name."
+}

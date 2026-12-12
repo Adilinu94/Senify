@@ -1,0 +1,17 @@
+{
+  "colors": {
+    "#000000": "e-gv-1ba4843",
+    "#ffffff": "e-gv-5f1cf82",
+    "#ff5a1f": "e-gv-858a0ca",
+    "#0e151c": "e-gv-50604ab",
+    "#f5f4f0": "e-gv-a56a729",
+    "#ffe7dc": "e-gv-3226fd8",
+    "#55616d": "e-gv-939ea16",
+    "#19232d": "e-gv-3ea4905"
+  },
+  "fonts": {
+    "Inter": "e-gv-d508f48",
+    "Archivo": "e-gv-31b5634"
+  },
+  "_note": "Runde 36: HCM-Variablen servora-* (11.12.2026, per CLI-Runner); #000000/#ffffff/Inter wiederverwenden curevanta-Variablen."
+}

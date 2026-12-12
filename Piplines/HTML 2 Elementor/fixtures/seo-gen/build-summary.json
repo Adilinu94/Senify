@@ -1,0 +1,31 @@
+{
+  "roots": 3,
+  "only_section": null,
+  "unused_fluid_presets": [],
+  "mapped": 13,
+  "blockers": [],
+  "fallbacks": [
+    "image bild-ohne-alt.jpg without attachment_id (sideload needed; alt=\"\")"
+  ],
+  "variants_emitted": 0,
+  "variants_suppressed": 31,
+  "fluid_usages": {},
+  "unbound_colors": [
+    "#000000"
+  ],
+  "unbound_typo": 7,
+  "inline_styles_removed": 0,
+  "seo": {
+    "h1": 2,
+    "heading_skips": 1,
+    "images_missing_alt": 1,
+    "floskel_links": 1,
+    "dead_anchors": [
+      "#gibt-es-nicht"
+    ]
+  },
+  "motion_suggestions": 0,
+  "motion_applied": 0,
+  "images": 1,
+  "single_child_containers": 2
+}

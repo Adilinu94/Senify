@@ -1,0 +1,925 @@
+[
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 0.54rem–1.08rem · 1,05vw",
+    "id": "gi-space-0p54rem-1p08rem-1p05vw",
+    "min": {
+      "size": 0.54,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 1.08,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 823,
+    "overriden_max_screen_width": 1646,
+    "source_formula": "clamp(0.54rem, 1.05vw, 1.08rem)",
+    "contexts": [
+      "gap",
+      "row-gap",
+      "column-gap"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 0.5rem–1.05rem · 1,3vw",
+    "id": "gi-space-0p5rem-1p05rem-1p3vw",
+    "min": {
+      "size": 0.5,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 1.05,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 615,
+    "overriden_max_screen_width": 1292,
+    "source_formula": "clamp(0.5rem, 1.3vw, 1.05rem)",
+    "contexts": [
+      "gap",
+      "row-gap",
+      "column-gap"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 0.65rem–1.15rem · 1,4vw",
+    "id": "gi-space-0p65rem-1p15rem-1p4vw",
+    "min": {
+      "size": 0.65,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 1.15,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 743,
+    "overriden_max_screen_width": 1314,
+    "source_formula": "clamp(0.65rem, 1.4vw, 1.15rem)",
+    "contexts": [
+      "gap",
+      "row-gap",
+      "column-gap"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 0.65rem–1.4rem · 1,6vw",
+    "id": "gi-space-0p65rem-1p4rem-1p6vw",
+    "min": {
+      "size": 0.65,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 1.4,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 650,
+    "overriden_max_screen_width": 1400,
+    "source_formula": "clamp(0.65rem, 1.6vw, 1.4rem)",
+    "contexts": [
+      "gap",
+      "column-gap"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 0.95rem–1.55rem · 1,8vw",
+    "id": "gi-space-0p95rem-1p55rem-1p8vw",
+    "min": {
+      "size": 0.95,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 1.55,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 844,
+    "overriden_max_screen_width": 1377,
+    "source_formula": "clamp(0.95rem, 1.8vw, 1.55rem)",
+    "contexts": [
+      "padding-right",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 1.2rem–1.68rem · 2,1vw",
+    "id": "gi-typo-1p2rem-1p68rem-2p1vw",
+    "min": {
+      "size": 1.2,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 1.68,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 914,
+    "overriden_max_screen_width": 1280,
+    "source_formula": "clamp(1.2rem, 2.1vw, 1.68rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 1.2rem–3rem · 4vw",
+    "id": "gi-space-1p2rem-3rem-4vw",
+    "min": {
+      "size": 1.2,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 3,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 480,
+    "overriden_max_screen_width": 1200,
+    "source_formula": "clamp(1.2rem, 4vw, 3rem)",
+    "contexts": [
+      "gap",
+      "row-gap",
+      "column-gap"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 1.46rem–2.55rem · 2,65vw",
+    "id": "gi-typo-1p46rem-2p55rem-2p65vw",
+    "min": {
+      "size": 1.46,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 2.55,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 882,
+    "overriden_max_screen_width": 1540,
+    "source_formula": "clamp(1.46rem, 2.65vw, 2.55rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 1.8rem–2.8rem · 2,9vw",
+    "id": "gi-typo-1p8rem-2p8rem-2p9vw",
+    "min": {
+      "size": 1.8,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 2.8,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 993,
+    "overriden_max_screen_width": 1545,
+    "source_formula": "clamp(1.8rem, 2.9vw, 2.8rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 1.8rem–2.65rem · 3vw",
+    "id": "gi-typo-1p8rem-2p65rem-3vw",
+    "min": {
+      "size": 1.8,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 2.65,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 960,
+    "overriden_max_screen_width": 1413,
+    "source_formula": "clamp(1.8rem, 3vw, 2.65rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 14px–26px · 2,6vw",
+    "id": "gi-space-14px-26px-2p6vw",
+    "min": {
+      "size": 14,
+      "unit": "px"
+    },
+    "max": {
+      "size": 26,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 538,
+    "overriden_max_screen_width": 1000,
+    "source_formula": "clamp(14px, 2.6vw, 26px)",
+    "contexts": [
+      "padding-top"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 14px–37px · 2,7vw",
+    "id": "gi-space-14px-37px-2p7vw",
+    "min": {
+      "size": 14,
+      "unit": "px"
+    },
+    "max": {
+      "size": 37,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 519,
+    "overriden_max_screen_width": 1371,
+    "source_formula": "clamp(14px, 2.7vw, 37px)",
+    "contexts": [
+      "padding-top",
+      "padding-right",
+      "padding-bottom",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 14px–27px · 2vw",
+    "id": "gi-space-14px-27px-2vw",
+    "min": {
+      "size": 14,
+      "unit": "px"
+    },
+    "max": {
+      "size": 27,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 700,
+    "overriden_max_screen_width": 1350,
+    "source_formula": "clamp(14px, 2vw, 27px)",
+    "contexts": [
+      "margin-bottom"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 14px–38px · 3vw",
+    "id": "gi-space-14px-38px-3vw",
+    "min": {
+      "size": 14,
+      "unit": "px"
+    },
+    "max": {
+      "size": 38,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 467,
+    "overriden_max_screen_width": 1267,
+    "source_formula": "clamp(14px, 3vw, 38px)",
+    "contexts": [
+      "gap",
+      "row-gap",
+      "column-gap"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 16px–35px · 3vw",
+    "id": "gi-space-16px-35px-3vw",
+    "min": {
+      "size": 16,
+      "unit": "px"
+    },
+    "max": {
+      "size": 35,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 533,
+    "overriden_max_screen_width": 1166,
+    "source_formula": "clamp(16px, 3vw, 35px)",
+    "contexts": [
+      "gap",
+      "row-gap",
+      "column-gap"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 16px–38px · 3vw",
+    "id": "gi-space-16px-38px-3vw",
+    "min": {
+      "size": 16,
+      "unit": "px"
+    },
+    "max": {
+      "size": 38,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 533,
+    "overriden_max_screen_width": 1266,
+    "source_formula": "clamp(16px, 3vw, 38px)",
+    "contexts": [
+      "padding-top",
+      "padding-right",
+      "padding-bottom",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 16px–74px · 5vw",
+    "id": "gi-space-16px-74px-5vw",
+    "min": {
+      "size": 16,
+      "unit": "px"
+    },
+    "max": {
+      "size": 74,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 320,
+    "overriden_max_screen_width": 1480,
+    "source_formula": "clamp(16px, 5vw, 74px)",
+    "contexts": [
+      "width"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 17px–31px · 2,65vw",
+    "id": "gi-space-17px-31px-2p65vw",
+    "min": {
+      "size": 17,
+      "unit": "px"
+    },
+    "max": {
+      "size": 31,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 642,
+    "overriden_max_screen_width": 1170,
+    "source_formula": "clamp(17px, 2.65vw, 31px)",
+    "contexts": [
+      "padding-top",
+      "padding-right",
+      "padding-bottom",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 18px–28px · 2,4vw",
+    "id": "gi-space-18px-28px-2p4vw",
+    "min": {
+      "size": 18,
+      "unit": "px"
+    },
+    "max": {
+      "size": 28,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 750,
+    "overriden_max_screen_width": 1167,
+    "source_formula": "clamp(18px, 2.4vw, 28px)",
+    "contexts": [
+      "padding-top",
+      "padding-bottom"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 18px–34px · 3vw",
+    "id": "gi-space-18px-34px-3vw",
+    "min": {
+      "size": 18,
+      "unit": "px"
+    },
+    "max": {
+      "size": 34,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 600,
+    "overriden_max_screen_width": 1133,
+    "source_formula": "clamp(18px, 3vw, 34px)",
+    "contexts": [
+      "padding-top",
+      "padding-right",
+      "padding-bottom",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 18px–37px · 3vw",
+    "id": "gi-space-18px-37px-3vw",
+    "min": {
+      "size": 18,
+      "unit": "px"
+    },
+    "max": {
+      "size": 37,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 600,
+    "overriden_max_screen_width": 1233,
+    "source_formula": "clamp(18px, 3vw, 37px)",
+    "contexts": [
+      "padding-top",
+      "padding-right",
+      "padding-bottom",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 19px–39px · 2,9vw",
+    "id": "gi-space-19px-39px-2p9vw",
+    "min": {
+      "size": 19,
+      "unit": "px"
+    },
+    "max": {
+      "size": 39,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 655,
+    "overriden_max_screen_width": 1345,
+    "source_formula": "clamp(19px, 2.9vw, 39px)",
+    "contexts": [
+      "padding-top",
+      "padding-right",
+      "padding-bottom",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 1rem–1.23rem · 1,55vw",
+    "id": "gi-typo-1rem-1p23rem-1p55vw",
+    "min": {
+      "size": 1,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 1.23,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 1032,
+    "overriden_max_screen_width": 1269,
+    "source_formula": "clamp(1rem, 1.55vw, 1.23rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 2.5rem–4.9rem · 5vw",
+    "id": "gi-typo-2p5rem-4p9rem-5vw",
+    "min": {
+      "size": 2.5,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 4.9,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 800,
+    "overriden_max_screen_width": 1568,
+    "source_formula": "clamp(2.5rem, 5vw, 4.9rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 2.9rem–6rem · 6,4vw",
+    "id": "gi-typo-2p9rem-6rem-6p4vw",
+    "min": {
+      "size": 2.9,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 6,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 725,
+    "overriden_max_screen_width": 1500,
+    "source_formula": "clamp(2.9rem, 6.4vw, 6rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 20px–36px · 3vw",
+    "id": "gi-space-20px-36px-3vw",
+    "min": {
+      "size": 20,
+      "unit": "px"
+    },
+    "max": {
+      "size": 36,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 667,
+    "overriden_max_screen_width": 1200,
+    "source_formula": "clamp(20px, 3vw, 36px)",
+    "contexts": [
+      "padding-top"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 21px–37px · 2,8vw",
+    "id": "gi-space-21px-37px-2p8vw",
+    "min": {
+      "size": 21,
+      "unit": "px"
+    },
+    "max": {
+      "size": 37,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 750,
+    "overriden_max_screen_width": 1321,
+    "source_formula": "clamp(21px, 2.8vw, 37px)",
+    "contexts": [
+      "padding-right",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 21px–44px · 3,2vw",
+    "id": "gi-space-21px-44px-3p2vw",
+    "min": {
+      "size": 21,
+      "unit": "px"
+    },
+    "max": {
+      "size": 44,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 656,
+    "overriden_max_screen_width": 1375,
+    "source_formula": "clamp(21px, 3.2vw, 44px)",
+    "contexts": [
+      "padding-top",
+      "padding-right",
+      "padding-bottom",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 21px–74px · 5,2vw",
+    "id": "gi-space-21px-74px-5p2vw",
+    "min": {
+      "size": 21,
+      "unit": "px"
+    },
+    "max": {
+      "size": 74,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 404,
+    "overriden_max_screen_width": 1423,
+    "source_formula": "clamp(21px, 5.2vw, 74px)",
+    "contexts": [
+      "padding-top",
+      "padding-right",
+      "padding-bottom",
+      "padding-left"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 22px–50px · 4vw",
+    "id": "gi-space-22px-50px-4vw",
+    "min": {
+      "size": 22,
+      "unit": "px"
+    },
+    "max": {
+      "size": 50,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 550,
+    "overriden_max_screen_width": 1250,
+    "source_formula": "clamp(22px, 4vw, 50px)",
+    "contexts": [
+      "margin-bottom"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 28px–76px · 5vw",
+    "id": "gi-space-28px-76px-5vw",
+    "min": {
+      "size": 28,
+      "unit": "px"
+    },
+    "max": {
+      "size": 76,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 560,
+    "overriden_max_screen_width": 1520,
+    "source_formula": "clamp(28px, 5vw, 76px)",
+    "contexts": [
+      "margin-top"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 2rem–3.4rem · 3,2vw",
+    "id": "gi-typo-2rem-3p4rem-3p2vw",
+    "min": {
+      "size": 2,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 3.4,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 1000,
+    "overriden_max_screen_width": 1700,
+    "source_formula": "clamp(2rem, 3.2vw, 3.4rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 2rem–3.4rem · 3,9vw",
+    "id": "gi-typo-2rem-3p4rem-3p9vw",
+    "min": {
+      "size": 2,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 3.4,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 821,
+    "overriden_max_screen_width": 1395,
+    "source_formula": "clamp(2rem, 3.9vw, 3.4rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 3.4rem–6rem · 7vw",
+    "id": "gi-typo-3p4rem-6rem-7vw",
+    "min": {
+      "size": 3.4,
+      "unit": "rem"
+    },
+    "max": {
+      "size": 6,
+      "unit": "rem"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 777,
+    "overriden_max_screen_width": 1371,
+    "source_formula": "clamp(3.4rem, 7vw, 6rem)",
+    "contexts": [
+      "font-size"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 37px–83px · 6vw",
+    "id": "gi-space-37px-83px-6vw",
+    "min": {
+      "size": 37,
+      "unit": "px"
+    },
+    "max": {
+      "size": 83,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 617,
+    "overriden_max_screen_width": 1384,
+    "source_formula": "clamp(37px, 6vw, 83px)",
+    "contexts": [
+      "padding-top"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 42px–90px · 6vw",
+    "id": "gi-space-42px-90px-6vw",
+    "min": {
+      "size": 42,
+      "unit": "px"
+    },
+    "max": {
+      "size": 90,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 700,
+    "overriden_max_screen_width": 1500,
+    "source_formula": "clamp(42px, 6vw, 90px)",
+    "contexts": [
+      "margin-bottom"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 52px–90px · 6vw",
+    "id": "gi-space-52px-90px-6vw",
+    "min": {
+      "size": 52,
+      "unit": "px"
+    },
+    "max": {
+      "size": 90,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 867,
+    "overriden_max_screen_width": 1500,
+    "source_formula": "clamp(52px, 6vw, 90px)",
+    "contexts": [
+      "padding-top"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 57px–84px · 6vw",
+    "id": "gi-space-57px-84px-6vw",
+    "min": {
+      "size": 57,
+      "unit": "px"
+    },
+    "max": {
+      "size": 84,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 950,
+    "overriden_max_screen_width": 1400,
+    "source_formula": "clamp(57px, 6vw, 84px)",
+    "contexts": [
+      "padding-bottom"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 60px–124px · 8vw",
+    "id": "gi-space-60px-124px-8vw",
+    "min": {
+      "size": 60,
+      "unit": "px"
+    },
+    "max": {
+      "size": 124,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 750,
+    "overriden_max_screen_width": 1550,
+    "source_formula": "clamp(60px, 8vw, 124px)",
+    "contexts": [
+      "margin-bottom"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 64px–126px · 8vw",
+    "id": "gi-space-64px-126px-8vw",
+    "min": {
+      "size": 64,
+      "unit": "px"
+    },
+    "max": {
+      "size": 126,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 800,
+    "overriden_max_screen_width": 1575,
+    "source_formula": "clamp(64px, 8vw, 126px)",
+    "contexts": [
+      "padding-top",
+      "padding-bottom"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 76px–106px · 8vw",
+    "id": "gi-space-76px-106px-8vw",
+    "min": {
+      "size": 76,
+      "unit": "px"
+    },
+    "max": {
+      "size": 106,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 950,
+    "overriden_max_screen_width": 1325,
+    "source_formula": "clamp(76px, 8vw, 106px)",
+    "contexts": [
+      "height"
+    ]
+  },
+  {
+    "group": "spacing",
+    "control_id": "fluid_spacing_presets",
+    "title": "GI Space 8px–24px · 1,8vw",
+    "id": "gi-space-8px-24px-1p8vw",
+    "min": {
+      "size": 8,
+      "unit": "px"
+    },
+    "max": {
+      "size": 24,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 444,
+    "overriden_max_screen_width": 1333,
+    "source_formula": "clamp(8px, 1.8vw, 24px)",
+    "contexts": [
+      "margin-top"
+    ]
+  }
+]

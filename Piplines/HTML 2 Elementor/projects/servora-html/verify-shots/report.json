@@ -1,0 +1,701 @@
+{
+  "out": "G:\\Senify\\Piplines\\HTML 2 Elementor\\projects\\servora-html\\verify-shots",
+  "viewports": {
+    "desktop": {
+      "source": {
+        "height": 15384,
+        "width": 1440,
+        "anchors": {
+          "WE FIX IT.": {
+            "text": "WE FIX IT. YOU RELAX.",
+            "y": 472,
+            "h": 182
+          },
+          "YOUR HOME,": {
+            "text": "YOUR HOME, OUR EXPERTISE.",
+            "y": 1225,
+            "h": 112
+          },
+          "GOOD WORK SHOULD": {
+            "text": "GOOD WORK SHOULD FEEL SIMPLE.",
+            "y": 2739,
+            "h": 112
+          },
+          "FOUR STEPS.": {
+            "text": "FOUR STEPS. ZERO STRESS.",
+            "y": 3755,
+            "h": 112
+          },
+          "TELL US WHAT": {
+            "text": "TELL US WHAT YOU NEED",
+            "y": 4083,
+            "h": 53
+          },
+          "FROM WORN OUT": {
+            "text": "FROM WORN OUT TO WOW.",
+            "y": 5472,
+            "h": 112
+          },
+          "PROUDLY SERVING": {
+            "text": "PROUDLY SERVING YOUR COMMUNITY.",
+            "y": 6093,
+            "h": 112
+          },
+          "NUMBERS OUR": {
+            "text": "NUMBERS OUR NEIGHBOURS RELY ON.",
+            "y": 6815,
+            "h": 168
+          },
+          "LOCAL SKILLS.": {
+            "text": "LOCAL SKILLS. PROFESSIONAL SERVICE.",
+            "y": 7427,
+            "h": 168
+          },
+          "SKILLED HANDS.": {
+            "text": "SKILLED HANDS. PEOPLE YOU TRUST.",
+            "y": 8446,
+            "h": 112
+          },
+          "DON’T JUST TAKE": {
+            "text": "DON’T JUST TAKE OUR WORD FOR IT.",
+            "y": 9354,
+            "h": 112
+          },
+          "YOUR HOME IS IN": {
+            "text": "YOUR HOME IS IN GOOD HANDS.",
+            "y": 10184,
+            "h": 112
+          },
+          "WE DON’T CUT": {
+            "text": "WE DON’T CUT CORNERS.",
+            "y": 10752,
+            "h": 112
+          },
+          "WE’VE GOT ANSWERS.": {
+            "text": "WE’VE GOT ANSWERS.",
+            "y": 11459,
+            "h": 112
+          },
+          "SMART TIPS FOR": {
+            "text": "SMART TIPS FOR BETTER HOMES.",
+            "y": 12160,
+            "h": 112
+          },
+          "LET’S GET IT": {
+            "text": "LET’S GET IT DONE RIGHT.",
+            "y": 13110,
+            "h": 182
+          },
+          "NEED A HAND?": {
+            "text": "NEED A HAND? WE’RE READY.",
+            "y": 14700,
+            "h": 112
+          }
+        },
+        "needleHero": {
+          "text": "WE FIX IT. YOU RELAX.",
+          "y": 472
+        },
+        "needleServices": {
+          "text": "YOUR HOME, OUR EXPERTISE.",
+          "y": 1225
+        },
+        "needleFaq": {
+          "text": "WE’VE GOT ANSWERS.",
+          "y": 11459
+        },
+        "needleProcess": {
+          "text": "FOUR STEPS. ZERO STRESS.",
+          "y": 3755
+        },
+        "needleForm": {
+          "text": "TELL US WHAT YOU NEED",
+          "y": 4083
+        },
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ]
+      },
+      "target": {
+        "height": 15417,
+        "width": 1440,
+        "anchors": {
+          "WE FIX IT.": {
+            "text": "WE FIX IT. YOU RELAX.",
+            "y": 502,
+            "h": 182
+          },
+          "YOUR HOME,": {
+            "text": "YOUR HOME, OUR EXPERTISE.",
+            "y": 1257,
+            "h": 112
+          },
+          "GOOD WORK SHOULD": {
+            "text": "GOOD WORK SHOULD FEEL SIMPLE.",
+            "y": 2747,
+            "h": 112
+          },
+          "FOUR STEPS.": {
+            "text": "FOUR STEPS. ZERO STRESS.",
+            "y": 3763,
+            "h": 112
+          },
+          "TELL US WHAT": {
+            "text": "TELL US WHAT YOU NEED",
+            "y": 4091,
+            "h": 53
+          },
+          "FROM WORN OUT": {
+            "text": "FROM WORN OUT TO WOW.",
+            "y": 5479,
+            "h": 112
+          },
+          "PROUDLY SERVING": {
+            "text": "PROUDLY SERVING YOUR COMMUNITY.",
+            "y": 6101,
+            "h": 112
+          },
+          "NUMBERS OUR": {
+            "text": "NUMBERS OUR NEIGHBOURS RELY ON.",
+            "y": 6824,
+            "h": 168
+          },
+          "LOCAL SKILLS.": {
+            "text": "LOCAL SKILLS. PROFESSIONAL SERVICE.",
+            "y": 7435,
+            "h": 168
+          },
+          "SKILLED HANDS.": {
+            "text": "SKILLED HANDS. PEOPLE YOU TRUST.",
+            "y": 8457,
+            "h": 112
+          },
+          "DON’T JUST TAKE": {
+            "text": "DON’T JUST TAKE OUR WORD FOR IT.",
+            "y": 9364,
+            "h": 112
+          },
+          "YOUR HOME IS IN": {
+            "text": "YOUR HOME IS IN GOOD HANDS.",
+            "y": 10195,
+            "h": 112
+          },
+          "WE DON’T CUT": {
+            "text": "WE DON’T CUT CORNERS.",
+            "y": 10764,
+            "h": 112
+          },
+          "WE’VE GOT ANSWERS.": {
+            "text": "WE’VE GOT ANSWERS.",
+            "y": 11472,
+            "h": 112
+          },
+          "SMART TIPS FOR": {
+            "text": "SMART TIPS FOR BETTER HOMES.",
+            "y": 12172,
+            "h": 112
+          },
+          "LET’S GET IT": {
+            "text": "LET’S GET IT DONE RIGHT.",
+            "y": 13128,
+            "h": 182
+          },
+          "NEED A HAND?": {
+            "text": "NEED A HAND? WE’RE READY.",
+            "y": 14713,
+            "h": 112
+          }
+        },
+        "needleHero": {
+          "text": "WE FIX IT. YOU RELAX.",
+          "y": 502
+        },
+        "needleServices": {
+          "text": "YOUR HOME, OUR EXPERTISE.",
+          "y": 1257
+        },
+        "needleFaq": {
+          "text": "WE’VE GOT ANSWERS.",
+          "y": 11472
+        },
+        "needleProcess": {
+          "text": "FOUR STEPS. ZERO STRESS.",
+          "y": 3763
+        },
+        "needleForm": {
+          "text": "TELL US WHAT YOU NEED",
+          "y": 4091
+        },
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ]
+      }
+    },
+    "tablet": {
+      "source": {
+        "height": 19399,
+        "width": 820,
+        "anchors": {
+          "WE FIX IT.": {
+            "text": "WE FIX IT. YOU RELAX.",
+            "y": 262,
+            "h": 129
+          },
+          "YOUR HOME,": {
+            "text": "YOUR HOME, OUR EXPERTISE.",
+            "y": 1247,
+            "h": 88
+          },
+          "GOOD WORK SHOULD": {
+            "text": "GOOD WORK SHOULD FEEL SIMPLE.",
+            "y": 3645,
+            "h": 88
+          },
+          "FOUR STEPS.": {
+            "text": "FOUR STEPS. ZERO STRESS.",
+            "y": 5032,
+            "h": 44
+          },
+          "TELL US WHAT": {
+            "text": "TELL US WHAT YOU NEED",
+            "y": 5305,
+            "h": 24
+          },
+          "FROM WORN OUT": {
+            "text": "FROM WORN OUT TO WOW.",
+            "y": 6820,
+            "h": 44
+          },
+          "PROUDLY SERVING": {
+            "text": "PROUDLY SERVING YOUR COMMUNITY.",
+            "y": 8157,
+            "h": 88
+          },
+          "NUMBERS OUR": {
+            "text": "NUMBERS OUR NEIGHBOURS RELY ON.",
+            "y": 8758,
+            "h": 88
+          },
+          "LOCAL SKILLS.": {
+            "text": "LOCAL SKILLS. PROFESSIONAL SERVICE.",
+            "y": 9384,
+            "h": 88
+          },
+          "SKILLED HANDS.": {
+            "text": "SKILLED HANDS. PEOPLE YOU TRUST.",
+            "y": 10350,
+            "h": 88
+          },
+          "DON’T JUST TAKE": {
+            "text": "DON’T JUST TAKE OUR WORD FOR IT.",
+            "y": 11733,
+            "h": 88
+          },
+          "YOUR HOME IS IN": {
+            "text": "YOUR HOME IS IN GOOD HANDS.",
+            "y": 12996,
+            "h": 44
+          },
+          "WE DON’T CUT": {
+            "text": "WE DON’T CUT CORNERS.",
+            "y": 13910,
+            "h": 44
+          },
+          "WE’VE GOT ANSWERS.": {
+            "text": "WE’VE GOT ANSWERS.",
+            "y": 14503,
+            "h": 44
+          },
+          "SMART TIPS FOR": {
+            "text": "SMART TIPS FOR BETTER HOMES.",
+            "y": 15436,
+            "h": 88
+          },
+          "LET’S GET IT": {
+            "text": "LET’S GET IT DONE RIGHT.",
+            "y": 16440,
+            "h": 129
+          },
+          "NEED A HAND?": {
+            "text": "NEED A HAND? WE’RE READY.",
+            "y": 18535,
+            "h": 88
+          }
+        },
+        "needleHero": {
+          "text": "WE FIX IT. YOU RELAX.",
+          "y": 262
+        },
+        "needleServices": {
+          "text": "YOUR HOME, OUR EXPERTISE.",
+          "y": 1247
+        },
+        "needleFaq": {
+          "text": "WE’VE GOT ANSWERS.",
+          "y": 14503
+        },
+        "needleProcess": {
+          "text": "FOUR STEPS. ZERO STRESS.",
+          "y": 5032
+        },
+        "needleForm": {
+          "text": "TELL US WHAT YOU NEED",
+          "y": 5305
+        },
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ]
+      },
+      "target": {
+        "height": 19492,
+        "width": 820,
+        "anchors": {
+          "WE FIX IT.": {
+            "text": "WE FIX IT. YOU RELAX.",
+            "y": 364,
+            "h": 57
+          },
+          "YOUR HOME,": {
+            "text": "YOUR HOME, OUR EXPERTISE.",
+            "y": 1280,
+            "h": 88
+          },
+          "GOOD WORK SHOULD": {
+            "text": "GOOD WORK SHOULD FEEL SIMPLE.",
+            "y": 3701,
+            "h": 88
+          },
+          "FOUR STEPS.": {
+            "text": "FOUR STEPS. ZERO STRESS.",
+            "y": 5116,
+            "h": 44
+          },
+          "TELL US WHAT": {
+            "text": "TELL US WHAT YOU NEED",
+            "y": 5389,
+            "h": 24
+          },
+          "FROM WORN OUT": {
+            "text": "FROM WORN OUT TO WOW.",
+            "y": 6885,
+            "h": 44
+          },
+          "PROUDLY SERVING": {
+            "text": "PROUDLY SERVING YOUR COMMUNITY.",
+            "y": 8207,
+            "h": 88
+          },
+          "NUMBERS OUR": {
+            "text": "NUMBERS OUR NEIGHBOURS RELY ON.",
+            "y": 8810,
+            "h": 88
+          },
+          "LOCAL SKILLS.": {
+            "text": "LOCAL SKILLS. PROFESSIONAL SERVICE.",
+            "y": 9437,
+            "h": 132
+          },
+          "SKILLED HANDS.": {
+            "text": "SKILLED HANDS. PEOPLE YOU TRUST.",
+            "y": 10432,
+            "h": 88
+          },
+          "DON’T JUST TAKE": {
+            "text": "DON’T JUST TAKE OUR WORD FOR IT.",
+            "y": 11815,
+            "h": 88
+          },
+          "YOUR HOME IS IN": {
+            "text": "YOUR HOME IS IN GOOD HANDS.",
+            "y": 13079,
+            "h": 44
+          },
+          "WE DON’T CUT": {
+            "text": "WE DON’T CUT CORNERS.",
+            "y": 13994,
+            "h": 44
+          },
+          "WE’VE GOT ANSWERS.": {
+            "text": "WE’VE GOT ANSWERS.",
+            "y": 14587,
+            "h": 88
+          },
+          "SMART TIPS FOR": {
+            "text": "SMART TIPS FOR BETTER HOMES.",
+            "y": 15567,
+            "h": 88
+          },
+          "LET’S GET IT": {
+            "text": "LET’S GET IT DONE RIGHT.",
+            "y": 16528,
+            "h": 129
+          },
+          "NEED A HAND?": {
+            "text": "NEED A HAND? WE’RE READY.",
+            "y": 18608,
+            "h": 88
+          }
+        },
+        "needleHero": {
+          "text": "WE FIX IT. YOU RELAX.",
+          "y": 364
+        },
+        "needleServices": {
+          "text": "YOUR HOME, OUR EXPERTISE.",
+          "y": 1280
+        },
+        "needleFaq": {
+          "text": "WE’VE GOT ANSWERS.",
+          "y": 14587
+        },
+        "needleProcess": {
+          "text": "FOUR STEPS. ZERO STRESS.",
+          "y": 5116
+        },
+        "needleForm": {
+          "text": "TELL US WHAT YOU NEED",
+          "y": 5389
+        },
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ]
+      }
+    },
+    "mobile": {
+      "source": {
+        "height": 23861,
+        "width": 390,
+        "anchors": {
+          "WE FIX IT.": {
+            "text": "WE FIX IT. YOU RELAX.",
+            "y": 344,
+            "h": 84
+          },
+          "YOUR HOME,": {
+            "text": "YOUR HOME, OUR EXPERTISE.",
+            "y": 1977,
+            "h": 64
+          },
+          "GOOD WORK SHOULD": {
+            "text": "GOOD WORK SHOULD FEEL SIMPLE.",
+            "y": 5548,
+            "h": 64
+          },
+          "FOUR STEPS.": {
+            "text": "FOUR STEPS. ZERO STRESS.",
+            "y": 7289,
+            "h": 64
+          },
+          "TELL US WHAT": {
+            "text": "TELL US WHAT YOU NEED",
+            "y": 7497,
+            "h": 22
+          },
+          "FROM WORN OUT": {
+            "text": "FROM WORN OUT TO WOW.",
+            "y": 10053,
+            "h": 64
+          },
+          "PROUDLY SERVING": {
+            "text": "PROUDLY SERVING YOUR COMMUNITY.",
+            "y": 11122,
+            "h": 64
+          },
+          "NUMBERS OUR": {
+            "text": "NUMBERS OUR NEIGHBOURS RELY ON.",
+            "y": 11701,
+            "h": 96
+          },
+          "LOCAL SKILLS.": {
+            "text": "LOCAL SKILLS. PROFESSIONAL SERVICE.",
+            "y": 12527,
+            "h": 96
+          },
+          "SKILLED HANDS.": {
+            "text": "SKILLED HANDS. PEOPLE YOU TRUST.",
+            "y": 13389,
+            "h": 64
+          },
+          "DON’T JUST TAKE": {
+            "text": "DON’T JUST TAKE OUR WORD FOR IT.",
+            "y": 14982,
+            "h": 64
+          },
+          "YOUR HOME IS IN": {
+            "text": "YOUR HOME IS IN GOOD HANDS.",
+            "y": 16338,
+            "h": 64
+          },
+          "WE DON’T CUT": {
+            "text": "WE DON’T CUT CORNERS.",
+            "y": 17077,
+            "h": 64
+          },
+          "WE’VE GOT ANSWERS.": {
+            "text": "WE’VE GOT ANSWERS.",
+            "y": 17748,
+            "h": 64
+          },
+          "SMART TIPS FOR": {
+            "text": "SMART TIPS FOR BETTER HOMES.",
+            "y": 18713,
+            "h": 64
+          },
+          "LET’S GET IT": {
+            "text": "LET’S GET IT DONE RIGHT.",
+            "y": 20468,
+            "h": 84
+          },
+          "NEED A HAND?": {
+            "text": "NEED A HAND? WE’RE READY.",
+            "y": 22778,
+            "h": 64
+          }
+        },
+        "needleHero": {
+          "text": "WE FIX IT. YOU RELAX.",
+          "y": 344
+        },
+        "needleServices": {
+          "text": "YOUR HOME, OUR EXPERTISE.",
+          "y": 1977
+        },
+        "needleFaq": {
+          "text": "WE’VE GOT ANSWERS.",
+          "y": 17748
+        },
+        "needleProcess": {
+          "text": "FOUR STEPS. ZERO STRESS.",
+          "y": 7289
+        },
+        "needleForm": {
+          "text": "TELL US WHAT YOU NEED",
+          "y": 7497
+        },
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ]
+      },
+      "target": {
+        "height": 23979,
+        "width": 390,
+        "anchors": {
+          "WE FIX IT.": {
+            "text": "WE FIX IT. YOU RELAX.",
+            "y": 390,
+            "h": 84
+          },
+          "YOUR HOME,": {
+            "text": "YOUR HOME, OUR EXPERTISE.",
+            "y": 2027,
+            "h": 64
+          },
+          "GOOD WORK SHOULD": {
+            "text": "GOOD WORK SHOULD FEEL SIMPLE.",
+            "y": 5622,
+            "h": 64
+          },
+          "FOUR STEPS.": {
+            "text": "FOUR STEPS. ZERO STRESS.",
+            "y": 7363,
+            "h": 64
+          },
+          "TELL US WHAT": {
+            "text": "TELL US WHAT YOU NEED",
+            "y": 7571,
+            "h": 22
+          },
+          "FROM WORN OUT": {
+            "text": "FROM WORN OUT TO WOW.",
+            "y": 10141,
+            "h": 64
+          },
+          "PROUDLY SERVING": {
+            "text": "PROUDLY SERVING YOUR COMMUNITY.",
+            "y": 11212,
+            "h": 64
+          },
+          "NUMBERS OUR": {
+            "text": "NUMBERS OUR NEIGHBOURS RELY ON.",
+            "y": 11793,
+            "h": 96
+          },
+          "LOCAL SKILLS.": {
+            "text": "LOCAL SKILLS. PROFESSIONAL SERVICE.",
+            "y": 12619,
+            "h": 96
+          },
+          "SKILLED HANDS.": {
+            "text": "SKILLED HANDS. PEOPLE YOU TRUST.",
+            "y": 13455,
+            "h": 64
+          },
+          "DON’T JUST TAKE": {
+            "text": "DON’T JUST TAKE OUR WORD FOR IT.",
+            "y": 15049,
+            "h": 64
+          },
+          "YOUR HOME IS IN": {
+            "text": "YOUR HOME IS IN GOOD HANDS.",
+            "y": 16405,
+            "h": 64
+          },
+          "WE DON’T CUT": {
+            "text": "WE DON’T CUT CORNERS.",
+            "y": 17145,
+            "h": 64
+          },
+          "WE’VE GOT ANSWERS.": {
+            "text": "WE’VE GOT ANSWERS.",
+            "y": 17817,
+            "h": 64
+          },
+          "SMART TIPS FOR": {
+            "text": "SMART TIPS FOR BETTER HOMES.",
+            "y": 18783,
+            "h": 64
+          },
+          "LET’S GET IT": {
+            "text": "LET’S GET IT DONE RIGHT.",
+            "y": 20559,
+            "h": 84
+          },
+          "NEED A HAND?": {
+            "text": "NEED A HAND? WE’RE READY.",
+            "y": 22873,
+            "h": 64
+          }
+        },
+        "needleHero": {
+          "text": "WE FIX IT. YOU RELAX.",
+          "y": 390
+        },
+        "needleServices": {
+          "text": "YOUR HOME, OUR EXPERTISE.",
+          "y": 2027
+        },
+        "needleFaq": {
+          "text": "WE’VE GOT ANSWERS.",
+          "y": 17817
+        },
+        "needleProcess": {
+          "text": "FOUR STEPS. ZERO STRESS.",
+          "y": 7363
+        },
+        "needleForm": {
+          "text": "TELL US WHAT YOU NEED",
+          "y": 7571
+        },
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ]
+      }
+    }
+  }
+}

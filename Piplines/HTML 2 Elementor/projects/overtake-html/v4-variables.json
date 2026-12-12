@@ -1,0 +1,25 @@
+{
+  "colors": {
+    "#ffffff": "e-gv-5f1cf82",
+    "#0b0b0c": "e-gv-a83875e",
+    "#b7bcbc": "e-gv-8bb9076",
+    "#9efc65": "e-gv-64ca558",
+    "#6a6e6e": "e-gv-d685280",
+    "#f0f0f0": "e-gv-b66b3a1",
+    "#ffbcfc": "e-gv-68d8dd6",
+    "#122020": "e-gv-1f6bdc1",
+    "#101011": "e-gv-25e5b0d",
+    "#171718": "e-gv-c621bb8",
+    "#1e2b2b": "e-gv-674b6cd",
+    "#05080c": "e-gv-5d77900",
+    "#fde589": "e-gv-858e97b"
+  },
+  "fonts": {
+    "Inter": "e-gv-d508f48",
+    "Inter Display": "e-gv-d508f48",
+    "Stack Sans Headline": "e-gv-ac1dc7c",
+    "Switzer": "e-gv-5679ee1",
+    "Geist": "e-gv-291c3f9"
+  },
+  "_note": "Runde 37: HCM-Variablen overt-* (12.12.2026, per CLI-Runner); Inter/#ffffff wiederverwendet curevanta-Variablen, Inter Display aliasiert auf Inter (curevanta-Muster)."
+}

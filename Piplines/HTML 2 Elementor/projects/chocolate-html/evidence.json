@@ -1,0 +1,22 @@
+[
+  {
+    "ts": "2026-12-12T18:05:47.270Z",
+    "postId": 3741,
+    "mode": "v4",
+    "genDir": "gen-v4-r43",
+    "applied": true,
+    "treeSha256": "c79a5042b6b8e9b49b8c5ab07d9edac8760cdb17916338f4881c46b4170acefe",
+    "site": "hcm",
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "PASS",
+        "ratios": {
+          "desktop": 1.03,
+          "tablet": 1.02,
+          "mobile": 1.05
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "project": "servora-html",
+  "breakpoints": {
+    "mobile_max": 767,
+    "tablet_max": 1024
+  },
+  "viewports": [
+    {"label": "desktop", "width": 1440, "height": 1000},
+    {"label": "tablet", "width": 820, "height": 1000},
+    {"label": "mobile", "width": 390, "height": 844}
+  ],
+  "fluid_plugin_active": true,
+  "palette": {
+    "allowed_widgets": [
+      "heading",
+      "text-editor",
+      "image",
+      "button",
+      "icon-list",
+      "icon",
+      "video",
+      "divider",
+      "spacer",
+      "nav-menu"
+    ],
+    "plugin_widgets": {
+      "form": "form"
+    }
+  },
+  "kit_token_ids": {
+    "colors": {
+      "#0e151c": "d8cb01f2",
+      "#55616d": "dd3449aa",
+      "#ff5a1f": "9b41a7f2",
+      "#f5f4f0": "b566a1fe",
+      "#ffffff": "c1761095",
+      "#111111": "d603dde3",
+      "#666666": "cb97f20c",
+      "#000000": "fdd5cc56",
+      "#ebe9e3": "a82fc532"
+    },
+    "typography": {
+      "Inter|96|800": "abe2d214",
+      "Inter|24|700": "71c7559d",
+      "Inter|18|600": "73de93fa",
+      "Inter|19|400": "7bcd0d0b"
+    }
+  },
+  "fonts": {
+    "registered": [
+      "Archivo",
+      "Inter"
+    ],
+    "register_missing": []
+  },
+  "images": {
+    "assets/img/0c61f3b1-gx3gVlcviynkllNtwbbZ3Sdg.avif": {
+      "attachment_id": 2045,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/0c61f3b1-gx3gVlcviynkllNtwbbZ3Sdg.avif"
+    },
+    "assets/img/84ed0f35-ghPGCX1CUKZO0Tfi6plsfQLn65Y.avif": {
+      "attachment_id": 2046,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/84ed0f35-ghPGCX1CUKZO0Tfi6plsfQLn65Y.avif"
+    },
+    "assets/img/3573f1e9-PEHDy8GWZWTZ99JQZFYRm33y7cg.avif": {
+      "attachment_id": 2047,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/3573f1e9-PEHDy8GWZWTZ99JQZFYRm33y7cg.avif"
+    },
+    "assets/img/kJJItnDBkIHb6lDtAvdFuAvLE.webp": {
+      "attachment_id": 2048,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/kJJItnDBkIHb6lDtAvdFuAvLE.webp"
+    },
+    "assets/img/FBUFW8QvbfwlisxdZWMyzRjp7E.webp": {
+      "attachment_id": 2049,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/FBUFW8QvbfwlisxdZWMyzRjp7E.webp"
+    },
+    "assets/img/f8a7ecd7-9QJxKtXN9AwGIzPh9zca4eOugk.avif": {
+      "attachment_id": 2050,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/f8a7ecd7-9QJxKtXN9AwGIzPh9zca4eOugk.avif"
+    },
+    "assets/img/XNty5fvxDDb9j3EgJWD375RjmQ.webp": {
+      "attachment_id": 2051,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/XNty5fvxDDb9j3EgJWD375RjmQ.webp"
+    },
+    "assets/img/17bbdbbe-BVOONhdf9qk7Z1nlqnJ8Ea3FQ.avif": {
+      "attachment_id": 2052,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/17bbdbbe-BVOONhdf9qk7Z1nlqnJ8Ea3FQ.avif"
+    },
+    "assets/img/2e146f1f-i73ZLgQFcQ6ZmsJOdiNvo8jmNRA.avif": {
+      "attachment_id": 2053,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/2e146f1f-i73ZLgQFcQ6ZmsJOdiNvo8jmNRA.avif"
+    },
+    "assets/img/lZ1MOQWLtoLTJPMGLCgmdkZQE.webp": {
+      "attachment_id": 2054,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/lZ1MOQWLtoLTJPMGLCgmdkZQE.webp"
+    },
+    "assets/img/99d7rEjlJ1k0PL86dnBeI9XyoI.jpg": {
+      "attachment_id": 2055,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/99d7rEjlJ1k0PL86dnBeI9XyoI.jpg"
+    },
+    "assets/img/MXIUJZC4TsEddPwoqrbvx3plvlY.avif": {
+      "attachment_id": 2056,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/MXIUJZC4TsEddPwoqrbvx3plvlY.avif"
+    },
+    "assets/img/jJJsHQxFv6hHZj2SBTM8c4aKUQ.avif": {
+      "attachment_id": 2057,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/jJJsHQxFv6hHZj2SBTM8c4aKUQ.avif"
+    },
+    "assets/img/a7acef0f-EfpvqOJxXLVaaPlDppRbHQ1eEzM.avif": {
+      "attachment_id": 2058,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/a7acef0f-EfpvqOJxXLVaaPlDppRbHQ1eEzM.avif"
+    },
+    "assets/img/4EcR34jbPnU54sXrZEpGHKGB0E0.avif": {
+      "attachment_id": 2059,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/4EcR34jbPnU54sXrZEpGHKGB0E0.avif"
+    },
+    "assets/img/TypqfU4YmQKlQsAS0ZaweeFb38.avif": {
+      "attachment_id": 2060,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/TypqfU4YmQKlQsAS0ZaweeFb38.avif"
+    },
+    "assets/img/Y613vnAJPUR911i0n2tx8ZwHM.avif": {
+      "attachment_id": 2061,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/Y613vnAJPUR911i0n2tx8ZwHM.avif"
+    },
+    "assets/img/mZGD27BKpjoan3zgA2z0HSxNJE.avif": {
+      "attachment_id": 2062,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/mZGD27BKpjoan3zgA2z0HSxNJE.avif"
+    },
+    "assets/img/6l10gpTxgFCHtPDT9jXJX9rLo.webp": {
+      "attachment_id": 2063,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/6l10gpTxgFCHtPDT9jXJX9rLo.webp"
+    },
+    "assets/img/hPmeVSB72PdHIP6vpkHyfc5Y6O4.avif": {
+      "attachment_id": 2064,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/hPmeVSB72PdHIP6vpkHyfc5Y6O4.avif"
+    },
+    "assets/img/hGXCJDAR6bcnL0QVqJqAAMeFX1c.avif": {
+      "attachment_id": 2065,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/hGXCJDAR6bcnL0QVqJqAAMeFX1c.avif"
+    },
+    "assets/img/2vdS93cZJXnhqghEr5BeCX6mm04.avif": {
+      "attachment_id": 2066,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/2vdS93cZJXnhqghEr5BeCX6mm04.avif"
+    },
+    "assets/img/9bad435f-1YGpULEbVhqbHxvtkGPcaouul1U.avif": {
+      "attachment_id": 2067,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/9bad435f-1YGpULEbVhqbHxvtkGPcaouul1U.avif"
+    },
+    "assets/img/30421e94-BQZXMxX10RkcZIgyb0zvpmfDuS4.avif": {
+      "attachment_id": 2068,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/30421e94-BQZXMxX10RkcZIgyb0zvpmfDuS4.avif"
+    },
+    "assets/img/QnT8jpkADIANjV8ujg40p3oRg0.jpg": {
+      "attachment_id": 2069,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/QnT8jpkADIANjV8ujg40p3oRg0.jpg"
+    },
+    "assets/img/MNdwrsR0hLwQCCDHx2pSVqJgyY.webp": {
+      "attachment_id": 2070,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/MNdwrsR0hLwQCCDHx2pSVqJgyY.webp"
+    },
+    "assets/img/654b9d7e-pk1htd6yRgMnO5xCXFMZNtiADjU.avif": {
+      "attachment_id": 2071,
+      "sideload": true,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/654b9d7e-pk1htd6yRgMnO5xCXFMZNtiADjU.avif"
+    }
+  },
+  "options": {
+    "dedupe_responsive_variants": true,
+    "collapse_single_child": true,
+    "auto_gsap_widgets": true
+  },
+  "_note": "Servora (Framer-Export other-branding-454685.framer.app), erster Lauf 10.12.2026. Frisches Projekt: keine Attachment-IDs aus frueheren Laeufen uebernehmen. Fonts/Images nach Capture+Tokens bzw. Sideload nachtragen."
+}

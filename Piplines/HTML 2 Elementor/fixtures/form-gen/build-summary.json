@@ -1,0 +1,30 @@
+{
+  "roots": 1,
+  "only_section": null,
+  "unused_fluid_presets": [],
+  "mapped": 4,
+  "blockers": [],
+  "fallbacks": [
+    "form tree 3: select field \"topic\" options not transferred in generator v1",
+    "form tree 3: mailto action \"mailto:test@example.de\" - native form cannot mailto; WP GSAP Motion document mailto option or server action needed at Apply"
+  ],
+  "variants_emitted": 0,
+  "variants_suppressed": 7,
+  "fluid_usages": {},
+  "unbound_colors": [
+    "#000000"
+  ],
+  "unbound_typo": 1,
+  "inline_styles_removed": 0,
+  "seo": {
+    "h1": 1,
+    "heading_skips": 0,
+    "images_missing_alt": 0,
+    "floskel_links": 0,
+    "dead_anchors": []
+  },
+  "motion_suggestions": 0,
+  "motion_applied": 0,
+  "images": 0,
+  "single_child_containers": 1
+}

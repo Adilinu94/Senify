@@ -1,0 +1,108 @@
+{
+  "project": "gen",
+  "breakpoints": {
+    "mobile_max": 767,
+    "tablet_max": 1024
+  },
+  "fluid_plugin_active": true,
+  "palette": {
+    "allowed_widgets": [
+      "heading",
+      "text-editor",
+      "image",
+      "button",
+      "icon-list",
+      "icon",
+      "video",
+      "divider",
+      "spacer",
+      "nav-menu"
+    ],
+    "plugin_widgets": {
+      "form": "form"
+    }
+  },
+  "kit_token_ids": {
+    "colors": {},
+    "typography": {}
+  },
+  "fonts": {
+    "registered": [
+      "sans-serif",
+      "var(--framer-font-family-preview",
+      "Inter"
+    ],
+    "register_missing": []
+  },
+  "images": {
+    "assets/img/QAgqHGdplQSzaQEM9WgwiAcYu8.avif": {
+      "attachment_id": 1998,
+      "sideload": false
+    },
+    "assets/img/e55f5872-lJnccdrWfZfGaW8NQdSJSZHjuI.avif": {
+      "attachment_id": 1999,
+      "sideload": false
+    },
+    "assets/img/thQgyeBCWHLSNjw8lN8ZHeg5ssk.avif": {
+      "attachment_id": 2000,
+      "sideload": false
+    },
+    "assets/img/29760ebf-ez3SZVRk3FHtvfnMZVGI5QQccAE.avif": {
+      "attachment_id": 2001,
+      "sideload": false
+    },
+    "assets/img/2c8ad1cb-L7yYQnUlU34iFsZR3lZPX26Bz94.avif": {
+      "attachment_id": 2002,
+      "sideload": false
+    },
+    "assets/img/f9e1ae2f-k71YfFmzuuOzjBFuNsI6EjcYxyk.avif": {
+      "attachment_id": 2003,
+      "sideload": false
+    },
+    "assets/img/nzNxkKLLJtyax1BUj3x2ltiI.avif": {
+      "attachment_id": 2004,
+      "sideload": false
+    },
+    "assets/img/413361b3-nxxXUs87TdHLLVZFJdlAHk4lk4w.avif": {
+      "attachment_id": 2005,
+      "sideload": false
+    },
+    "assets/img/qh5KB9lhnMA3dBnEAPdTraVh4.avif": {
+      "attachment_id": 2006,
+      "sideload": false
+    },
+    "assets/img/4a69d700-MwUu1NArEhMLOVaTdmjrVO8gs.avif": {
+      "attachment_id": 2010,
+      "sideload": false
+    },
+    "assets/img/8b0e7aa2-8wuMj7Kh8RjjSwLYvR03yxEBKM.avif": {
+      "attachment_id": 2011,
+      "sideload": false
+    },
+    "assets/img/73j0DKx5mbpsEmLo6nSm4cT2Fg8.avif": {
+      "attachment_id": 2012,
+      "sideload": false
+    },
+    "assets/img/18102cc7-EXtR4rwPa3icosBd6tqTy2HQ39E.avif": {
+      "attachment_id": 2013,
+      "sideload": false
+    },
+    "assets/img/bd2ab95b-09odjrZwsOjWofJh9qJet8LQ.avif": {
+      "attachment_id": 2014,
+      "sideload": false
+    },
+    "assets/img/85e993a9-dBiep2yurPoqnggokrmQdiKhS8.avif": {
+      "attachment_id": 2015,
+      "sideload": false
+    },
+    "assets/img/b2a3668f-LVi8Hl35k7r0zDRlXUGWuuHYY4.avif": {
+      "attachment_id": 2016,
+      "sideload": false
+    },
+    "assets/img/29197640-Hl71XKFojOY21HUNjV8YV6hIYIQ.avif": {
+      "attachment_id": 2017,
+      "sideload": false
+    }
+  },
+  "_prefilled": "Review target ids, kit_token_ids (after creating tokens in the kit) and images before Apply. See docs/pipeline-build-plan.md §2."
+}

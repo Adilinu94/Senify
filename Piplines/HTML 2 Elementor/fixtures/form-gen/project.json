@@ -1,0 +1,37 @@
+{
+  "project": "form-gen",
+  "breakpoints": {
+    "mobile_max": 767,
+    "tablet_max": 1024
+  },
+  "fluid_plugin_active": true,
+  "palette": {
+    "allowed_widgets": [
+      "heading",
+      "text-editor",
+      "image",
+      "button",
+      "icon-list",
+      "icon",
+      "video",
+      "divider",
+      "spacer",
+      "nav-menu"
+    ],
+    "plugin_widgets": {
+      "form": null
+    }
+  },
+  "kit_token_ids": {
+    "colors": {},
+    "typography": {}
+  },
+  "fonts": {
+    "registered": [
+      "Manrope"
+    ],
+    "register_missing": []
+  },
+  "images": {},
+  "_prefilled": "Review target ids, kit_token_ids (after creating tokens in the kit) and images before Apply. See docs/pipeline-build-plan.md §2."
+}

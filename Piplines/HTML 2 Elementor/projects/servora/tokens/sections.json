@@ -1,0 +1,135 @@
+[
+  {
+    "index": 118,
+    "tag": "section",
+    "id": "top",
+    "class": "framer-15s7ryc",
+    "children": 1
+  },
+  {
+    "index": 181,
+    "tag": "section",
+    "id": null,
+    "class": "framer-a78ipn",
+    "children": 1
+  },
+  {
+    "index": 255,
+    "tag": "section",
+    "id": "services",
+    "class": "framer-3l9qag",
+    "children": 1
+  },
+  {
+    "index": 1117,
+    "tag": "section",
+    "id": "why",
+    "class": "framer-ggbgkg",
+    "children": 1
+  },
+  {
+    "index": 1367,
+    "tag": "section",
+    "id": "process",
+    "class": "framer-1gjcu3s",
+    "children": 1
+  },
+  {
+    "index": 1471,
+    "tag": "section",
+    "id": "projects",
+    "class": "framer-zddzkr",
+    "children": 1
+  },
+  {
+    "index": 1669,
+    "tag": "section",
+    "id": "transformations",
+    "class": "framer-1nckjgq",
+    "children": 1
+  },
+  {
+    "index": 1799,
+    "tag": "section",
+    "id": "areas",
+    "class": "framer-crem0v",
+    "children": 1
+  },
+  {
+    "index": 1939,
+    "tag": "section",
+    "id": null,
+    "class": "framer-utpb4p",
+    "children": 1
+  },
+  {
+    "index": 1994,
+    "tag": "section",
+    "id": "about",
+    "class": "framer-1hl0xpf",
+    "children": 1
+  },
+  {
+    "index": 2221,
+    "tag": "section",
+    "id": "team",
+    "class": "framer-1g467va",
+    "children": 1
+  },
+  {
+    "index": 2554,
+    "tag": "section",
+    "id": "reviews",
+    "class": "framer-1jfoy9t",
+    "children": 1
+  },
+  {
+    "index": 2674,
+    "tag": "section",
+    "id": null,
+    "class": "framer-bwgqay",
+    "children": 1
+  },
+  {
+    "index": 2697,
+    "tag": "section",
+    "id": "promise",
+    "class": "framer-atuba",
+    "children": 1
+  },
+  {
+    "index": 2863,
+    "tag": "section",
+    "id": "faq",
+    "class": "framer-2bgg2z",
+    "children": 1
+  },
+  {
+    "index": 2991,
+    "tag": "section",
+    "id": "blog",
+    "class": "framer-yeherk",
+    "children": 1
+  },
+  {
+    "index": 3251,
+    "tag": "section",
+    "id": null,
+    "class": "framer-bh2bc5",
+    "children": 1
+  },
+  {
+    "index": 3352,
+    "tag": "section",
+    "id": "quote",
+    "class": "framer-1djh2r2",
+    "children": 1
+  },
+  {
+    "index": 3530,
+    "tag": "footer",
+    "id": null,
+    "class": "framer-1prlfwh",
+    "children": 1
+  }
+]

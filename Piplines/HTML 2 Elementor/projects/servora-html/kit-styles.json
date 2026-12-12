@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-10",
+  "source": "novamira/elementor-list-v3-styles (HCM Local)",
+  "servora_colors": [
+    { "id": "d8cb01f2", "title": "SERVORA Ink", "color": "#0e151c" },
+    { "id": "dd3449aa", "title": "SERVORA Body", "color": "#55616d" },
+    { "id": "9b41a7f2", "title": "SERVORA Signal", "color": "#ff5a1f" },
+    { "id": "b566a1fe", "title": "SERVORA Cream", "color": "#f5f4f0" },
+    { "id": "c1761095", "title": "SERVORA White", "color": "#ffffff" },
+    { "id": "d603dde3", "title": "SERVORA Black 15", "color": "#111111" },
+    { "id": "cb97f20c", "title": "SERVORA Grey 66", "color": "#666666" },
+    { "id": "fdd5cc56", "title": "SERVORA Black", "color": "#000000" },
+    { "id": "a82fc532", "title": "SERVORA Sand", "color": "#ebe9e3" }
+  ],
+  "servora_typography": [
+    { "id": "a2c328eb", "title": "SERVORA H1", "font_family": "Inter", "font_size": 96, "font_weight": "800", "line_height": "0.95em" },
+    { "id": "db3dcf20", "title": "SERVORA H3", "font_family": "Inter", "font_size": 24, "font_weight": "700", "line_height": "1.1em" },
+    { "id": "5032de64", "title": "SERVORA H4", "font_family": "Inter", "font_size": 18, "font_weight": "600", "line_height": "1.35em" },
+    { "id": "e85a465f", "title": "SERVORA Text S", "font_family": "Inter", "font_size": 19, "font_weight": "400", "line_height": "1.55em" },
+    { "id": "f24df572", "title": "SERVORA Text M", "font_family": "Inter", "font_size": 18, "font_weight": "600", "line_height": "1.35em" }
+  ],
+  "notes": "Alle 9 Servora-Farben aus tokens.json sind bereits im Kit vorhanden. Keine Neuanlage noetig. Typografien sind als Inter angelegt; die Quelle nutzt fuer Headings Archivo 800. Archivo-Registrierung ist Phase-0-Restpunkt."
+}

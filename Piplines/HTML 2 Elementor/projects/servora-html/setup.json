@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-12-10",
+  "elementor": { "active": true, "version": "4.4.3", "min_version_met": true },
+  "elementor_pro": { "active": true, "version": "4.4.2" },
+  "atomic": {
+    "runtime_available": true,
+    "style_schema_available": true,
+    "global_classes_available": true,
+    "variables_available": true,
+    "interactions_available": true
+  },
+  "kit": {
+    "container_width": { "unit": "px", "size": 1140, "sizes": [] },
+    "active_breakpoints": ["desktop", "mobile", "tablet"]
+  },
+  "issues": [],
+  "notes": "HCM Local. V3 bleibt Hauptpfad, V4-Modus ist verfuegbar. Alle Servora-Farben sind bereits als Kit-Tokens angelegt (siehe kit-styles.json). Archivo ist als Schrift noch nicht registriert."
+}

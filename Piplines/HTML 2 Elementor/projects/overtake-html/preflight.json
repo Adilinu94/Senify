@@ -1,0 +1,128 @@
+{
+  "generated_from": {
+    "inventory": "Piplines/HTML 2 Elementor/projects/overtake-html/inventory.json",
+    "project": "Piplines/HTML 2 Elementor/projects/overtake-html/project.json",
+    "tokens_dir": "Piplines/HTML 2 Elementor/projects/overtake-html/tokens"
+  },
+  "widths": [
+    390,
+    768,
+    1440
+  ],
+  "nodes": 2408,
+  "roots": 2,
+  "chrome_filtered_at_capture": 39,
+  "chrome_nodes_in_tree": 0,
+  "fonts": {
+    "used": [
+      "sans-serif",
+      "Inter",
+      "inherit",
+      "Inter Display"
+    ],
+    "registered": [
+      "inter",
+      "sans-serif"
+    ],
+    "register_missing": [
+      "inter display"
+    ],
+    "missing": [
+      "Inter Display"
+    ]
+  },
+  "layout": {
+    "absolute_fixed": 248,
+    "share_absolute": 0.103,
+    "animated": 43,
+    "share_animated": 0.018,
+    "overlap_pairs": 1,
+    "motion_class_nodes": 38
+  },
+  "build_mode": "agent-assisted",
+  "images": {
+    "img_nodes": 171,
+    "unique_srcs": 64,
+    "with_attachment_id": 0,
+    "sideload_plan": [
+      "assets/img/zTpYOsZJ0qkooSosbbQrcI6lU8.svg",
+      "assets/img/IhB70bIKwahZMOmvTBIBolMs7s.svg",
+      "assets/img/ATUjsslEyE4f7v5WssJygB2Gw.svg",
+      "assets/img/cbb0b22a-pr5LP28gq8vxR0nW6iM3FW68o.avif",
+      "assets/img/eZ8inPIozwVXbVStRvddal5ZO84.avif",
+      "assets/img/nuSd8BM1kTHOuMIUAWaixG8WBHc.avif",
+      "assets/img/RfaecSOAwLoEpM5d0m2wamaL7Q.avif",
+      "assets/img/8YlmHQ6DeSu2sqoakhkKMQnSuQ.svg",
+      "assets/img/3AK7KxQNH7ppyFRSwQBDI3f8o.svg",
+      "assets/img/DHF0voxCUcjFEAyv97qvaX3HVLE.svg",
+      "assets/img/g1UWMIrGG8yG26lxcWec8dFWtwA.svg",
+      "assets/img/f4IlrsMoqnBBanfpbMaX2mRu7E.svg",
+      "assets/img/ixrMK3y6OQfsKnXYVi0raeGyzr0.svg",
+      "assets/img/gr5FR1ur6D0LFO5mGwsz1kkwKsA.svg",
+      "assets/img/Qr6tFNDxPPnhk1QJ8V8g7TfQzo.svg",
+      "assets/img/Nr35cpkJsk84ucWJCUulLR9g8.svg",
+      "assets/img/SImeSdIBL90qXoq2K7XpmFQmHs.svg",
+      "assets/img/8RZwGfryj1qwZKhPkz14lJxt8A.svg",
+      "assets/img/asUrOQQtLkTWQdGdQJH06UhH0c.svg",
+      "assets/img/ZnfT2OdBvt6TAB7N8vgaRPPkc.svg",
+      "assets/img/KuEtYSQHabWs6ko0wwPPWQ2AhRk.avif",
+      "assets/img/KKizJ2noip6Gj9OwvcAKBTFbYzY.avif",
+      "assets/img/KvhUIURwFS1WH5yszhpb6UM42Y.avif",
+      "assets/img/lBiIirNiNexvP5wnqlDLtK0lXk.avif",
+      "assets/img/FGp81SUF2Alvpzq13X6femoAHpM.avif",
+      "assets/img/wIWCqJHG0VYDsPiSnfcgIAPNYE.svg",
+      "assets/img/dW7jzFnoHx89g2UMsXx2Cs5Yg.svg",
+      "assets/img/ey7cucR3ZIKkPBlWLQTVERMPs.svg",
+      "assets/img/f9rOsiBukDw2VGOZDUoqA395M.svg",
+      "assets/img/rbekCYvRlLLZBT7dw54cFzArWI.svg",
+      "assets/img/AS5f5lWo9Pd8MyAqivwEcOKpEQ.svg",
+      "assets/img/I7J5ys9tFaOyXyTxZ9bCBNRItg.svg",
+      "assets/img/I5nlD8MNqvm6feCJ31hRYBhn3U.svg",
+      "assets/img/901aaa23-qq5AHsM8YTV2thyfcdg9lkMdAE.avif",
+      "assets/img/fwz16wJTN5Rg5RsxBmmMoSp6qy0.svg",
+      "assets/img/d6a696c8-sP1Fj1fzXlFcMWRVWQJZCvHRO8.avif",
+      "assets/img/ebd78476-33AWxfsaBcgNFFdqsPKZbP5XpKA.avif",
+      "assets/img/d579fd49-7KtYf6hlvxqvYjDaipvIlxaFUcc.avif",
+      "assets/img/uNldtsbbWb4BZ9PnaNjAPdzubM.avif",
+      "assets/img/t7L8fXaebLopVvVEd9mNS8QAAJY.png",
+      "assets/img/1K24VyUPtS0NaXhQ2OnmFCwT5Z4.svg",
+      "assets/img/XqblzD6MYE1hxErTWE9dAOPhgY.avif",
+      "assets/img/n1JjivAxcvgMnkhf9dbrst3YwsQ.svg",
+      "assets/img/orNMF9SCDplKwO6L9By9RckIFQ.avif",
+      "assets/img/QtqJ3J1Tx6YBQFEYNvbIHD57sSU.avif",
+      "assets/img/uu3I1XchobE5rRfbBcMz6QfDTaM.avif",
+      "assets/img/ClbK3DDNQK1qbgNWFeBtPHyErM.avif",
+      "assets/img/g17E9R3BbyUvkxVTt8s2eG8Hiq8.svg",
+      "assets/img/pDNg5RlF4NHIkAS0PDqDFdZe8.svg",
+      "assets/img/wqQcEEjHUKcdNgRygIwIlB2Y3Rk.svg",
+      "assets/img/8aO5rGiO51LqbwWPKcdTFjl7yCk.svg",
+      "assets/img/923IUV2dF1d8oNULfN2aexIu0.avif",
+      "assets/img/7d7a5f9a-CAPyErHnuBtEbZCxasNC34o9sNU.avif",
+      "assets/img/vOkFq0PV27NnhD0gIQrXsQZnE.avif",
+      "assets/img/5neo2o4T9lq8ZcucmEfXT4A3ec0.svg",
+      "assets/img/UNHWO6o4eJm1sJGkiuTB3wK7g.svg",
+      "assets/img/SH6Bc51sN5nPuXONzfaEO0z5Wg.svg",
+      "assets/img/XnrugqEPDcER7y3bawXIhRoS8.svg",
+      "assets/img/RfHkggb4cyU4G40c636RUhlKF4.svg",
+      "assets/img/a05f7f56-ikO8K7AtZod68TvQW6HvEvdhr4.avif",
+      "assets/img/AOV2DTNHK6JgQPDMFMSruGw.avif",
+      "assets/img/jZfxvFmbpRDqIBZd8yCfHG8A.avif",
+      "assets/img/lwc0nMAf1TpEtjhnpXgaHR00P8.avif",
+      "assets/img/JCDk8i61Ec1N2laCFRxqdUPv0sM.svg"
+    ]
+  },
+  "fluid": {
+    "plugin_active": true,
+    "presets_in_tokens": 0
+  },
+  "seo_preview": {
+    "h1_in_source": 1
+  },
+  "blockers": [],
+  "warnings": [
+    "font \"Inter Display\" used but not registered - listed in register_missing (register before build)",
+    "build mode \"agent-assisted\": 10.3% absolute/fixed nodes, 1.8% animated, 1 overlapping text-layer pairs, 38 motion-suspect class nodes - flow-mapping the whole page collapses scroll sequences (build section by section, keep generator output as evidence)",
+    "64 unique image sources without attachment_id - sideload at Apply (media_handle_sideload via execute-php), then fill project.images",
+    "fluid plugin active in project.json but tokens contain 0 fluid presets - every vw-clamp stays a hand-written custom value or px; check inventory-to-tokens derivation"
+  ]
+}

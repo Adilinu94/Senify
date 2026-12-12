@@ -1,0 +1,11 @@
+[
+  {
+    "treeIndex": 448,
+    "widgetType": "wpghr-marquee",
+    "itemsFromChildren": true,
+    "settings": {
+      "direction": "left",
+      "pause_hover": "yes"
+    }
+  }
+]

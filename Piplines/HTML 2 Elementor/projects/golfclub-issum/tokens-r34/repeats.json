@@ -1,0 +1,246 @@
+[
+  {
+    "parent": 6,
+    "tag": "details",
+    "count": 4,
+    "confidence": 0.8,
+    "signature": [
+      "details",
+      "details>summary",
+      "details>div",
+      "details>div>a",
+      "details>div>a"
+    ],
+    "children": [
+      7,
+      12,
+      25,
+      30
+    ]
+  },
+  {
+    "parent": 38,
+    "tag": "details",
+    "count": 4,
+    "confidence": 0.8,
+    "signature": [
+      "details",
+      "details>summary",
+      "details>div",
+      "details>div>a",
+      "details>div>a"
+    ],
+    "children": [
+      39,
+      44,
+      57,
+      62
+    ]
+  },
+  {
+    "parent": 74,
+    "tag": "section",
+    "count": 6,
+    "confidence": 0.67,
+    "signature": [
+      "section",
+      "section>div",
+      "section>div>header",
+      "section>div>header>h2",
+      "section>div>header>p",
+      "section>div>div",
+      "section>div>div>div",
+      "section>div>div>div"
+    ],
+    "children": [
+      144,
+      174,
+      289,
+      332,
+      371,
+      414
+    ]
+  },
+  {
+    "parent": 100,
+    "tag": "div",
+    "count": 7,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>dt",
+      "div>dd"
+    ],
+    "children": [
+      101,
+      104,
+      107,
+      110,
+      113,
+      116,
+      119
+    ]
+  },
+  {
+    "parent": 181,
+    "tag": "div",
+    "count": 4,
+    "confidence": 0.8,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>p",
+      "div>div>h3",
+      "div>div>dl",
+      "div>div>dl>div",
+      "div>div>dl>div",
+      "div>div>dl>div",
+      "div>div>p",
+      "div>div>a",
+      "div>div>a>span",
+      "div>div>a>span"
+    ],
+    "children": [
+      188,
+      208,
+      228,
+      248
+    ]
+  },
+  {
+    "parent": 192,
+    "tag": "div",
+    "count": 3,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>dt",
+      "div>dd"
+    ],
+    "children": [
+      193,
+      196,
+      199
+    ]
+  },
+  {
+    "parent": 212,
+    "tag": "div",
+    "count": 3,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>dt",
+      "div>dd"
+    ],
+    "children": [
+      213,
+      216,
+      219
+    ]
+  },
+  {
+    "parent": 232,
+    "tag": "div",
+    "count": 3,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>dt",
+      "div>dd"
+    ],
+    "children": [
+      233,
+      236,
+      239
+    ]
+  },
+  {
+    "parent": 252,
+    "tag": "div",
+    "count": 3,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>dt",
+      "div>dd"
+    ],
+    "children": [
+      253,
+      256,
+      259
+    ]
+  },
+  {
+    "parent": 268,
+    "tag": "div",
+    "count": 4,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>dt",
+      "div>dd"
+    ],
+    "children": [
+      269,
+      272,
+      275,
+      278
+    ]
+  },
+  {
+    "parent": 387,
+    "tag": "li",
+    "count": 4,
+    "confidence": 1,
+    "signature": [
+      "li",
+      "li>div",
+      "li>div>p",
+      "li>div>h3",
+      "li>a"
+    ],
+    "children": [
+      388,
+      393,
+      398,
+      403
+    ]
+  },
+  {
+    "parent": 428,
+    "tag": "div",
+    "count": 3,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>dt",
+      "div>dd"
+    ],
+    "children": [
+      429,
+      432,
+      435
+    ]
+  },
+  {
+    "parent": 582,
+    "tag": "div",
+    "count": 7,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>dt",
+      "div>dd"
+    ],
+    "children": [
+      583,
+      586,
+      589,
+      592,
+      595,
+      598,
+      601
+    ]
+  }
+]

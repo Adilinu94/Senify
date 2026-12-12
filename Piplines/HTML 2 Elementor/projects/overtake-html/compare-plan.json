@@ -1,0 +1,13 @@
+{
+  "source": "G:\\Senify\\.worktrees\\webflow-to-html-2026-11-27\\Repos\\overtake-html\\index.html",
+  "target": "https://hcm.local/?page_id=2376",
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "allowLocalCertificate": true,
+  "viewports": [[1440, 900], [390, 844]],
+  "tolerance": 2,
+  "screenshots": "top",
+  "output": "layout-comparison-ovt",
+  "selectors": {
+    "h1": "h1"
+  }
+}

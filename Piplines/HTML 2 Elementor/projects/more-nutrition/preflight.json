@@ -1,0 +1,60 @@
+{
+  "generated_from": {
+    "inventory": "G:\\Senify\\Piplines\\HTML 2 Elementor\\projects\\more-nutrition\\inventory.json",
+    "project": "G:\\Senify\\Piplines\\HTML 2 Elementor\\projects\\more-nutrition\\project.json",
+    "tokens_dir": "G:\\Senify\\Piplines\\HTML 2 Elementor\\projects\\more-nutrition\\tokens"
+  },
+  "widths": [
+    390,
+    820,
+    1440
+  ],
+  "nodes": 777,
+  "roots": 5,
+  "chrome_filtered_at_capture": 106,
+  "chrome_nodes_in_tree": 0,
+  "fonts": {
+    "used": [
+      "Founders Grotesk Condensed",
+      "inherit"
+    ],
+    "registered": [
+      "founders grotesk condensed"
+    ],
+    "register_missing": [],
+    "missing": []
+  },
+  "layout": {
+    "absolute_fixed": 74,
+    "share_absolute": 0.095,
+    "animated": 92,
+    "share_animated": 0.118,
+    "overlap_pairs": 1,
+    "motion_class_nodes": 52
+  },
+  "build_mode": "agent-assisted",
+  "images": {
+    "img_nodes": 175,
+    "unique_srcs": 66,
+    "with_attachment_id": 61,
+    "sideload_plan": [
+      "assets/img/68ae178a6c618dbc4bb25c48_icon-star.svg",
+      "assets/img/68ae178a30a512b269607fbe_icon-star-half.svg",
+      "assets/img/68c282d511f17f7c0e481521_more-m-logo.svg",
+      "assets/img/689754d9448e952a9e6c0aeb_Alle-Produkte_f1ba7a0d-4d19-4202-af26-db495d4d8559_100x100%25201.svg",
+      "assets/img/689754d9d94ba5b480581df7_Group%252084.svg"
+    ]
+  },
+  "fluid": {
+    "plugin_active": true,
+    "presets_in_tokens": 3
+  },
+  "seo_preview": {
+    "h1_in_source": 1
+  },
+  "blockers": [],
+  "warnings": [
+    "build mode \"agent-assisted\": 9.5% absolute/fixed nodes, 11.8% animated, 1 overlapping text-layer pairs, 52 motion-suspect class nodes - flow-mapping the whole page collapses scroll sequences (build section by section, keep generator output as evidence)",
+    "5 unique image sources without attachment_id - sideload at Apply (media_handle_sideload via execute-php), then fill project.images"
+  ]
+}

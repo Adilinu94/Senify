@@ -1,0 +1,17 @@
+{
+  "colors": {
+    "#ffffff": "e-gv-5f1cf82",
+    "#333333": "e-gv-b4645de",
+    "#335c30": "e-gv-962b7bd",
+    "#0000ee": "e-gv-751cbd6",
+    "#e8efe4": "e-gv-b3b901a",
+    "#90b96d": "e-gv-100640e",
+    "#b6cba5": "e-gv-9983266",
+    "#b6cba4": "e-gv-55e7a56",
+    "#dddddd": "e-gv-0dc390a"
+  },
+  "fonts": {
+    "Founders Grotesk Condensed": "e-gv-efd3719"
+  },
+  "_note": "Runde 37: HCM-Variablen mn-* (12.12.2026, per CLI-Runner); #ffffff wiederverwendet curevanta-Variable. Founders Grotesk Condensed ist Custom-Font (Registrierung Runde 22, project.json fonts.registered)."
+}

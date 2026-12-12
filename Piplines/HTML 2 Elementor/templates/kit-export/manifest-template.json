@@ -1,0 +1,30 @@
+{
+  "manifest_version": "1.0.23",
+  "title": "PROJEKTNAME Elementor Template Kit",
+  "page_builder": "elementor",
+  "kit_version": "1.0.0",
+  "templates": [
+    {
+      "name": "Global Kit Styles",
+      "screenshot": "screenshots/global-kit-styles.jpg",
+      "source": "templates/global.json",
+      "preview_url": null,
+      "type": "section",
+      "category": "page",
+      "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "additional_template_information": ["Global theme styles configured through the Elementor Theme Styles area."]
+      },
+      "elementor_pro_required": false
+    }
+  ],
+  "required_plugins": [
+    {"name": "Elementor", "version": ">=4.4.0", "file": "elementor/elementor.php", "author": "Elementor.com"},
+    {"name": "PRO Elements", "version": ">=4.4.0", "file": "pro-elements/pro-elements.php", "author": "PROElements.org"},
+    {"name": "Fluid Design System for Elementor", "version": ">=2.7.1", "file": "fluid-design-system-for-elementor/fluid-design-system-for-elementor.php", "author": "Artem Semkin"},
+    {"name": "WP GSAP Motion", "version": ">=4.3.0", "file": "wp-gsap-heading-reveal/wp-gsap-heading-reveal.php", "author": "Adrian Nick"}
+  ],
+  "images": []
+}

@@ -101,3 +101,16 @@ _preview/
 # getrackt werden nur Bericht, Tickets und Werkzeuge (.mts/.mjs).
 .scratch/choc-*.json
 /.scratch/choc-visual-2026-11-12/
+# HTML-to-Elementor-Pipeline (Piplines/): Skill-Code, Konfigs und Doku ins Repo;
+# generierte Projekt-Artefakte (Inventare, Gen-Baeume, Mess-Screenshots) und
+# Session-Caches bleiben lokal (Runde 45, 12.12.2026).
+**/.admin-session.json
+Piplines/HTML 2 Elementor/projects/*/gen*/
+Piplines/HTML 2 Elementor/skill/html-to-elementor-v3/scripts/tmp-*.mjs
+Piplines/HTML 2 Elementor/skill/html-to-elementor-v3/scripts/_archive-tmp/
+Piplines/HTML 2 Elementor/projects/*/inventory*.json
+Piplines/HTML 2 Elementor/projects/*/inventory*.json.bak*
+Piplines/HTML 2 Elementor/projects/*/layout-comparison-*/
+Piplines/HTML 2 Elementor/projects/*/rendered-gate-*.png
+Piplines/HTML 2 Elementor/projects/**/*.png
+Piplines/HTML 2 Elementor/.scratch/

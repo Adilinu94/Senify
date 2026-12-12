@@ -1,0 +1,80 @@
+{
+  "generated_from": {
+    "inventory": "G:/Senify/Piplines/HTML 2 Elementor/projects/servora-html/inventory.json",
+    "project": "G:/Senify/Piplines/HTML 2 Elementor/projects/servora-html/project.json",
+    "tokens_dir": "G:/Senify/Piplines/HTML 2 Elementor/projects/servora-html/tokens"
+  },
+  "widths": [
+    390,
+    820,
+    1440
+  ],
+  "nodes": 3671,
+  "roots": 3,
+  "chrome_filtered_at_capture": 528,
+  "chrome_nodes_in_tree": 0,
+  "fonts": {
+    "used": [
+      "Inter",
+      "sans-serif"
+    ],
+    "registered": [],
+    "register_missing": [],
+    "missing": []
+  },
+  "layout": {
+    "absolute_fixed": 186,
+    "share_absolute": 0.051,
+    "animated": 46,
+    "share_animated": 0.013,
+    "overlap_pairs": 0,
+    "motion_class_nodes": 0
+  },
+  "build_mode": "generator",
+  "images": {
+    "img_nodes": 54,
+    "unique_srcs": 27,
+    "with_attachment_id": 0,
+    "sideload_plan": [
+      "assets/img/0c61f3b1-gx3gVlcviynkllNtwbbZ3Sdg.avif",
+      "assets/img/84ed0f35-ghPGCX1CUKZO0Tfi6plsfQLn65Y.avif",
+      "assets/img/3573f1e9-PEHDy8GWZWTZ99JQZFYRm33y7cg.avif",
+      "assets/img/kJJItnDBkIHb6lDtAvdFuAvLE.webp",
+      "assets/img/FBUFW8QvbfwlisxdZWMyzRjp7E.webp",
+      "assets/img/f8a7ecd7-9QJxKtXN9AwGIzPh9zca4eOugk.avif",
+      "assets/img/XNty5fvxDDb9j3EgJWD375RjmQ.webp",
+      "assets/img/17bbdbbe-BVOONhdf9qk7Z1nlqnJ8Ea3FQ.avif",
+      "assets/img/2e146f1f-i73ZLgQFcQ6ZmsJOdiNvo8jmNRA.avif",
+      "assets/img/lZ1MOQWLtoLTJPMGLCgmdkZQE.webp",
+      "assets/img/99d7rEjlJ1k0PL86dnBeI9XyoI.jpg",
+      "assets/img/MXIUJZC4TsEddPwoqrbvx3plvlY.avif",
+      "assets/img/jJJsHQxFv6hHZj2SBTM8c4aKUQ.avif",
+      "assets/img/a7acef0f-EfpvqOJxXLVaaPlDppRbHQ1eEzM.avif",
+      "assets/img/4EcR34jbPnU54sXrZEpGHKGB0E0.avif",
+      "assets/img/TypqfU4YmQKlQsAS0ZaweeFb38.avif",
+      "assets/img/Y613vnAJPUR911i0n2tx8ZwHM.avif",
+      "assets/img/mZGD27BKpjoan3zgA2z0HSxNJE.avif",
+      "assets/img/6l10gpTxgFCHtPDT9jXJX9rLo.webp",
+      "assets/img/hPmeVSB72PdHIP6vpkHyfc5Y6O4.avif",
+      "assets/img/hGXCJDAR6bcnL0QVqJqAAMeFX1c.avif",
+      "assets/img/2vdS93cZJXnhqghEr5BeCX6mm04.avif",
+      "assets/img/9bad435f-1YGpULEbVhqbHxvtkGPcaouul1U.avif",
+      "assets/img/30421e94-BQZXMxX10RkcZIgyb0zvpmfDuS4.avif",
+      "assets/img/QnT8jpkADIANjV8ujg40p3oRg0.jpg",
+      "assets/img/MNdwrsR0hLwQCCDHx2pSVqJgyY.webp",
+      "assets/img/654b9d7e-pk1htd6yRgMnO5xCXFMZNtiADjU.avif"
+    ]
+  },
+  "fluid": {
+    "plugin_active": true,
+    "presets_in_tokens": 0
+  },
+  "seo_preview": {
+    "h1_in_source": 1
+  },
+  "blockers": [],
+  "warnings": [
+    "27 unique image sources without attachment_id - sideload at Apply (media_handle_sideload via execute-php), then fill project.images",
+    "fluid plugin active in project.json but tokens contain 0 fluid presets - every vw-clamp stays a hand-written custom value or px; check inventory-to-tokens derivation"
+  ]
+}

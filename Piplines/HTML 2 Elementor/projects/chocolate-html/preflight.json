@@ -1,0 +1,71 @@
+{
+  "generated_from": {
+    "inventory": "G:\\Senify\\Piplines\\HTML 2 Elementor\\projects\\chocolate-html\\inventory.json",
+    "project": "G:\\Senify\\Piplines\\HTML 2 Elementor\\projects\\chocolate-html\\project.json",
+    "tokens_dir": "G:\\Senify\\Piplines\\HTML 2 Elementor\\projects\\chocolate-html\\tokens2"
+  },
+  "widths": [
+    390,
+    820,
+    1440
+  ],
+  "nodes": 1944,
+  "roots": 3,
+  "chrome_filtered_at_capture": 543,
+  "chrome_nodes_in_tree": 0,
+  "fonts": {
+    "used": [
+      "sans-serif",
+      "var(--framer-font-family-preview",
+      "Inter"
+    ],
+    "registered": [
+      "inter",
+      "sans-serif"
+    ],
+    "register_missing": [
+      "var(--framer-font-family-preview"
+    ],
+    "missing": [
+      "var(--framer-font-family-preview"
+    ]
+  },
+  "layout": {
+    "absolute_fixed": 174,
+    "share_absolute": 0.09,
+    "animated": 3,
+    "share_animated": 0.002,
+    "overlap_pairs": 2,
+    "motion_class_nodes": 24
+  },
+  "build_mode": "agent-assisted",
+  "images": {
+    "img_nodes": 50,
+    "unique_srcs": 19,
+    "with_attachment_id": 11,
+    "sideload_plan": [
+      "assets/img/4iQS8TZdEmUqchAjoe6CEHclWQ.svg",
+      "assets/img/e6fxTmbzNHLXS1eENVEA76LJNKE.svg",
+      "assets/img/8hjb3Q9wZVWsNz3J9kpW6pnNiFM.svg",
+      "assets/img/qpvlrsOZWh0tXlPwqr3Jjc.svg",
+      "assets/img/sHOaLsis0LjQ8oItxbdIPtqWqo.svg",
+      "assets/img/vf8nwdDltA6VO26o1rYQbWASMc.svg",
+      "assets/img/zCNYy7u1qTS8pBVf2yD0ZNvkjoE.svg",
+      "assets/img/FGX9poCmmKH6shj2kTPC3I9akC8.svg"
+    ]
+  },
+  "fluid": {
+    "plugin_active": true,
+    "presets_in_tokens": 0
+  },
+  "seo_preview": {
+    "h1_in_source": 1
+  },
+  "blockers": [],
+  "warnings": [
+    "font \"var(--framer-font-family-preview\" used but not registered - listed in register_missing (register before build)",
+    "build mode \"agent-assisted\": 9.0% absolute/fixed nodes, 0.2% animated, 2 overlapping text-layer pairs, 24 motion-suspect class nodes - flow-mapping the whole page collapses scroll sequences (build section by section, keep generator output as evidence)",
+    "8 unique image sources without attachment_id - sideload at Apply (media_handle_sideload via execute-php), then fill project.images",
+    "fluid plugin active in project.json but tokens contain 0 fluid presets - every vw-clamp stays a hand-written custom value or px; check inventory-to-tokens derivation"
+  ]
+}

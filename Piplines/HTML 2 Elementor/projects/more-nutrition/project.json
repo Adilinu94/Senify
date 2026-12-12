@@ -1,0 +1,1424 @@
+{
+  "project": "more-nutrition",
+  "breakpoints": {
+    "mobile_max": 767,
+    "tablet_max": 1024
+  },
+  "fluid_plugin_active": true,
+  "fluid_exempt": "0 Fluid-Verwendungen bei aktivem Plugin: keine Kit-Typo-Bindung im Shared-Kit (Runde 19/CHANGELOG) - Ausnahme bis zum Projekt-Kit; Gate liest dieses Feld via --project (r72)",
+  "palette": {
+    "allowed_widgets": [
+      "heading",
+      "text-editor",
+      "image",
+      "button",
+      "icon-list",
+      "icon",
+      "video",
+      "divider",
+      "spacer",
+      "nav-menu"
+    ],
+    "plugin_widgets": {
+      "form": null
+    }
+  },
+  "kit_token_ids": {
+    "colors": {},
+    "typography": {}
+  },
+  "fonts": {
+    "registered": [
+      "Founders Grotesk Condensed"
+    ],
+    "register_missing": []
+  },
+  "images": {
+    "assets/img/68b2e8120f5b95bfbd87aebf_testimonial-signature.svg": {
+      "attachment_id": 1936,
+      "sideload": true
+    },
+    "assets/img/689b2b15baf850f5dbcaba37_Group%2520106.svg": {
+      "attachment_id": 1961,
+      "sideload": true
+    },
+    "assets/img/68b2c1be2762f3ffc1be06c5_icon-bubble-check.svg": {
+      "attachment_id": 1940,
+      "sideload": true
+    },
+    "assets/img/689c6da07704668cebe17120_Group%2520150.svg": {
+      "attachment_id": 1965,
+      "sideload": true
+    },
+    "assets/img/689b2b2738c618add8d9334b_Group%2520104.svg": {
+      "attachment_id": 1962,
+      "sideload": true
+    },
+    "assets/img/68b2de0fba88460ab65187e9_icon-arrow-left.svg": {
+      "attachment_id": 1937,
+      "sideload": true
+    },
+    "assets/img/68c9bd88efee0e997f4efce6_slider-flavour-vanilla-perfection-pack.webp": {
+      "attachment_id": 1955,
+      "sideload": true
+    },
+    "assets/img/689c4f47af9547f0f5223089_Vector%2520(7).svg": {
+      "attachment_id": 1932,
+      "sideload": true
+    },
+    "assets/img/68c94823c24b2c7988de3d7a_slider-signature.svg": {
+      "attachment_id": 1941,
+      "sideload": true
+    },
+    "assets/img/68c958d0422452a42640ce1a_slider-flavour-strawberry-dose.webp": {
+      "attachment_id": 1946,
+      "sideload": true
+    },
+    "assets/img/68bb4ef605d3c803020c0a8c_sequence-strawberry-cheesecake.svg": {
+      "attachment_id": 1918,
+      "sideload": true
+    },
+    "assets/img/689734d5c258f310eceeeb26_Group%252097.svg": {
+      "attachment_id": 1960,
+      "sideload": true
+    },
+    "assets/img/68b2256a5ce0c9ca5c1aa015_payment_free-shipping.svg": {
+      "attachment_id": 1966,
+      "sideload": true
+    },
+    "assets/img/68bb559a1333de45c53ee927_sequence-strawberry.webp": {
+      "attachment_id": 1920,
+      "sideload": true
+    },
+    "assets/img/689c4ee13616a5bb6e89d831_Vector%2520(6).svg": {
+      "attachment_id": 1931,
+      "sideload": true
+    },
+    "assets/img/68953a1b9a0c9299ece16c1e_check.svg": {
+      "attachment_id": 1925,
+      "sideload": true
+    },
+    "assets/img/68c321a0bcd661b9a1c1040e_free-shipping-mobile.svg": {
+      "attachment_id": 1964,
+      "sideload": true
+    },
+    "assets/img/68b2211dbd022ef87bf8047a_payment_3-5-days-delivery.svg": {
+      "attachment_id": 1956,
+      "sideload": true
+    },
+    "assets/img/689bad624fa04dfe23225ad3_Klarna_Payment_Badge%25201.svg": {
+      "attachment_id": 1963,
+      "sideload": true
+    },
+    "assets/img/68b9b2bf0b05111fd229e95c_sequence-why-people-love-it.svg": {
+      "attachment_id": 1909,
+      "sideload": true
+    },
+    "assets/img/689b2b15e9b7e50000f8cad0_Layer_1%2520(5).svg": {
+      "attachment_id": 1957,
+      "sideload": true
+    },
+    "assets/img/68953da4d0d5f048beedcb6e_4d640528cda9b637c74a05194f165bad1f5131c0.webp": {
+      "attachment_id": 1922,
+      "sideload": true
+    },
+    "assets/img/689bbc7e54e7ae27ef30fe2a_Layer_1%2520(7).svg": {
+      "attachment_id": 1929,
+      "sideload": true
+    },
+    "assets/img/68d41a7021c95a7f4ce8cd14_4bb0c9727f3cc3cf72d4fe155fa50163_Real%2520Matcha%252C%2520Origin%2520al%2520Taste.svg": {
+      "attachment_id": 1906,
+      "sideload": true
+    },
+    "assets/img/689541d1c4bb0b452cb46e3e_b525d1f05540193d88caa60b825b8887a650d649.webp": {
+      "attachment_id": 1935,
+      "sideload": true
+    },
+    "assets/img/68c9bd89c0ba63f9f1a0474f_slider-flavour-vanilla-choc-chip-dose.webp": {
+      "attachment_id": 1950,
+      "sideload": true
+    },
+    "assets/img/68c93e5ef2ba34cbfb878f82_slider-base-product-pack.webp": {
+      "attachment_id": 1944,
+      "sideload": true
+    },
+    "assets/img/688651ae6f6e0e5669c9d465_instagram.svg": {
+      "attachment_id": 1901,
+      "sideload": true
+    },
+    "assets/img/68c948227a747d8be568507e_slider-plus.svg": {
+      "attachment_id": 1945,
+      "sideload": true
+    },
+    "assets/img/68953755a9a7a338f1c66af8_2bc96c5443dd740a3309d483ae39d3da60cc7e2c.webp": {
+      "attachment_id": 1923,
+      "sideload": true
+    },
+    "assets/img/68c93e5ef45e668c761efd15_slider-base-product-visual.webp": {
+      "attachment_id": 1943,
+      "sideload": true
+    },
+    "assets/img/68bb4a56d6965dfedaaf9bbb_sequence-vanilla-crumble.svg": {
+      "attachment_id": 1916,
+      "sideload": true
+    },
+    "assets/img/68bb559a04860444181393aa_sequence-cookie.webp": {
+      "attachment_id": 1902,
+      "sideload": true
+    },
+    "assets/img/689b2b1554cf5d3d8dbbeb01_Group%2520102.svg": {
+      "attachment_id": 1958,
+      "sideload": true
+    },
+    "assets/img/68c9bd886d19ccf79464c844_slider-flavour-salted-caramel-pack.webp": {
+      "attachment_id": 1953,
+      "sideload": true
+    },
+    "assets/img/68c94823659937fb4ddc9834_slider-signature-arrow.svg": {
+      "attachment_id": 1942,
+      "sideload": true
+    },
+    "assets/img/68d40d4b080c864fb3ec6e0f_youtube-svgrepo-com.svg": {
+      "attachment_id": 1904,
+      "sideload": true
+    },
+    "assets/img/68bb51400be6f0687f9cb522_sequence-strawberry-cheesecake-arrow.svg": {
+      "attachment_id": 1919,
+      "sideload": true
+    },
+    "assets/img/68b2fe215f8a5cce19bfe408_footer_product-bg-top.webp": {
+      "attachment_id": 1967,
+      "sideload": true
+    },
+    "assets/img/68c9bd8833449d96f96a8b2f_slider-flavour-fudge-brownie-dose.webp": {
+      "attachment_id": 1948,
+      "sideload": true
+    },
+    "assets/img/687ea845b6162b993ddd0020_Group%25201%2520(1).svg": {
+      "attachment_id": 1933,
+      "sideload": true
+    },
+    "assets/img/68c9be3296b7aa51aad8dd5d_slider-flavour-salted-caramel-dose.webp": {
+      "attachment_id": 1952,
+      "sideload": true
+    },
+    "assets/img/688651aeea8f52f9e4d418f2_tiktok.svg": {
+      "attachment_id": 1903,
+      "sideload": true
+    },
+    "assets/img/68b2fe215f8a5cce19bfe3f1_footer_product-bg.webp": {
+      "attachment_id": 1968,
+      "sideload": true
+    },
+    "assets/img/689541efc32332b4d96332e4_5aa593a5c181883619e1ec2e48b9a77009ae6ddd.webp": {
+      "attachment_id": 1934,
+      "sideload": true
+    },
+    "../img/68b0b1e2ae528702c898a058_pattern.png": {
+      "attachment_id": 1905,
+      "sideload": true
+    },
+    "assets/img/68b2bdb3390600fa418ac907_icon-testimonial-star.svg": {
+      "attachment_id": 1939,
+      "sideload": true
+    },
+    "assets/img/68b2de0f2245f238d5eb3226_icon-arrow-right.svg": {
+      "attachment_id": 1938,
+      "sideload": true
+    },
+    "assets/img/688655fd2fed5f707c038914_Layer_1%2520(3).svg": {
+      "attachment_id": 1928,
+      "sideload": true
+    },
+    "assets/img/689b2b15a9a38cc10d995594_Group%252096.svg": {
+      "attachment_id": 1959,
+      "sideload": true
+    },
+    "assets/img/689c4dc54e2bba0f8a77b238_Layer_1%2520(9).svg": {
+      "attachment_id": 1930,
+      "sideload": true
+    },
+    "assets/img/68c9bd899ab270ca74992378_slider-flavour-fudge-brownie-pack.webp": {
+      "attachment_id": 1949,
+      "sideload": true
+    },
+    "assets/img/68bb4d0addb7dabb6793ee05_sequence-vanilla-crumble-arrow.svg": {
+      "attachment_id": 1917,
+      "sideload": true
+    },
+    "assets/img/68c958d08fd58d9f97c0a559_slider-flavour-strawberry-pack.webp": {
+      "attachment_id": 1947,
+      "sideload": true
+    },
+    "assets/img/68953b9f3d54aaa40b14e92f_x.svg": {
+      "attachment_id": 1926,
+      "sideload": true
+    },
+    "assets/img/68a9a089d73e5cf84d4ded67_stage-sketch-arrow.svg": {
+      "attachment_id": 1907,
+      "sideload": true
+    },
+    "assets/img/68c9bd88dfdd73be537ddc99_slider-flavour-vanilla-perfection-dose.webp": {
+      "attachment_id": 1954,
+      "sideload": true
+    },
+    "assets/img/68b9fcc383366c0bb0fe9ca6_sequence-more-for-coffee-lovers.svg": {
+      "attachment_id": 1921,
+      "sideload": true
+    },
+    "assets/img/68c9bd8966162a74314fbec6_slider-flavour-vanilla-choc-chip-pack.webp": {
+      "attachment_id": 1951,
+      "sideload": true
+    },
+    "assets/img/6899e6d17cc0ae7334395045_Vector%2520(5).svg": {
+      "attachment_id": 1969,
+      "sideload": true
+    },
+    "assets/img/689534f1390e42ee1492e9df_Group%252042.svg": {
+      "attachment_id": 1911,
+      "sideload": true
+    },
+    "assets/img/68b9b2bfdc8daf0458376a72_sequence-why-people-arrow.svg": {
+      "attachment_id": 1910,
+      "sideload": true
+    },
+    "assets/img/SnapInsta.to_AQO-6-wc7kGZhVWDEZdicSozaqoIGuwQNnyqUly6BQNAyHcK97qvkSA6nEpLa8FL7KCmUoUDdz_a4LW2v49v8UhQxv0XijkRGobU6Io.mp4": {
+      "attachment_id": 2664,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/SnapInsta.to_AQO-6-wc7kGZhVWDEZdicSozaqoIGuwQNnyqUly6BQNAyHcK97qvkSA6nEpLa8FL7KCmUoUDdz_a4LW2v49v8UhQxv0XijkRGobU6Io.mp4"
+    },
+    "assets/img/SnapInsta.to_AQN4zwHLLGQzUTUU7rkiWCayhvMlcD579UzW7eIdHgcwvbEXgqqX8JMZkSiqALpLD_bigNDJwwg7Geal33Ocpjl7VEbT4P2VvF-qIzo.mp4": {
+      "attachment_id": 2665,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/SnapInsta.to_AQN4zwHLLGQzUTUU7rkiWCayhvMlcD579UzW7eIdHgcwvbEXgqqX8JMZkSiqALpLD_bigNDJwwg7Geal33Ocpjl7VEbT4P2VvF-qIzo.mp4"
+    },
+    "assets/img/68ae178a6c618dbc4bb25c48_icon-star.svg": {
+      "attachment_id": 2666,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/68ae178a6c618dbc4bb25c48_icon-star.svg"
+    },
+    "assets/img/68c282d511f17f7c0e481521_more-m-logo.svg": {
+      "attachment_id": 2667,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/68c282d511f17f7c0e481521_more-m-logo.svg"
+    },
+    "assets/img/689754d9448e952a9e6c0aeb_Alle-Produkte_f1ba7a0d-4d19-4202-af26-db495d4d8559_100x100%25201.svg": {
+      "attachment_id": 2668,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/689754d9448e952a9e6c0aeb_Alle-Produkte_f1ba7a0d-4d19-4202-af26-db495d4d8559_100x10025201.svg"
+    },
+    "assets/img/689754d9d94ba5b480581df7_Group%252084.svg": {
+      "attachment_id": 2669,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/689754d9d94ba5b480581df7_Group252084.svg"
+    },
+    "assets/img/SnapInsta.to_AQMqh_lTfkPamg2Oj4zR5IUuybxe2H0drgz6Q3qUpgoxPo_ITsqHGGRXaA0tU8cn22XVNo6eJ6_jLGfS0eVkEWLwpgjarC1GYIj9qMI.mp4": {
+      "attachment_id": 2766,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/SnapInsta.to_AQMqh_lTfkPamg2Oj4zR5IUuybxe2H0drgz6Q3qUpgoxPo_ITsqHGGRXaA0tU8cn22XVNo6eJ6_jLGfS0eVkEWLwpgjarC1GYIj9qMI.mp4"
+    },
+    "assets/img/68ae178a30a512b269607fbe_icon-star-half.svg": {
+      "attachment_id": 2767,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/68ae178a30a512b269607fbe_icon-star-half.svg"
+    }
+  },
+  "options": {
+    "dedupe_responsive_variants": true,
+    "collapse_single_child": true,
+    "auto_gsap_widgets": true
+  },
+  "overrides": {
+    "37": {
+      "settings": {
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "47": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "48": {
+      "settings": {
+        "min_height": {
+          "unit": "px",
+          "size": 851
+        },
+        "min_height_tablet": {
+          "unit": "px",
+          "size": 1144
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 579
+        },
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 7",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": 1,
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": 1
+      }
+    },
+    "49": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2"
+      }
+    },
+    "56": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2"
+      }
+    },
+    "58": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2"
+      }
+    },
+    "77": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2"
+      }
+    },
+    "78": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "8 / 13",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": 2,
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": 2,
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "94": {
+      "settings": {
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "106.77px 106.77px 106.77px 106.77px 106.77px 106.77px"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "41.66px 41.66px 41.66px 41.66px 41.66px 41.66px"
+        }
+      }
+    },
+    "95": {
+      "settings": {
+        "_element_width": "initial",
+        "_element_custom_width": {
+          "unit": "px",
+          "size": 649
+        },
+        "_element_custom_width_tablet": {
+          "unit": "px",
+          "size": 599
+        },
+        "_element_custom_width_mobile": {
+          "unit": "px",
+          "size": 350
+        },
+        "_margin": {
+          "unit": "px",
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 355,
+          "isLinked": false
+        },
+        "_margin_tablet": {
+          "unit": "px",
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 85,
+          "isLinked": false
+        },
+        "_margin_mobile": {
+          "unit": "px",
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0,
+          "isLinked": false
+        }
+      }
+    },
+    "99": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 13",
+        "grid_row": "custom",
+        "grid_row_custom": "2 / 3",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": "custom",
+        "grid_row_custom_tablet": "2 / 3",
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": "custom",
+        "grid_row_custom_mobile": "2 / 3",
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "100": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 7",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": 1,
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": 1,
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "overflow": "hidden"
+      }
+    },
+    "107": {
+      "settings": {
+        "width_mobile": {
+          "unit": "px",
+          "size": 281
+        }
+      }
+    },
+    "119": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "8 / 13",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": 2,
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": 2,
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "148": {
+      "settings": {
+        "min_height_tablet": {
+          "unit": "px",
+          "size": 0
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 0
+        }
+      }
+    },
+    "149": {
+      "settings": {
+        "hide_tablet": "hidden-tablet",
+        "hide_mobile": "hidden-mobile"
+      }
+    },
+    "230": {
+      "settings": {
+        "margin_tablet": {
+          "unit": "px",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "isLinked": true
+        },
+        "margin_mobile": {
+          "unit": "px",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "isLinked": true
+        }
+      }
+    },
+    "231": {
+      "settings": {
+        "position": "",
+        "width": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "244": {
+      "settings": {
+        "position": "",
+        "width": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "257": {
+      "settings": {
+        "position": "",
+        "width": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "268": {
+      "settings": {
+        "position": "",
+        "width": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "297": {
+      "settings": {
+        "width": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "margin": {
+          "unit": "px",
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0,
+          "isLinked": true
+        }
+      }
+    },
+    "301": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_rows_grid_tablet": {
+          "unit": "custom",
+          "size": "1164px 965px"
+        },
+        "grid_rows_grid_mobile": {
+          "unit": "custom",
+          "size": "1069px 455px"
+        }
+      }
+    },
+    "302": {
+      "settings": {
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "min_height_tablet": {
+          "unit": "px",
+          "size": 10
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 8
+        },
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 6",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_tablet": "custom",
+        "grid_row_custom_tablet": "2 / 3",
+        "grid_row_mobile": "custom",
+        "grid_row_custom_mobile": "2 / 3"
+      }
+    },
+    "305": {
+      "settings": {
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "grid_column": "custom",
+        "grid_column_custom": "7 / 12",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_tablet": "custom",
+        "grid_row_custom_tablet": "1 / 2",
+        "grid_row_mobile": "custom",
+        "grid_row_custom_mobile": "1 / 2"
+      }
+    },
+    "312": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "313": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 6",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7"
+      }
+    },
+    "319": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 6",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7"
+      }
+    },
+    "320": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "322": {
+      "settings": {
+        "grid_column": 4,
+        "grid_column_tablet": 6,
+        "grid_column_mobile": 7,
+        "width_tablet": {
+          "unit": "px",
+          "size": 209
+        },
+        "width_mobile": {
+          "unit": "px",
+          "size": 91
+        }
+      }
+    },
+    "328": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "330": {
+      "settings": {
+        "grid_column": 4,
+        "grid_column_tablet": 6,
+        "grid_column_mobile": 7,
+        "width_tablet": {
+          "unit": "px",
+          "size": 209
+        },
+        "width_mobile": {
+          "unit": "px",
+          "size": 91
+        }
+      }
+    },
+    "336": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "338": {
+      "settings": {
+        "grid_column": 4,
+        "grid_column_tablet": 6,
+        "grid_column_mobile": 7,
+        "width_tablet": {
+          "unit": "px",
+          "size": 209
+        },
+        "width_mobile": {
+          "unit": "px",
+          "size": 91
+        }
+      }
+    },
+    "344": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "346": {
+      "settings": {
+        "grid_column": 4,
+        "grid_column_tablet": 6,
+        "grid_column_mobile": 7,
+        "width_tablet": {
+          "unit": "px",
+          "size": 209
+        },
+        "width_mobile": {
+          "unit": "px",
+          "size": 91
+        }
+      }
+    },
+    "352": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "355": {
+      "settings": {
+        "grid_column": 4,
+        "grid_column_tablet": 6,
+        "grid_column_mobile": 7,
+        "width_tablet": {
+          "unit": "px",
+          "size": 209
+        },
+        "width_mobile": {
+          "unit": "px",
+          "size": 91
+        }
+      }
+    },
+    "361": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "364": {
+      "settings": {
+        "grid_column": 4,
+        "grid_column_tablet": 6,
+        "grid_column_mobile": 7,
+        "width_tablet": {
+          "unit": "px",
+          "size": 209
+        },
+        "width_mobile": {
+          "unit": "px",
+          "size": 91
+        }
+      }
+    },
+    "370": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "373": {
+      "settings": {
+        "grid_column": 4,
+        "grid_column_tablet": 6,
+        "grid_column_mobile": 7,
+        "width_tablet": {
+          "unit": "px",
+          "size": 209
+        },
+        "width_mobile": {
+          "unit": "px",
+          "size": 91
+        }
+      }
+    },
+    "384": {
+      "settings": {
+        "overflow": "hidden"
+      }
+    },
+    "514": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "515": {
+      "settings": {
+        "min_height": {
+          "unit": "px",
+          "size": 520
+        },
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 6"
+      }
+    },
+    "516": {
+      "settings": {
+        "position": "absolute",
+        "_offset_x": {
+          "unit": "px",
+          "size": 0
+        },
+        "_offset_y": {
+          "unit": "px",
+          "size": 0
+        },
+        "width": {
+          "unit": "px",
+          "size": 555
+        }
+      }
+    },
+    "523": {
+      "settings": {
+        "position": "absolute",
+        "_offset_x": {
+          "unit": "px",
+          "size": 282
+        },
+        "_offset_y": {
+          "unit": "px",
+          "size": 6
+        }
+      }
+    },
+    "525": {
+      "settings": {
+        "position": "absolute",
+        "_offset_x": {
+          "unit": "px",
+          "size": 130
+        },
+        "_offset_y": {
+          "unit": "px",
+          "size": 100
+        }
+      }
+    },
+    "527": {
+      "settings": {
+        "position": "absolute",
+        "_offset_x": {
+          "unit": "px",
+          "size": 53
+        },
+        "_offset_y": {
+          "unit": "px",
+          "size": 100
+        }
+      }
+    },
+    "529": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "6 / 8"
+      }
+    },
+    "531": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "8 / 13",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_tablet": 1,
+        "grid_row_mobile": 1,
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "overflow": "hidden"
+      }
+    },
+    "536": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-end"
+      }
+    },
+    "538": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "540": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "544": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-end"
+      }
+    },
+    "546": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "548": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "552": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-end"
+      }
+    },
+    "554": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "556": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "560": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-end"
+      }
+    },
+    "562": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "564": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "568": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-end"
+      }
+    },
+    "570": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "572": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 2",
+        "grid_row": "custom",
+        "grid_row_custom": "1 / 2",
+        "_flex_align_self": "flex-start"
+      }
+    },
+    "580": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "5 / 9",
+        "grid_row": 2,
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": 2,
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": 2,
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "650": {
+      "settings": {
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "651": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "658": {
+      "settings": {
+        "flex_justify_content": "center",
+        "min_height": {
+          "unit": "px",
+          "size": 400
+        }
+      }
+    },
+    "659": {
+      "settings": {
+        "flex_direction_tablet": "column",
+        "flex_direction_mobile": "column",
+        "position": ""
+      }
+    },
+    "660": {
+      "settings": {
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "663": {
+      "settings": {
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "666": {
+      "settings": {
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "669": {
+      "settings": {
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "672": {
+      "settings": {
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "675": {
+      "settings": {
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "678": {
+      "settings": {
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    },
+    "693": {
+      "settings": {
+        "grid_columns_grid_tablet": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "custom",
+          "size": "1fr 1fr 1fr 1fr 1fr 1fr"
+        }
+      }
+    },
+    "694": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 7",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": 1,
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": 1,
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "min_height_tablet": {
+          "unit": "px",
+          "size": 922
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 640
+        }
+      }
+    },
+    "710": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "7 / 13",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": 2,
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": 2,
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "min_height_tablet": {
+          "unit": "px",
+          "size": 733
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 577
+        }
+      }
+    },
+    "743": {
+      "settings": {
+        "hide_desktop": "hidden-desktop"
+      }
+    },
+    "744": {
+      "settings": {
+        "grid_column": "custom",
+        "grid_column_custom": "1 / 13",
+        "grid_row": "custom",
+        "grid_row_custom": "2 / 3",
+        "grid_column_tablet": "custom",
+        "grid_column_custom_tablet": "1 / 7",
+        "grid_row_tablet": 4,
+        "grid_column_mobile": "custom",
+        "grid_column_custom_mobile": "1 / 7",
+        "grid_row_mobile": 4,
+        "width_tablet": {
+          "unit": "custom",
+          "size": "100%"
+        },
+        "width_mobile": {
+          "unit": "custom",
+          "size": "100%"
+        }
+      }
+    }
+  },
+  "_note": "Runde 18/19 (10.12.2026): options enable variant dedup, single-child collapse, GSAP auto-detection. fonts.register_missing makes the missing Founders Grotesk an explicit preflight warning instead of a silent fallback. images filled by the sideload step (P0.2). overrides (10.12.2026, agent-assisted Scroll-Section [2]): tree 148 min-height tablet/mobile 0 (source .sequence-scroll-wrap height:auto <=1024px), tree 149 sequence-sticky hidden tablet/mobile (source grid-area overlap), tree 230 margins tablet/mobile 0, trees 231/244/257/268 mobile statement-cards position '' + width 100% (source .statement-card relative/100% <=1024px; desktop cards keep absolute/555px)."
+}

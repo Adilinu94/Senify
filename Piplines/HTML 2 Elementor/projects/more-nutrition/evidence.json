@@ -1,0 +1,1004 @@
+[
+  {
+    "ts": "2026-12-12T18:30:19.920Z",
+    "postId": 4236,
+    "mode": "v3",
+    "genDir": "gen-r42",
+    "applied": "skipped",
+    "treeSha256": null,
+    "site": "hcm",
+    "gates": {
+      "rendered": "FAIL",
+      "breakpoints": {
+        "verdict": "PASS",
+        "ratios": {
+          "desktop": 1.07,
+          "tablet": 1,
+          "mobile": 1.01
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T18:39:35.978Z",
+    "postId": 4236,
+    "mode": "v3",
+    "genDir": "gen-r42",
+    "applied": "skipped",
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.04,
+          "tablet": 0.92,
+          "mobile": 0.99
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": 743,
+              "after": "Don’t just crave It.Get It."
+            },
+            {
+              "delta": -423,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -334,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 278,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 174,
+              "after": "VanillaPerfection"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": -910,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -865,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -485,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": -467,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 355,
+              "after": "Favorite!!!"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": -446,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -423,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -392,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 331,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 209,
+              "after": "New Taste, Low Sugar"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T18:47:25.590Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r44",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.01,
+          "tablet": 0.88,
+          "mobile": 0.94
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": 11307,
+              "after": "We want to make healthy, science-backed nutri"
+            },
+            {
+              "delta": 3555,
+              "after": "Super delicious!"
+            },
+            {
+              "delta": 2005,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": 423,
+              "after": "Don’t just crave It.Get It."
+            },
+            {
+              "delta": -423,
+              "after": "More Nutrition Iced Matcha Latte"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": 4960,
+              "after": "Super delicious!"
+            },
+            {
+              "delta": 3420,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -909,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -864,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": 3835,
+              "after": "Super delicious!"
+            },
+            {
+              "delta": 2515,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -446,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -424,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": 129,
+              "after": "More Caffeine"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T18:54:38.674Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r45",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.01,
+          "tablet": 0.88,
+          "mobile": 0.94
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": 3565,
+              "after": "Risk of addiction 🙈"
+            },
+            {
+              "delta": 2005,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": 423,
+              "after": "Don’t just crave It.Get It."
+            },
+            {
+              "delta": -423,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -334,
+              "after": "Clean. Green. Goodness."
+            }
+          ],
+          "tablet": [
+            {
+              "delta": 4988,
+              "after": "Risk of addiction 🙈"
+            },
+            {
+              "delta": 3420,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -909,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -864,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": 3877,
+              "after": "Risk of addiction 🙈"
+            },
+            {
+              "delta": 2515,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -446,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -424,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -176,
+              "after": "Clean. Green. Goodness."
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T19:00:33.204Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r46",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.01,
+          "tablet": 0.89,
+          "mobile": 0.96
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": 2005,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": 423,
+              "after": "Don’t just crave It.Get It."
+            },
+            {
+              "delta": -423,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -334,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 278,
+              "after": "Favorite!!!"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": 3696,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -909,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -865,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": -151,
+              "after": "Clean. Green. Goodness."
+            }
+          ],
+          "mobile": [
+            {
+              "delta": 2781,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -446,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -423,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -198,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 136,
+              "after": "Favorite!!!"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T19:04:43.274Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r47",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.02,
+          "tablet": 0.91,
+          "mobile": 0.98
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": 423,
+              "after": "Don’t just crave It.Get It."
+            },
+            {
+              "delta": -423,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -334,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 278,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 174,
+              "after": "VanillaPerfection"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": -909,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -865,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": -151,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 119,
+              "after": "don’t take our word for it"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": -446,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -423,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": 209,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -198,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 136,
+              "after": "Favorite!!!"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T19:12:45.967Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r48",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.02,
+          "tablet": 0.96,
+          "mobile": 1.01
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": -255,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 198,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 174,
+              "after": "VanillaPerfection"
+            },
+            {
+              "delta": 124,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -93,
+              "after": "SaltedCaramel"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": -819,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": 180,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -151,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 120,
+              "after": "don’t take our word for it"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": -388,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": 208,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -197,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 136,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 132,
+              "after": "VanillaPerfection"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T21:11:35.574Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r49",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.02,
+          "tablet": 0.96,
+          "mobile": 1.01
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": -255,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 198,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 174,
+              "after": "VanillaPerfection"
+            },
+            {
+              "delta": 124,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -93,
+              "after": "SaltedCaramel"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": -819,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": 180,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -151,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 120,
+              "after": "don’t take our word for it"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": -388,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": 208,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -197,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 136,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 132,
+              "after": "VanillaPerfection"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T21:15:08.730Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r50",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.02,
+          "tablet": 0.96,
+          "mobile": 1.01
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": -255,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 198,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 174,
+              "after": "VanillaPerfection"
+            },
+            {
+              "delta": 124,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -93,
+              "after": "SaltedCaramel"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": -819,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": 180,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -151,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 120,
+              "after": "don’t take our word for it"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": -388,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": 208,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -197,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 136,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 132,
+              "after": "VanillaPerfection"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T21:21:50.456Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r52",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.02,
+          "tablet": 0.95,
+          "mobile": 1.01
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": -255,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 198,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 174,
+              "after": "VanillaPerfection"
+            },
+            {
+              "delta": 124,
+              "after": "More for you.See the difference."
+            },
+            {
+              "delta": -93,
+              "after": "SaltedCaramel"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": -819,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": 180,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -151,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 119,
+              "after": "don’t take our word for it"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": -388,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": 208,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -197,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 136,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 132,
+              "after": "VanillaPerfection"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T21:29:11.769Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r54",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.01,
+          "tablet": 0.96,
+          "mobile": 1.01
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": -255,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 198,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 174,
+              "after": "VanillaPerfection"
+            },
+            {
+              "delta": -93,
+              "after": "SaltedCaramel"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": -809,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": 180,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -151,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 119,
+              "after": "don’t take our word for it"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": -380,
+              "after": "More Nutrition Iced Matcha Latte"
+            },
+            {
+              "delta": 208,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -197,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 136,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 132,
+              "after": "VanillaPerfection"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "ts": "2026-12-12T21:36:48.006Z",
+    "postId": 5698,
+    "mode": "v3",
+    "genDir": "gen-r55",
+    "applied": true,
+    "treeSha256": null,
+    "site": "hcm",
+    "fontHeal": [],
+    "strictDrift": 80,
+    "gates": {
+      "rendered": "PASS",
+      "breakpoints": {
+        "verdict": "FAIL",
+        "ratios": {
+          "desktop": 1.01,
+          "tablet": 0.99,
+          "mobile": 1.04
+        },
+        "drifts": {
+          "desktop": [
+            {
+              "delta": -255,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 198,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 174,
+              "after": "VanillaPerfection"
+            },
+            {
+              "delta": -93,
+              "after": "SaltedCaramel"
+            }
+          ],
+          "tablet": [
+            {
+              "delta": -226,
+              "after": "MatchameetsProtein"
+            },
+            {
+              "delta": 180,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -151,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 119,
+              "after": "don’t take our word for it"
+            },
+            {
+              "delta": -114,
+              "after": "SaltedCaramel"
+            }
+          ],
+          "mobile": [
+            {
+              "delta": 208,
+              "after": "New Taste, Low Sugar"
+            },
+            {
+              "delta": -197,
+              "after": "Clean. Green. Goodness."
+            },
+            {
+              "delta": 136,
+              "after": "Favorite!!!"
+            },
+            {
+              "delta": 132,
+              "after": "VanillaPerfection"
+            },
+            {
+              "delta": 129,
+              "after": "More Caffeine"
+            }
+          ]
+        }
+      }
+    }
+  }
+]

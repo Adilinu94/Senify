@@ -1,0 +1,17 @@
+{
+  "colors": {
+    "#000000": "e-gv-1ba4843",
+    "#0f0e0d": "e-gv-e49524e",
+    "#fafaf9": "e-gv-fb813a0",
+    "#1f1d1a": "e-gv-179a03f",
+    "#e5e5e3": "e-gv-f53ebe7",
+    "#33312c": "e-gv-90c519e",
+    "#b6b2af": "e-gv-22b064c",
+    "#a0a0a5": "e-gv-c5d726f",
+    "#757575": "e-gv-8dcd119"
+  },
+  "fonts": {
+    "Inter": "e-gv-d508f48"
+  },
+  "_note": "Runde 36: HCM-Variablen choc-* (11.12.2026); #000000 + Inter wiederverwenden curevanta-Variablen (globale HV-Variablen, gleiche Werte)."
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "index": 0,
+    "tag": "header",
+    "id": null,
+    "class": "",
+    "children": 1
+  },
+  {
+    "index": 2,
+    "tag": "main",
+    "id": null,
+    "class": "",
+    "children": 2
+  },
+  {
+    "index": 3,
+    "tag": "section",
+    "id": "start",
+    "class": "",
+    "children": 4
+  },
+  {
+    "index": 10,
+    "tag": "section",
+    "id": "zweite",
+    "class": "",
+    "children": 2
+  },
+  {
+    "index": 13,
+    "tag": "footer",
+    "id": null,
+    "class": "",
+    "children": 1
+  }
+]

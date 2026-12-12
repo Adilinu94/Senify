@@ -1,0 +1,145 @@
+{
+  "project": "chocolate-html",
+  "breakpoints": {
+    "mobile_max": 767,
+    "tablet_max": 1024
+  },
+  "fluid_plugin_active": true,
+  "palette": {
+    "allowed_widgets": [
+      "heading",
+      "text-editor",
+      "image",
+      "button",
+      "icon-list",
+      "icon",
+      "video",
+      "divider",
+      "spacer",
+      "nav-menu"
+    ],
+    "plugin_widgets": {
+      "form": null
+    }
+  },
+  "kit_token_ids": {
+    "colors": {},
+    "typography": {}
+  },
+  "fonts": {
+    "registered": [
+      "Inter",
+      "sans-serif"
+    ],
+    "register_missing": [
+      "var(--framer-font-family-preview"
+    ]
+  },
+  "images": {
+    "assets/img/r1Tr0Mc15mE4n2Vly48LKmJw0ps.avif": {
+      "attachment_id": 1891,
+      "sideload": false
+    },
+    "assets/img/ncAdz1QPuNirK24HN0tzNMjgB6c.avif": {
+      "attachment_id": 1892,
+      "sideload": false
+    },
+    "assets/img/d4de0472-4yh2pRKgHMacuWOoLBm4wgdFk.avif": {
+      "attachment_id": 1893,
+      "sideload": false
+    },
+    "assets/img/d5b3cac9-wTm1NEgYajB0CNuaDI8RTuFj40s.avif": {
+      "attachment_id": 1889,
+      "sideload": false
+    },
+    "assets/img/dCFY7s5ubohwGOd3fmhICGP4jAU.avif": {
+      "attachment_id": 1890,
+      "sideload": false
+    },
+    "assets/img/azjdHlh5pe5ccOV0ZR1kvKzy3PI.avif": {
+      "attachment_id": 1894,
+      "sideload": false
+    },
+    "assets/img/f46d3c01-4XoSq3GL8EAunsxfsF83z2YxOU.avif": {
+      "attachment_id": 1895,
+      "sideload": false
+    },
+    "assets/img/66b7e723-F91ivY0X1SN3RTUktJlAbjYUlfY.avif": {
+      "attachment_id": 1896,
+      "sideload": false
+    },
+    "assets/img/c14a2c53-7ckekOZAa0J28C2T3IfYTvNDv5U.avif": {
+      "attachment_id": 1897,
+      "sideload": false
+    },
+    "assets/img/5be116fa-iABb6ejla3A5ZzE4zgxiPqBaYHI.avif": {
+      "attachment_id": 1898,
+      "sideload": false
+    },
+    "assets/img/8aa46ac0-LsJGvkbYbF1y4ifkFrjeNfRfzYM.avif": {
+      "attachment_id": 1899,
+      "sideload": false
+    },
+    "assets/img/4iQS8TZdEmUqchAjoe6CEHclWQ.svg": {
+      "attachment_id": 1978,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/4iQS8TZdEmUqchAjoe6CEHclWQ.svg"
+    },
+    "assets/img/e6fxTmbzNHLXS1eENVEA76LJNKE.svg": {
+      "attachment_id": 1979,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/e6fxTmbzNHLXS1eENVEA76LJNKE.svg"
+    },
+    "assets/img/8hjb3Q9wZVWsNz3J9kpW6pnNiFM.svg": {
+      "attachment_id": 1980,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/8hjb3Q9wZVWsNz3J9kpW6pnNiFM.svg"
+    },
+    "assets/img/qpvlrsOZWh0tXlPwqr3Jjc.svg": {
+      "attachment_id": 1981,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/qpvlrsOZWh0tXlPwqr3Jjc.svg"
+    },
+    "assets/img/sHOaLsis0LjQ8oItxbdIPtqWqo.svg": {
+      "attachment_id": 1982,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/sHOaLsis0LjQ8oItxbdIPtqWqo.svg"
+    },
+    "assets/img/vf8nwdDltA6VO26o1rYQbWASMc.svg": {
+      "attachment_id": 1983,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/vf8nwdDltA6VO26o1rYQbWASMc.svg"
+    },
+    "assets/img/zCNYy7u1qTS8pBVf2yD0ZNvkjoE.svg": {
+      "attachment_id": 1984,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/zCNYy7u1qTS8pBVf2yD0ZNvkjoE.svg"
+    },
+    "assets/img/FGX9poCmmKH6shj2kTPC3I9akC8.svg": {
+      "attachment_id": 1985,
+      "sideload": false,
+      "url": "https://hcm.local/wp-content/uploads/2026/12/FGX9poCmmKH6shj2kTPC3I9akC8.svg"
+    }
+  },
+  "_prefilled": "Review target ids, kit_token_ids (after creating tokens in the kit) and images before Apply. See docs/pipeline-build-plan.md §2.",
+  "options": {
+    "dedupe_responsive_variants": true,
+    "collapse_single_child": true,
+    "auto_gsap_widgets": true
+  },
+  "_note": "Runde 20 (10.12.2026): Neubau nach Runde-19-Stand (Chrome-Filter-Capture, Dedup/Collapse/GSAP-auto an). Font-Familie der Quelle ist Inter (styles.css @font-face 400/500/600; Token-Report zeigt var(--framer-font-family-preview als Computed-String - Generator loest zu Inter auf, alter Build: 345x typography_font_family=Inter). Rasterbilder (11 AVIF) bereits als Attachments 1889-1899 in HCM; 93 weitere Manifest-Eintraege sind Inline-SVGs (kein Sideload). Altes gen/ (16:24) = HCM-Seite 1878 (1528 Elemente, ohne Dedup/Collapse, Template default) - bleibt unberuehrt, Neubau entsteht als neue Entwurfsseite.",
+  "overrides": {
+    "667": {
+      "settings": {
+        "typography_font_size_mobile": {
+          "unit": "px",
+          "size": 21
+        },
+        "typography_line_height_mobile": {
+          "unit": "px",
+          "size": 24
+        }
+      }
+    }
+  }
+}

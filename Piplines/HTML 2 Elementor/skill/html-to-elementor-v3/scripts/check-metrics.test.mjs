@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { checkMetrics } from './check-metrics.mjs';
+const rules = { tolerance: 1, pairs: [{ source: 'source', target: 'target', checks: [{ label: 'hero', properties: ['w', 'fontSize'] }] }] };
+const report = (w = 350, fontSize = '32px') => ({ metrics: { source: { hero: { w: 350, fontSize: '32px' } }, target: { hero: { w, fontSize } } } });
+test('equal measurements pass', () => assert.deepEqual(checkMetrics(report(), rules), { passed: true, checked: 2, failures: [] }));
+test('numeric tolerance includes the boundary', () => assert.equal(checkMetrics(report(351), rules).passed, true));
+test('narrow container fails', () => assert.equal(checkMetrics(report(330), rules).failures[0].property, 'w'));
+test('font mismatch fails', () => assert.equal(checkMetrics(report(350, '30px'), rules).failures[0].property, 'fontSize'));
+test('missing target fails rather than being skipped', () => assert.equal(checkMetrics({ metrics: { source: report().metrics.source } }, rules).failures.length, 2));
+test('missing property fails', () => { const r = report(); delete r.metrics.target.hero.w; assert.equal(checkMetrics(r, rules).passed, false); });
+test('non-finite number fails', () => assert.equal(checkMetrics(report(NaN), rules).failures[0].reason, 'non-finite measurement'));
+test('empty comparisons cannot pass', () => assert.throws(() => checkMetrics(report(), { pairs: [] })));
+test('empty properties cannot pass', () => assert.throws(() => checkMetrics(report(), { pairs: [{ source: 'source', target: 'target', checks: [{ label: 'hero', properties: [] }] }] })));
+test('negative tolerance is rejected', () => assert.throws(() => checkMetrics(report(), { ...rules, tolerance: -1 })));
+test('exact property override is enforced', () => { const r = structuredClone(rules); r.pairs[0].checks[0].tolerances = { w: 0 }; assert.equal(checkMetrics(report(350.5), r).passed, false); });

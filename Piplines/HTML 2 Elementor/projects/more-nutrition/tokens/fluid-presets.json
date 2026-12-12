@@ -1,0 +1,68 @@
+[
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 320px–479px · 100vw",
+    "id": "gi-typo-320px-479px-100vw",
+    "min": {
+      "size": 320,
+      "unit": "px"
+    },
+    "max": {
+      "size": 479,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 320,
+    "overriden_max_screen_width": 479,
+    "source_formula": "clamp(320px, 100vw, 479px)",
+    "contexts": [
+      "font-size",
+      "max-width"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 768px–991px · 100vw",
+    "id": "gi-typo-768px-991px-100vw",
+    "min": {
+      "size": 768,
+      "unit": "px"
+    },
+    "max": {
+      "size": 991,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 768,
+    "overriden_max_screen_width": 991,
+    "source_formula": "clamp(768px, 100vw, 991px)",
+    "contexts": [
+      "font-size",
+      "max-width"
+    ]
+  },
+  {
+    "group": "typography",
+    "control_id": "fluid_typography_presets",
+    "title": "GI Typo 992px–2560px · 100vw",
+    "id": "gi-typo-992px-2560px-100vw",
+    "min": {
+      "size": 992,
+      "unit": "px"
+    },
+    "max": {
+      "size": 2560,
+      "unit": "px"
+    },
+    "override_screen_width_enabled": "yes",
+    "overriden_min_screen_width": 992,
+    "overriden_max_screen_width": 2560,
+    "source_formula": "clamp(992px, 100vw, 2560px)",
+    "contexts": [
+      "font-size",
+      "max-width"
+    ]
+  }
+]

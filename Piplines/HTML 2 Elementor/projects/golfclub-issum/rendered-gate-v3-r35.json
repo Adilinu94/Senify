@@ -1,0 +1,18 @@
+{
+  "url": "https://hcm.local/?page_id=3158",
+  "http_status": 200,
+  "title": "Golfclub Issum E2E Test (HTML 2 Elementor) – Kosumi Bau Testseite",
+  "height": 8463,
+  "h1": [
+    "Golfclub  Issum"
+  ],
+  "headings": 34,
+  "images": {
+    "total": 42,
+    "broken": 0,
+    "missingAlt": 0
+  },
+  "brokenSrcs": [],
+  "missingAltSrcs": [],
+  "deadAnchors": []
+}

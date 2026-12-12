@@ -1,0 +1,433 @@
+[
+  {
+    "parent": 13,
+    "tag": "div",
+    "count": 6,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>p",
+      "div>p>a"
+    ],
+    "children": [
+      14,
+      17,
+      20,
+      23,
+      26,
+      29
+    ]
+  },
+  {
+    "parent": 49,
+    "tag": "div",
+    "count": 6,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>p",
+      "div>p>a"
+    ],
+    "children": [
+      50,
+      53,
+      56,
+      59,
+      62,
+      65
+    ]
+  },
+  {
+    "parent": 86,
+    "tag": "div",
+    "count": 6,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>p",
+      "div>p>a"
+    ],
+    "children": [
+      87,
+      90,
+      93,
+      96,
+      99,
+      102
+    ]
+  },
+  {
+    "parent": 111,
+    "tag": "div",
+    "count": 5,
+    "confidence": 0.38,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      525,
+      860,
+      958,
+      1217,
+      1425
+    ]
+  },
+  {
+    "parent": 146,
+    "tag": "div",
+    "count": 3,
+    "confidence": 0.75,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>p",
+      "div>div>p>span",
+      "div>div",
+      "div>div>h3",
+      "div>div>h3>span"
+    ],
+    "children": [
+      150,
+      157,
+      164
+    ]
+  },
+  {
+    "parent": 185,
+    "tag": "div",
+    "count": 4,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div",
+      "div>div>div>p"
+    ],
+    "children": [
+      186,
+      191,
+      196,
+      201
+    ]
+  },
+  {
+    "parent": 241,
+    "tag": "div",
+    "count": 6,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      242,
+      254,
+      266,
+      278,
+      290,
+      302
+    ]
+  },
+  {
+    "parent": 334,
+    "tag": "div",
+    "count": 10,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>a",
+      "div>div>a>div",
+      "div>div>a>div"
+    ],
+    "children": [
+      335,
+      354,
+      373,
+      392,
+      411,
+      430,
+      449,
+      468,
+      487,
+      506
+    ]
+  },
+  {
+    "parent": 543,
+    "tag": "div",
+    "count": 12,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      544,
+      559,
+      574,
+      589,
+      604,
+      619,
+      634,
+      649,
+      664,
+      679,
+      694,
+      709
+    ]
+  },
+  {
+    "parent": 738,
+    "tag": "div",
+    "count": 6,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      739,
+      756,
+      773,
+      790,
+      807,
+      824
+    ]
+  },
+  {
+    "parent": 879,
+    "tag": "div",
+    "count": 8,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      880,
+      889,
+      898,
+      907,
+      916,
+      925,
+      934,
+      943
+    ]
+  },
+  {
+    "parent": 979,
+    "tag": "div",
+    "count": 8,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      980,
+      992,
+      1004,
+      1016,
+      1028,
+      1040,
+      1052,
+      1064
+    ]
+  },
+  {
+    "parent": 1096,
+    "tag": "div",
+    "count": 8,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      1097,
+      1112,
+      1127,
+      1142,
+      1157,
+      1172,
+      1187,
+      1202
+    ]
+  },
+  {
+    "parent": 1235,
+    "tag": "div",
+    "count": 4,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      1236,
+      1245,
+      1254,
+      1263
+    ]
+  },
+  {
+    "parent": 1292,
+    "tag": "div",
+    "count": 6,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>a",
+      "div>div>a>div",
+      "div>div>a>div"
+    ],
+    "children": [
+      1293,
+      1315,
+      1337,
+      1359,
+      1381,
+      1403
+    ]
+  },
+  {
+    "parent": 1444,
+    "tag": "div",
+    "count": 7,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>div",
+      "div>div>div",
+      "div>div>div>div",
+      "div>div>div>div"
+    ],
+    "children": [
+      1445,
+      1455,
+      1465,
+      1475,
+      1485,
+      1495,
+      1505
+    ]
+  },
+  {
+    "parent": 1563,
+    "tag": "a",
+    "count": 3,
+    "confidence": 1,
+    "signature": [
+      "a",
+      "a>div",
+      "a>div>p",
+      "a>div>p>span"
+    ],
+    "children": [
+      1564,
+      1568,
+      1572
+    ]
+  },
+  {
+    "parent": 1594,
+    "tag": "div",
+    "count": 6,
+    "confidence": 0.86,
+    "signature": [
+      "div",
+      "div>p",
+      "div>p>a",
+      "div>p>a>span"
+    ],
+    "children": [
+      1598,
+      1602,
+      1606,
+      1610,
+      1614,
+      1618
+    ]
+  },
+  {
+    "parent": 1622,
+    "tag": "div",
+    "count": 5,
+    "confidence": 0.83,
+    "signature": [
+      "div",
+      "div>p",
+      "div>p>a",
+      "div>p>a>span"
+    ],
+    "children": [
+      1626,
+      1630,
+      1634,
+      1638,
+      1642
+    ]
+  },
+  {
+    "parent": 1661,
+    "tag": "div",
+    "count": 4,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>p",
+      "div>p>span"
+    ],
+    "children": [
+      1662,
+      1665,
+      1668,
+      1671
+    ]
+  },
+  {
+    "parent": 1678,
+    "tag": "div",
+    "count": 3,
+    "confidence": 1,
+    "signature": [
+      "div",
+      "div>p",
+      "div>p>a"
+    ],
+    "children": [
+      1679,
+      1682,
+      1685
+    ]
+  }
+]

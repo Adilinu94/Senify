@@ -1,0 +1,19 @@
+{
+  "url": "https://hcm.local/?page_id=2404",
+  "http_status": 200,
+  "title": "__servora-half-test__ – Kosumi Bau Testseite",
+  "height": 18869,
+  "h1": [
+    "__servora-half-test__",
+    "WE FIX IT.YOU RELAX."
+  ],
+  "headings": 41,
+  "images": {
+    "total": 20,
+    "broken": 0,
+    "missingAlt": 0
+  },
+  "brokenSrcs": [],
+  "missingAltSrcs": [],
+  "deadAnchors": []
+}

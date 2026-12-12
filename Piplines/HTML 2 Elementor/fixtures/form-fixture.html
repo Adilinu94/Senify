@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><title>Form Fixture</title>
+<style>body{font-family:Manrope,sans-serif} label{display:block} input,select,textarea{width:100%}</style></head>
+<body>
+<main>
+  <section id="kontakt">
+    <h1>Kontakt</h1>
+    <form action="mailto:test@example.de" method="post">
+      <label for="f-name">Ihr Name</label>
+      <input id="f-name" name="name" type="text" placeholder="Max Mustermann" required>
+      <label for="f-mail">E-Mail</label>
+      <input id="f-mail" name="email" type="email" placeholder="max@beispiel.de" required>
+      <label for="f-topic">Anliegen</label>
+      <select id="f-topic" name="topic">
+        <option>Allgemein</option>
+        <option>Mitgliedschaft</option>
+      </select>
+      <label for="f-msg">Nachricht</label>
+      <textarea id="f-msg" name="message" placeholder="Ihre Nachricht"></textarea>
+      <button type="submit">Anfrage senden</button>
+    </form>
+  </section>
+</main>
+</body></html>

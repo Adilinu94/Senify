@@ -1,0 +1,65 @@
+[
+ {
+  "id": "a6685f3",
+  "elType": "container",
+  "settings": {
+   "html_tag": "header",
+   "content_width": "full",
+   "container_type": "flex",
+   "flex_direction": "row",
+   "flex_wrap": "nowrap",
+   "padding": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   },
+   "margin": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   }
+  },
+  "elements": [
+   {
+    "id": "d6b5915",
+    "elType": "widget",
+    "settings": {
+     "editor": "Testseite",
+     "_css_classes": "",
+     "typography_font_family": "Manrope",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 16
+     },
+     "typography_font_weight": "400",
+     "text_color": "#000000",
+     "typography_typography": "custom",
+     "_padding": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "_margin": {
+      "unit": "px",
+      "top": "16px",
+      "right": "0px",
+      "bottom": "16px",
+      "left": "0px",
+      "isLinked": false
+     }
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   }
+  ]
+ }
+]

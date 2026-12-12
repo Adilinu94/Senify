@@ -1,0 +1,548 @@
+{
+  "project": "servora-html",
+  "tolerance": 120,
+  "viewports": {
+    "desktop": {
+      "source": {
+        "height": 15384,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "anchors": {
+          "WE FIX IT. YOU RELAX.": {
+            "y": 472,
+            "h": 182
+          },
+          "YOUR HOME, OUR EXPERTISE.": {
+            "y": 1225,
+            "h": 112
+          },
+          "GOOD WORK SHOULD FEEL SIMPLE": {
+            "y": 2739,
+            "h": 112
+          },
+          "FOUR STEPS. ZERO STRESS.": {
+            "y": 3755,
+            "h": 112
+          },
+          "SEE WHAT WE’VE BUILT.": {
+            "y": 4498,
+            "h": 112
+          },
+          "FROM WORN OUT TO WOW.": {
+            "y": 5472,
+            "h": 112
+          },
+          "PROUDLY SERVING YOUR COMMUNI": {
+            "y": 6093,
+            "h": 112
+          },
+          "NUMBERS OUR NEIGHBOURS RELY ": {
+            "y": 6815,
+            "h": 168
+          },
+          "LOCAL SKILLS. PROFESSIONAL S": {
+            "y": 7427,
+            "h": 168
+          },
+          "SKILLED HANDS. PEOPLE YOU TR": {
+            "y": 8446,
+            "h": 112
+          },
+          "DON’T JUST TAKE OUR WORD FOR": {
+            "y": 9354,
+            "h": 112
+          },
+          "YOUR HOME IS IN GOOD HANDS.": {
+            "y": 10184,
+            "h": 112
+          },
+          "WE DON’T CUT CORNERS.": {
+            "y": 10752,
+            "h": 112
+          },
+          "WE’VE GOT ANSWERS.": {
+            "y": 11459,
+            "h": 112
+          },
+          "SMART TIPS FOR BETTER HOMES.": {
+            "y": 12160,
+            "h": 112
+          },
+          "LET’S GET IT DONE RIGHT.": {
+            "y": 13110,
+            "h": 182
+          },
+          "TELL US WHAT YOU NEED.": {
+            "y": 13792,
+            "h": 112
+          },
+          "NEED A HAND? WE’RE READY.": {
+            "y": 14700,
+            "h": 112
+          }
+        }
+      },
+      "target": {
+        "height": 15417,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "anchors": {
+          "WE FIX IT. YOU RELAX.": {
+            "y": 376,
+            "h": 182
+          },
+          "YOUR HOME, OUR EXPERTISE.": {
+            "y": 1257,
+            "h": 112
+          },
+          "GOOD WORK SHOULD FEEL SIMPLE": {
+            "y": 2747,
+            "h": 112
+          },
+          "FOUR STEPS. ZERO STRESS.": {
+            "y": 3763,
+            "h": 112
+          },
+          "SEE WHAT WE’VE BUILT.": {
+            "y": 4507,
+            "h": 112
+          },
+          "FROM WORN OUT TO WOW.": {
+            "y": 5479,
+            "h": 112
+          },
+          "PROUDLY SERVING YOUR COMMUNI": {
+            "y": 6101,
+            "h": 112
+          },
+          "NUMBERS OUR NEIGHBOURS RELY ": {
+            "y": 6824,
+            "h": 168
+          },
+          "LOCAL SKILLS. PROFESSIONAL S": {
+            "y": 7435,
+            "h": 168
+          },
+          "SKILLED HANDS. PEOPLE YOU TR": {
+            "y": 8457,
+            "h": 112
+          },
+          "DON’T JUST TAKE OUR WORD FOR": {
+            "y": 9364,
+            "h": 112
+          },
+          "YOUR HOME IS IN GOOD HANDS.": {
+            "y": 10195,
+            "h": 112
+          },
+          "WE DON’T CUT CORNERS.": {
+            "y": 10764,
+            "h": 112
+          },
+          "WE’VE GOT ANSWERS.": {
+            "y": 11472,
+            "h": 112
+          },
+          "SMART TIPS FOR BETTER HOMES.": {
+            "y": 12172,
+            "h": 112
+          },
+          "LET’S GET IT DONE RIGHT.": {
+            "y": 13128,
+            "h": 182
+          },
+          "TELL US WHAT YOU NEED.": {
+            "y": 13812,
+            "h": 112
+          },
+          "NEED A HAND? WE’RE READY.": {
+            "y": 14713,
+            "h": 112
+          }
+        }
+      },
+      "row": {
+        "width": 1440,
+        "label": "desktop",
+        "sourceHeight": 15384,
+        "targetHeight": 15417,
+        "heightDelta": 33,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "segmentDrifts": [
+          {
+            "anchor": "WE FIX IT. YOU RELAX.",
+            "delta": 128
+          }
+        ],
+        "verdict": "FAIL"
+      }
+    },
+    "tablet": {
+      "source": {
+        "height": 19399,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "anchors": {
+          "WE FIX IT. YOU RELAX.": {
+            "y": 262,
+            "h": 129
+          },
+          "YOUR HOME, OUR EXPERTISE.": {
+            "y": 1247,
+            "h": 88
+          },
+          "GOOD WORK SHOULD FEEL SIMPLE": {
+            "y": 3645,
+            "h": 88
+          },
+          "FOUR STEPS. ZERO STRESS.": {
+            "y": 5032,
+            "h": 44
+          },
+          "SEE WHAT WE’VE BUILT.": {
+            "y": 5968,
+            "h": 44
+          },
+          "FROM WORN OUT TO WOW.": {
+            "y": 6820,
+            "h": 44
+          },
+          "PROUDLY SERVING YOUR COMMUNI": {
+            "y": 8157,
+            "h": 88
+          },
+          "NUMBERS OUR NEIGHBOURS RELY ": {
+            "y": 8758,
+            "h": 88
+          },
+          "LOCAL SKILLS. PROFESSIONAL S": {
+            "y": 9384,
+            "h": 88
+          },
+          "SKILLED HANDS. PEOPLE YOU TR": {
+            "y": 10350,
+            "h": 88
+          },
+          "DON’T JUST TAKE OUR WORD FOR": {
+            "y": 11733,
+            "h": 88
+          },
+          "YOUR HOME IS IN GOOD HANDS.": {
+            "y": 12996,
+            "h": 44
+          },
+          "WE DON’T CUT CORNERS.": {
+            "y": 13910,
+            "h": 44
+          },
+          "WE’VE GOT ANSWERS.": {
+            "y": 14503,
+            "h": 44
+          },
+          "SMART TIPS FOR BETTER HOMES.": {
+            "y": 15436,
+            "h": 88
+          },
+          "LET’S GET IT DONE RIGHT.": {
+            "y": 16440,
+            "h": 129
+          },
+          "TELL US WHAT YOU NEED.": {
+            "y": 17017,
+            "h": 88
+          },
+          "NEED A HAND? WE’RE READY.": {
+            "y": 18535,
+            "h": 88
+          }
+        }
+      },
+      "target": {
+        "height": 19547,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "anchors": {
+          "WE FIX IT. YOU RELAX.": {
+            "y": 294,
+            "h": 57
+          },
+          "YOUR HOME, OUR EXPERTISE.": {
+            "y": 1335,
+            "h": 88
+          },
+          "GOOD WORK SHOULD FEEL SIMPLE": {
+            "y": 3756,
+            "h": 88
+          },
+          "FOUR STEPS. ZERO STRESS.": {
+            "y": 5172,
+            "h": 44
+          },
+          "SEE WHAT WE’VE BUILT.": {
+            "y": 6107,
+            "h": 44
+          },
+          "FROM WORN OUT TO WOW.": {
+            "y": 6940,
+            "h": 44
+          },
+          "PROUDLY SERVING YOUR COMMUNI": {
+            "y": 8262,
+            "h": 88
+          },
+          "NUMBERS OUR NEIGHBOURS RELY ": {
+            "y": 8865,
+            "h": 88
+          },
+          "LOCAL SKILLS. PROFESSIONAL S": {
+            "y": 9492,
+            "h": 132
+          },
+          "SKILLED HANDS. PEOPLE YOU TR": {
+            "y": 10488,
+            "h": 88
+          },
+          "DON’T JUST TAKE OUR WORD FOR": {
+            "y": 11871,
+            "h": 88
+          },
+          "YOUR HOME IS IN GOOD HANDS.": {
+            "y": 13134,
+            "h": 44
+          },
+          "WE DON’T CUT CORNERS.": {
+            "y": 14050,
+            "h": 44
+          },
+          "WE’VE GOT ANSWERS.": {
+            "y": 14643,
+            "h": 88
+          },
+          "SMART TIPS FOR BETTER HOMES.": {
+            "y": 15622,
+            "h": 88
+          },
+          "LET’S GET IT DONE RIGHT.": {
+            "y": 16584,
+            "h": 129
+          },
+          "TELL US WHAT YOU NEED.": {
+            "y": 17163,
+            "h": 88
+          },
+          "NEED A HAND? WE’RE READY.": {
+            "y": 18663,
+            "h": 88
+          }
+        }
+      },
+      "row": {
+        "width": 820,
+        "label": "tablet",
+        "sourceHeight": 19399,
+        "targetHeight": 19547,
+        "heightDelta": 148,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "segmentDrifts": [],
+        "verdict": "PASS"
+      }
+    },
+    "mobile": {
+      "source": {
+        "height": 23861,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "anchors": {
+          "WE FIX IT. YOU RELAX.": {
+            "y": 344,
+            "h": 84
+          },
+          "YOUR HOME, OUR EXPERTISE.": {
+            "y": 1977,
+            "h": 64
+          },
+          "GOOD WORK SHOULD FEEL SIMPLE": {
+            "y": 5548,
+            "h": 64
+          },
+          "FOUR STEPS. ZERO STRESS.": {
+            "y": 7289,
+            "h": 64
+          },
+          "SEE WHAT WE’VE BUILT.": {
+            "y": 8412,
+            "h": 64
+          },
+          "FROM WORN OUT TO WOW.": {
+            "y": 10053,
+            "h": 64
+          },
+          "PROUDLY SERVING YOUR COMMUNI": {
+            "y": 11122,
+            "h": 64
+          },
+          "NUMBERS OUR NEIGHBOURS RELY ": {
+            "y": 11701,
+            "h": 96
+          },
+          "LOCAL SKILLS. PROFESSIONAL S": {
+            "y": 12527,
+            "h": 96
+          },
+          "SKILLED HANDS. PEOPLE YOU TR": {
+            "y": 13389,
+            "h": 64
+          },
+          "DON’T JUST TAKE OUR WORD FOR": {
+            "y": 14982,
+            "h": 64
+          },
+          "YOUR HOME IS IN GOOD HANDS.": {
+            "y": 16338,
+            "h": 64
+          },
+          "WE DON’T CUT CORNERS.": {
+            "y": 17077,
+            "h": 64
+          },
+          "WE’VE GOT ANSWERS.": {
+            "y": 17748,
+            "h": 64
+          },
+          "SMART TIPS FOR BETTER HOMES.": {
+            "y": 18713,
+            "h": 64
+          },
+          "LET’S GET IT DONE RIGHT.": {
+            "y": 20468,
+            "h": 84
+          },
+          "TELL US WHAT YOU NEED.": {
+            "y": 20998,
+            "h": 64
+          },
+          "NEED A HAND? WE’RE READY.": {
+            "y": 22778,
+            "h": 64
+          }
+        }
+      },
+      "target": {
+        "height": 24105,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "anchors": {
+          "WE FIX IT. YOU RELAX.": {
+            "y": 390,
+            "h": 84
+          },
+          "YOUR HOME, OUR EXPERTISE.": {
+            "y": 2153,
+            "h": 64
+          },
+          "GOOD WORK SHOULD FEEL SIMPLE": {
+            "y": 5748,
+            "h": 64
+          },
+          "FOUR STEPS. ZERO STRESS.": {
+            "y": 7489,
+            "h": 64
+          },
+          "SEE WHAT WE’VE BUILT.": {
+            "y": 8624,
+            "h": 64
+          },
+          "FROM WORN OUT TO WOW.": {
+            "y": 10267,
+            "h": 64
+          },
+          "PROUDLY SERVING YOUR COMMUNI": {
+            "y": 11338,
+            "h": 64
+          },
+          "NUMBERS OUR NEIGHBOURS RELY ": {
+            "y": 11919,
+            "h": 96
+          },
+          "LOCAL SKILLS. PROFESSIONAL S": {
+            "y": 12745,
+            "h": 96
+          },
+          "SKILLED HANDS. PEOPLE YOU TR": {
+            "y": 13581,
+            "h": 64
+          },
+          "DON’T JUST TAKE OUR WORD FOR": {
+            "y": 15175,
+            "h": 64
+          },
+          "YOUR HOME IS IN GOOD HANDS.": {
+            "y": 16531,
+            "h": 64
+          },
+          "WE DON’T CUT CORNERS.": {
+            "y": 17271,
+            "h": 64
+          },
+          "WE’VE GOT ANSWERS.": {
+            "y": 17943,
+            "h": 64
+          },
+          "SMART TIPS FOR BETTER HOMES.": {
+            "y": 18909,
+            "h": 64
+          },
+          "LET’S GET IT DONE RIGHT.": {
+            "y": 20685,
+            "h": 84
+          },
+          "TELL US WHAT YOU NEED.": {
+            "y": 21219,
+            "h": 64
+          },
+          "NEED A HAND? WE’RE READY.": {
+            "y": 22999,
+            "h": 64
+          }
+        }
+      },
+      "row": {
+        "width": 390,
+        "label": "mobile",
+        "sourceHeight": 23861,
+        "targetHeight": 24105,
+        "heightDelta": 244,
+        "overflowX": 0,
+        "h1s": [
+          "We fix it. You relax."
+        ],
+        "segmentDrifts": [
+          {
+            "anchor": "WE FIX IT. YOU RELAX.",
+            "delta": 130
+          }
+        ],
+        "verdict": "FAIL"
+      }
+    }
+  },
+  "verdict": "FAIL"
+}

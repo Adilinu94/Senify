@@ -1,0 +1,18 @@
+{
+  "url": "https://hcm.local/?page_id=2856",
+  "http_status": 200,
+  "title": "Servora r30 Test (HTML 2 Elementor) – Kosumi Bau Testseite",
+  "height": 15415,
+  "h1": [
+    "We fix it. You relax."
+  ],
+  "headings": 123,
+  "images": {
+    "total": 43,
+    "broken": 0,
+    "missingAlt": 0
+  },
+  "brokenSrcs": [],
+  "missingAltSrcs": [],
+  "deadAnchors": []
+}

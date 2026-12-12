@@ -1,0 +1,403 @@
+[
+ {
+  "id": "a6685f3",
+  "elType": "container",
+  "settings": {
+   "html_tag": "header",
+   "content_width": "full",
+   "container_type": "flex",
+   "flex_direction": "row",
+   "flex_wrap": "nowrap",
+   "padding": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   },
+   "margin": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   }
+  },
+  "elements": [
+   {
+    "id": "d6b5915",
+    "elType": "widget",
+    "settings": {
+     "editor": "Testseite",
+     "_css_classes": "",
+     "typography_font_family": "Manrope",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 16
+     },
+     "typography_font_weight": "400",
+     "text_color": "#000000",
+     "typography_typography": "custom",
+     "_padding": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "_margin": {
+      "unit": "px",
+      "top": "16px",
+      "right": "0px",
+      "bottom": "16px",
+      "left": "0px",
+      "isLinked": false
+     }
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   }
+  ]
+ },
+ {
+  "id": "13113e0",
+  "elType": "container",
+  "settings": {
+   "html_tag": "main",
+   "content_width": "full",
+   "container_type": "flex",
+   "flex_direction": "row",
+   "flex_wrap": "nowrap",
+   "padding": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   },
+   "margin": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   }
+  },
+  "elements": [
+   {
+    "id": "8e0375a",
+    "elType": "container",
+    "settings": {
+     "html_tag": "section",
+     "content_width": "full",
+     "container_type": "flex",
+     "flex_direction": "row",
+     "flex_wrap": "nowrap",
+     "padding": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "margin": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "_element_id": "start"
+    },
+    "elements": [
+     {
+      "id": "fa70b30",
+      "elType": "widget",
+      "settings": {
+       "title": "Erste H1",
+       "header_size": "h1",
+       "_css_classes": "",
+       "typography_font_family": "Manrope",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 40
+       },
+       "typography_font_weight": "700",
+       "title_color": "#000000",
+       "typography_typography": "custom",
+       "_padding": {
+        "unit": "px",
+        "top": "0px",
+        "right": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "isLinked": true
+       },
+       "_margin": {
+        "unit": "px",
+        "top": "26.8px",
+        "right": "0px",
+        "bottom": "26.8px",
+        "left": "0px",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "2946226",
+      "elType": "widget",
+      "settings": {
+       "title": "Direkt H3 ohne H2",
+       "header_size": "h3",
+       "_css_classes": "",
+       "typography_font_family": "Manrope",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 22
+       },
+       "typography_font_weight": "700",
+       "title_color": "#000000",
+       "typography_typography": "custom",
+       "_padding": {
+        "unit": "px",
+        "top": "0px",
+        "right": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "isLinked": true
+       },
+       "_margin": {
+        "unit": "px",
+        "top": "22px",
+        "right": "0px",
+        "bottom": "22px",
+        "left": "0px",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "4526fb2",
+      "elType": "widget",
+      "settings": {
+       "editor": "Text mit <a href=\"#gibt-es-nicht\">hier klicken</a> und <a href=\"#start\">zum Start</a>.",
+       "_css_classes": "",
+       "typography_font_family": "Manrope",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 16
+       },
+       "typography_font_weight": "400",
+       "text_color": "#000000",
+       "typography_typography": "custom",
+       "_padding": {
+        "unit": "px",
+        "top": "0px",
+        "right": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "isLinked": true
+       },
+       "_margin": {
+        "unit": "px",
+        "top": "16px",
+        "right": "0px",
+        "bottom": "16px",
+        "left": "0px",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     },
+     {
+      "id": "bc731f7",
+      "elType": "widget",
+      "settings": {
+       "image": {
+        "id": "",
+        "url": "bild-ohne-alt.jpg"
+       },
+       "_css_classes": ""
+      },
+      "elements": [],
+      "widgetType": "image"
+     }
+    ]
+   },
+   {
+    "id": "bb04159",
+    "elType": "container",
+    "settings": {
+     "html_tag": "section",
+     "content_width": "full",
+     "container_type": "flex",
+     "flex_direction": "row",
+     "flex_wrap": "nowrap",
+     "padding": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "margin": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "_element_id": "zweite"
+    },
+    "elements": [
+     {
+      "id": "529710f",
+      "elType": "widget",
+      "settings": {
+       "title": "Zweite H1",
+       "header_size": "h1",
+       "_css_classes": "",
+       "typography_font_family": "Manrope",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 40
+       },
+       "typography_font_weight": "700",
+       "title_color": "#000000",
+       "typography_typography": "custom",
+       "_padding": {
+        "unit": "px",
+        "top": "0px",
+        "right": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "isLinked": true
+       },
+       "_margin": {
+        "unit": "px",
+        "top": "26.8px",
+        "right": "0px",
+        "bottom": "26.8px",
+        "left": "0px",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "heading"
+     },
+     {
+      "id": "cc52307",
+      "elType": "widget",
+      "settings": {
+       "editor": "Weiterer Text.",
+       "_css_classes": "",
+       "typography_font_family": "Manrope",
+       "typography_font_size": {
+        "unit": "px",
+        "size": 16
+       },
+       "typography_font_weight": "400",
+       "text_color": "#000000",
+       "typography_typography": "custom",
+       "_padding": {
+        "unit": "px",
+        "top": "0px",
+        "right": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "isLinked": true
+       },
+       "_margin": {
+        "unit": "px",
+        "top": "16px",
+        "right": "0px",
+        "bottom": "16px",
+        "left": "0px",
+        "isLinked": false
+       }
+      },
+      "elements": [],
+      "widgetType": "text-editor"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "13e1215",
+  "elType": "container",
+  "settings": {
+   "html_tag": "footer",
+   "content_width": "full",
+   "container_type": "flex",
+   "flex_direction": "row",
+   "flex_wrap": "nowrap",
+   "padding": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   },
+   "margin": {
+    "unit": "px",
+    "top": "0px",
+    "right": "0px",
+    "bottom": "0px",
+    "left": "0px",
+    "isLinked": true
+   }
+  },
+  "elements": [
+   {
+    "id": "70abc9f",
+    "elType": "widget",
+    "settings": {
+     "editor": "Footer",
+     "_css_classes": "",
+     "typography_font_family": "Manrope",
+     "typography_font_size": {
+      "unit": "px",
+      "size": 16
+     },
+     "typography_font_weight": "400",
+     "text_color": "#000000",
+     "typography_typography": "custom",
+     "_padding": {
+      "unit": "px",
+      "top": "0px",
+      "right": "0px",
+      "bottom": "0px",
+      "left": "0px",
+      "isLinked": true
+     },
+     "_margin": {
+      "unit": "px",
+      "top": "16px",
+      "right": "0px",
+      "bottom": "16px",
+      "left": "0px",
+      "isLinked": false
+     }
+    },
+    "elements": [],
+    "widgetType": "text-editor"
+   }
+  ]
+ }
+]

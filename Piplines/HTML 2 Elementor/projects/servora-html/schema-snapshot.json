@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-10",
+  "source": "novamira/elementor-get-schema get (HCM Local, Elementor 4.4.3)",
+  "notes": "Kern-Controls der genutzten Widgets. Vollstaendige Live-Formen sind zur Laufzeit per get-schema abrufbar. Der Schema-Waechter validiert gegen diese Datei plus Live-Checks.",
+  "widgets": {
+    "__container__": {
+      "key_controls": {
+        "container_type": { "t": "select", "opts": ["flex", "grid"], "def": "flex" },
+        "content_width": { "t": "select", "opts": ["boxed", "full"], "def": "boxed" },
+        "width": { "t": "slider", "r": 1 },
+        "boxed_width": { "t": "slider", "r": 1 },
+        "min_height": { "t": "slider", "r": 1 },
+        "flex_direction": { "t": "choose", "opts": ["row", "column", "row-reverse", "column-reverse"], "r": 1 },
+        "flex_justify_content": { "t": "choose", "opts": ["flex-start", "center", "flex-end", "space-between", "space-around", "space-evenly"], "r": 1 },
+        "flex_align_items": { "t": "choose", "opts": ["flex-start", "center", "flex-end", "stretch"], "r": 1 },
+        "flex_gap": { "t": "gaps", "def": { "column": "", "row": "", "isLinked": true, "unit": "px" }, "r": 1 },
+        "flex_wrap": { "t": "choose", "opts": ["nowrap", "wrap"], "r": 1 },
+        "html_tag": { "t": "select", "opts": ["", "div", "header", "footer", "main", "article", "section", "aside", "nav", "a", "details", "summary", "figure", "dialog"] },
+        "overflow": { "t": "select", "opts": ["", "hidden", "auto"] },
+        "background_background": { "t": "choose", "opts": ["classic", "gradient", "video", "slideshow"] },
+        "background_color": { "t": "color" },
+        "background_image": { "t": "media", "def": { "url": "", "id": "", "size": "" }, "r": 1 },
+        "background_size": { "t": "select", "opts": ["", "auto", "cover", "contain", "initial"], "r": 1 },
+        "background_position": { "t": "select", "opts": ["", "center center", "center left", "center right", "top center", "top left", "top right", "bottom center", "bottom left", "bottom right", "initial"], "r": 1 },
+        "background_repeat": { "t": "select", "opts": ["", "no-repeat", "repeat", "repeat-x", "repeat-y"], "r": 1 },
+        "border_radius": { "t": "dimensions", "r": 1 },
+        "padding": { "t": "dimensions", "r": 1 },
+        "margin": { "t": "dimensions", "r": 1 },
+        "_flex_align_self": { "t": "choose", "opts": ["flex-start", "center", "flex-end", "stretch"], "r": 1 },
+        "z_index": { "t": "number", "r": 1 },
+        "hide_desktop": { "t": "switcher", "rv": "hidden-desktop" },
+        "hide_tablet": { "t": "switcher", "rv": "hidden-tablet" },
+        "hide_mobile": { "t": "switcher", "rv": "hidden-mobile" }
+      },
+      "shape_rules": {
+        "flex_gap": "{column,row,isLinked,unit} - niemals {size,unit}",
+        "border_radius": "{unit,top,right,bottom,left,isLinked}",
+        "justify_content": "flex-start|center|flex-end|space-between|space-around|space-evenly (nie stretch, das ist align_items)",
+        "background": "Hintergrund rendert nur mit background_background=classic (Bild/Farbe) oder gradient"
+      }
+    },
+    "heading": {
+      "key_controls": {
+        "title": { "t": "textarea" },
+        "header_size": { "t": "select", "opts": ["h1", "h2", "h3", "h4", "h5", "h6", "div", "span", "p"], "def": "h2" },
+        "align": { "t": "choose", "opts": ["start", "center", "end", "justify"], "r": 1 },
+        "typography_typography": { "t": "popover_toggle", "rv": "custom" },
+        "typography_font_family": { "t": "font" },
+        "typography_font_size": { "t": "slider", "r": 1 },
+        "typography_font_weight": { "t": "select", "opts": [100, 200, 300, 400, 500, 600, 700, 800, 900, "", "normal", "bold"] },
+        "typography_line_height": { "t": "slider", "r": 1 },
+        "typography_letter_spacing": { "t": "slider", "r": 1 },
+        "_margin": { "t": "dimensions", "r": 1 },
+        "_padding": { "t": "dimensions", "r": 1 }
+      }
+    },
+    "text-editor": {
+      "key_controls": {
+        "editor": { "t": "wysiwyg" },
+        "text_color": { "t": "color" }
+      },
+      "shape_rules": "Nur Inline-Formatierung (strong, em, a, br). Kein Layout-Markup, keine inline styles."
+    },
+    "image": {
+      "key_controls": {
+        "image": { "t": "media", "def": { "url": "...", "id": "", "size": "" } },
+        "image_size": { "t": "select", "opts": ["thumbnail", "medium", "medium_large", "large", "1536x1536", "2048x2048", "full", "custom"], "def": "large" },
+        "width": { "t": "slider" },
+        "align": { "t": "choose", "opts": ["left", "center", "right", "justify"] }
+      },
+      "shape_rules": "url muss die echte HCM-Attachment-URL sein, nicht der lokale Quellpfad. id ist die Attachment-ID."
+    },
+    "button": {
+      "key_controls": {
+        "text": { "t": "text", "def": "Hier klicken" },
+        "link": { "t": "url", "def": { "url": "#", "is_external": "", "nofollow": "", "custom_attributes": "" } },
+        "size": { "t": "select", "opts": ["xs", "sm", "md", "lg", "xl"], "def": "sm" },
+        "button_text_color": { "t": "color" },
+        "background_color": { "t": "color" },
+        "border_radius": { "t": "dimensions" },
+        "text_padding": { "t": "dimensions" }
+      },
+      "shape_rules": "Button-Farbe heisst button_text_color, nicht text_color. Container-Flex-Keys (content_width, flex_*) gehoeren nicht auf Widgets."
+    },
+    "nav-menu": {
+      "key_controls": {
+        "menu": { "t": "select", "opts": ["servora-main-navigation", "chocolate-html-nav", "curevanta-nav"], "def": "chocolate-html-nav" },
+        "layout": { "t": "select", "opts": ["horizontal", "vertical", "dropdown"], "def": "horizontal" },
+        "align_items": { "t": "choose", "opts": ["start", "center", "end", "justify"] },
+        "pointer": { "t": "select", "opts": ["none", "underline", "overline", "double-line", "framed", "background", "text"], "def": "underline" },
+        "dropdown": { "t": "select", "opts": ["mobile", "tablet", "none"], "def": "tablet" },
+        "toggle": { "t": "select", "opts": ["", "burger"], "def": "burger" }
+      },
+      "shape_rules": "menu ist der WP-Menue-Slug. dropdown=mobile macht den Hamburger auf Mobil, toggle=burger zeigt das Burger-Icon."
+    },
+    "form": {
+      "key_controls": {
+        "form_name": { "t": "text" },
+        "form_fields": { "t": "form-fields-repeater" },
+        "button_text": { "t": "text", "def": "Send" },
+        "submit_actions": { "t": "select2", "opts": ["save-to-database", "email", "email2", "redirect", "webhook"] },
+        "email_to": { "t": "text" }
+      },
+      "field_shape": {
+        "note": "Jedes Feld braucht custom_id, field_type, field_label, width. Select-Optionen: options als String mit Zeilenumbruechen ODER Array von {value,label}? Live-Test noetig. Im nativen Servora-Baum war die String-Form korrekt und die Array-Form falsch."
+      }
+    },
+    "icon-list": {
+      "key_controls": {
+        "icon_list": { "t": "repeater" }
+      }
+    }
+  }
+}

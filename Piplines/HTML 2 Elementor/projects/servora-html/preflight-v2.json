@@ -1,0 +1,64 @@
+{
+  "generated_from": {
+    "inventory": "projects\\servora-html\\inventory.json",
+    "project": "projects\\servora-html\\project.json",
+    "tokens_dir": "projects\\servora-html\\tokens"
+  },
+  "widths": [
+    390,
+    820,
+    1440
+  ],
+  "nodes": 3671,
+  "roots": 3,
+  "chrome_filtered_at_capture": 528,
+  "chrome_nodes_in_tree": 0,
+  "fonts": {
+    "used": [
+      "Inter",
+      "sans-serif"
+    ],
+    "registered": [
+      "archivo",
+      "inter"
+    ],
+    "register_missing": [],
+    "missing": []
+  },
+  "layout": {
+    "absolute_fixed": 186,
+    "share_absolute": 0.051,
+    "animated": 46,
+    "share_animated": 0.013,
+    "overlap_pairs": 0,
+    "motion_class_nodes": 0
+  },
+  "build_mode": "generator",
+  "images": {
+    "img_nodes": 54,
+    "unique_srcs": 27,
+    "with_attachment_id": 27,
+    "sideload_plan": []
+  },
+  "fluid": {
+    "plugin_active": true,
+    "presets_in_tokens": 0
+  },
+  "seo_preview": {
+    "h1_in_source": 1
+  },
+  "setup": {
+    "path": "projects\\servora-html\\setup.json",
+    "checked_at": "2026-12-10",
+    "elementor_version": "4.4.3",
+    "pro_version": "4.4.2",
+    "breakpoints_ok": true,
+    "kit_width": 1140,
+    "atomic_available": true,
+    "issues": []
+  },
+  "blockers": [],
+  "warnings": [
+    "fluid plugin active in project.json but tokens contain 0 fluid presets - every vw-clamp stays a hand-written custom value or px; check inventory-to-tokens derivation"
+  ]
+}

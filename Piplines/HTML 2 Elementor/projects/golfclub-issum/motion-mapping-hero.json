@@ -1,0 +1,19 @@
+[
+  {
+    "treeIndex": 81,
+    "settings": {
+      "wpghr_effect": "lineMask",
+      "wpghr_split_by": "lines",
+      "wpghr_trigger": "load",
+      "wpghr_easing": "power3.out"
+    }
+  },
+  {
+    "treeIndex": 91,
+    "settings": {
+      "wpghr_scroll_effect": "staggerChildren",
+      "wpghr_scroll_child_motion": "up",
+      "wpghr_scroll_trigger": "load"
+    }
+  }
+]

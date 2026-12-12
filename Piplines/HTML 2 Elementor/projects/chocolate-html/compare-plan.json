@@ -1,0 +1,15 @@
+{
+  "source": "G:\\Senify\\Repos\\chocolate-html\\index.html",
+  "target": "https://hcm.local/?page_id=1986",
+  "puppeteerManifest": "G:\\Senify\\.scratch\\puppeteer-tools\\package.json",
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "allowLocalCertificate": true,
+  "viewports": [[1440, 1000], [390, 844]],
+  "tolerance": 2,
+  "screenshots": "top",
+  "output": "layout-comparison-choc",
+  "selectors": {
+    "h1": "h1",
+    "hero": "#hero"
+  }
+}

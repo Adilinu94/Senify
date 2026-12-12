@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Hover + Accordion Fixture</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, "Segoe UI", sans-serif; background: #f6f6f4; color: #111; }
+  .hero { max-width: 960px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 24px; }
+  .hero h1 { font-size: 40px; margin: 0; }
+  .btn { display: inline-block; padding: 14px 28px; background: #ff5a1f; color: #fff; border: 2px solid #ff5a1f; border-radius: 8px; text-decoration: none; transition: background-color .3s ease, color .3s ease, border-color .3s ease; }
+  .btn:hover { background: #111; color: #fff; border-color: #111; }
+  .card { padding: 24px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.12); transition: box-shadow .2s ease, transform .2s ease; }
+  .card:hover { box-shadow: 0 14px 34px rgba(0,0,0,.28); transform: translateY(-6px); }
+  .card h2 { margin: 0 0 8px; font-size: 22px; }
+  .card h2 a { color: #333; text-decoration: none; transition: color .2s ease; }
+  .card h2 a:hover { color: #ff5a1f; }
+  .card .lede { transition: opacity .25s ease, color .25s ease; }
+  .card:hover .lede { opacity: .55; color: #7a2e00; transform: translateY(-25%); }
+  .card:hover h2 a:hover { color: #b35400; }
+  .shot { width: 96px; height: 96px; opacity: 1; transition: opacity .4s ease, transform .4s ease; }
+  .shot:hover { opacity: .55; transform: translateX(-50%); }
+  .sib-panel { transition: opacity .2s ease; }
+  .sib-btn:hover ~ .sib-panel { opacity: .4; }
+  .faq { max-width: 960px; margin: 0 auto; padding: 0 24px 48px; display: flex; flex-direction: column; }
+  .faq-item { border-top: 1px solid #d8d5cf; }
+  .faq-trigger { display: flex; width: 100%; justify-content: space-between; align-items: center; padding: 18px 0; background: none; border: 0; font: inherit; color: #111; cursor: pointer; text-align: left; }
+  .faq-trigger:hover { color: #ff5a1f; }
+  .faq-panel { display: none; padding: 0 0 18px; color: #4a4a46; }
+  .faq-item.open .faq-panel { display: block; }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Hover + Accordion Fixture</h1>
+    <a class="btn" href="https://example.com/buy">Buy now</a>
+    <div class="card">
+      <h2><a href="https://example.com/title">Card title</a></h2>
+      <p class="lede">Hovering the card lifts it and deepens its shadow.</p>
+    </div>
+    <img class="shot" alt="Sample" width="96" height="96" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Crect width='96' height='96' fill='%23ff5a1f'/%3E%3C/svg%3E">
+    <button class="sib-btn" type="button">Sibling</button>
+    <div class="sib-panel"><p>Geschwister-Panel</p></div>
+  </section>
+
+  <div class="faq" id="faq">
+    <div class="faq-item" id="item-1">
+      <button class="faq-trigger" aria-expanded="false" aria-controls="answer-1">Erste Frage</button>
+      <div class="faq-panel" id="answer-1"><p>Erste Antwort mit <strong>Auszeichnung</strong>.</p></div>
+    </div>
+    <div class="faq-item" id="item-2">
+      <button class="faq-trigger" aria-expanded="false" aria-controls="answer-2">Zweite Frage</button>
+      <div class="faq-panel" id="answer-2"><p>Zweite Antwort.</p></div>
+    </div>
+    <div class="faq-item" id="item-3">
+      <button class="faq-trigger" aria-expanded="false" aria-controls="answer-3">Dritte Frage</button>
+      <div class="faq-panel" id="answer-3"><p>Dritte Antwort.</p></div>
+    </div>
+  </div>
+
+  <section class="mixed">
+    <h2>Bereich mit gemischtem Inhalt</h2>
+    <p>Diese Trigger teilen sich den Wrapper mit Inhalt, der nicht zum Akkordeon gehoert.</p>
+    <button aria-expanded="false" aria-controls="mixed-1">Mixed 1</button>
+    <div id="mixed-1"><p>Mixed Antwort 1</p></div>
+    <button aria-expanded="false" aria-controls="mixed-2">Mixed 2</button>
+    <div id="mixed-2"><p>Mixed Antwort 2</p></div>
+  </section>
+
+<script>
+  document.querySelectorAll('.faq-trigger').forEach(function (trigger) {
+    trigger.addEventListener('click', function () {
+      var item = trigger.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  document.querySelectorAll('.mixed button[aria-expanded]').forEach(function (trigger) {
+    trigger.addEventListener('click', function () {
+      var panel = document.getElementById(trigger.getAttribute('aria-controls'));
+      var open = trigger.getAttribute('aria-expanded') !== 'true';
+      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.display = open ? 'block' : 'none';
+    });
+  });
+</script>
+</body>
+</html>
